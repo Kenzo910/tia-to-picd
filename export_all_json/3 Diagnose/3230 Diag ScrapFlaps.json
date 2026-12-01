@@ -1,0 +1,1043 @@
+{
+  "source": "3230 Diag ScrapFlaps.xml",
+  "screen": {
+    "name": "3230 Diag ScrapFlaps",
+    "type": "Screen",
+    "number": 3230,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 5
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 9
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 45
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_29",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_5",
+      "x": 132,
+      "y": 79,
+      "w": 973,
+      "h": 607
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_6",
+      "x": 140,
+      "y": 238,
+      "w": 957,
+      "h": 65
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_12",
+      "x": 168,
+      "y": 399,
+      "w": 42,
+      "h": 27,
+      "mode": "Output",
+      "pictureList": "Status_Ventil",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.MidCover.QX_CloseEn"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_11",
+      "x": 168,
+      "y": 319,
+      "w": 42,
+      "h": 27,
+      "mode": "Output",
+      "pictureList": "Status_Ventil",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.MidCover.QX_OpenEn"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_14",
+      "x": 456,
+      "y": 108,
+      "w": 42,
+      "h": 27,
+      "mode": "Output",
+      "pictureList": "Status_Ventil",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.Rear.QX_CloseEn"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_13",
+      "x": 456,
+      "y": 84,
+      "w": 42,
+      "h": 27,
+      "mode": "Output",
+      "pictureList": "Status_Ventil",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.Rear.QX_OpenEn"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_17",
+      "x": 472,
+      "y": 644,
+      "w": 42,
+      "h": 27,
+      "mode": "Output",
+      "pictureList": "Status_Ventil",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.Front.QX_CloseEn"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_18",
+      "x": 472,
+      "y": 620,
+      "w": 42,
+      "h": 27,
+      "mode": "Output",
+      "pictureList": "Status_Ventil",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.Front.QX_OpenEn"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_7",
+      "x": 140,
+      "y": 462,
+      "w": 957,
+      "h": 65
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Rectangle",
+      "name": "Rechteck_3",
+      "x": 1022,
+      "y": 80,
+      "w": 80,
+      "h": 80
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 134,
+      "y": 80,
+      "w": 80,
+      "h": 80
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Rectangle",
+      "name": "Rechteck_2",
+      "x": 134,
+      "y": 604,
+      "w": 80,
+      "h": 80
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Rectangle",
+      "name": "Rechteck_4",
+      "x": 1022,
+      "y": 604,
+      "w": 80,
+      "h": 80
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_8",
+      "x": 304,
+      "y": 329,
+      "w": 646,
+      "h": 105,
+      "text": {
+        "de": "Schrottabdeckung mitte",
+        "en": "Scrap chute mid",
+        "es": "Tolva de cabarra"
+      },
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_4",
+      "x": 154,
+      "y": 243,
+      "w": 188,
+      "h": 24,
+      "text": {
+        "de": "Geöffnet =25-B366",
+        "en": "Opended =25-B366",
+        "es": "abierto =25-B366"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_5",
+      "x": 152,
+      "y": 271,
+      "w": 223,
+      "h": 24,
+      "text": {
+        "de": "Geschlossen =25-B367",
+        "en": "Closed =25-B367",
+        "es": "cerrado =25-B367"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_37",
+      "x": 365,
+      "y": 245,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.MidCover.IX_Opened[5]"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_6",
+      "x": 365,
+      "y": 274,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.MidCover.IX_Closed[5]"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_78",
+      "x": 140,
+      "y": 343,
+      "w": 152,
+      "h": 24,
+      "text": {
+        "de": "Ventil =25-Y66",
+        "en": "Valve =25-Y66",
+        "es": "Valve =25-Y66"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 140,
+      "y": 423,
+      "w": 154,
+      "h": 24,
+      "text": {
+        "de": "Ventil 2=5-Y67",
+        "en": "Valve =25-Y67",
+        "es": "Valve =25-Y67"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_3",
+      "x": 278,
+      "y": 111,
+      "w": 170,
+      "h": 24,
+      "text": {
+        "de": "Ventil =25-Y27",
+        "en": "Valve =25-Y27",
+        "es": "Valve =25-Y27"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_9",
+      "x": 261,
+      "y": 142,
+      "w": 729,
+      "h": 51,
+      "text": {
+        "de": "Schrottklappe hinten",
+        "en": "Scrap flap rear",
+        "es": "Solopas de chatarra atrás"
+      },
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_2",
+      "x": 285,
+      "y": 87,
+      "w": 163,
+      "h": 24,
+      "text": {
+        "de": "Ventil =25-Y26",
+        "en": "Valve =25-Y26",
+        "es": "Valve =25-Y26"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_6",
+      "x": 694,
+      "y": 86,
+      "w": 213,
+      "h": 24,
+      "text": {
+        "de": "=25-B325 geöffnet",
+        "en": "=25-B325 opened",
+        "es": "=25-B325 abierto"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_8",
+      "x": 694,
+      "y": 110,
+      "w": 242,
+      "h": 24,
+      "text": {
+        "de": "=25-B323 geschlossen",
+        "en": "=25-B323 closed",
+        "es": "=25-B323 cerrado"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_15",
+      "x": 671,
+      "y": 87,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.Rear.IX_Opened"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_16",
+      "x": 671,
+      "y": 111,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.Rear.IX_Closed"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_9",
+      "x": 313,
+      "y": 647,
+      "w": 155,
+      "h": 24,
+      "text": {
+        "de": "Ventil =25-Y17",
+        "en": "Valve =25-Y17",
+        "es": "Valve =25-Y17"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_10",
+      "x": 261,
+      "y": 566,
+      "w": 729,
+      "h": 51,
+      "text": {
+        "de": "Schrottklappe vorne",
+        "en": "Scrap flap front",
+        "es": "Solopas de chatarra delante"
+      },
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_10",
+      "x": 302,
+      "y": 623,
+      "w": 166,
+      "h": 24,
+      "text": {
+        "de": "Ventil =25-Y16",
+        "en": "Valve =25-Y16",
+        "es": "Valve =25-Y16"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_11",
+      "x": 694,
+      "y": 622,
+      "w": 216,
+      "h": 24,
+      "text": {
+        "de": "=25-B315 geöffnet",
+        "en": "=25-B315 opened",
+        "es": "=25-B315 abierto"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_12",
+      "x": 694,
+      "y": 646,
+      "w": 219,
+      "h": 24,
+      "text": {
+        "de": "=25-B313 geschlossen",
+        "en": "=25-B313 closed",
+        "es": "=25-B313 cerrado"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_19",
+      "x": 671,
+      "y": 623,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.Front.IX_Opened"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_20",
+      "x": 671,
+      "y": 647,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.Front.IX_Closed"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_1",
+      "x": 493,
+      "y": 245,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.MidCover.IX_Opened[6]"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_2",
+      "x": 493,
+      "y": 274,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.MidCover.IX_Closed[6]"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_3",
+      "x": 621,
+      "y": 245,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.MidCover.IX_Opened[7]"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_4",
+      "x": 621,
+      "y": 274,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.MidCover.IX_Closed[7]"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_5",
+      "x": 749,
+      "y": 245,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.MidCover.IX_Opened[8]"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_7",
+      "x": 749,
+      "y": 274,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.MidCover.IX_Closed[8]"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_8",
+      "x": 877,
+      "y": 245,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.MidCover.IX_Opened[9]"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_9",
+      "x": 877,
+      "y": 274,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.MidCover.IX_Closed[9]"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_7",
+      "x": 154,
+      "y": 467,
+      "w": 188,
+      "h": 24,
+      "text": {
+        "de": "Geöffnet =25-B366",
+        "en": "Opended =25-B366",
+        "es": "abierto =25-B366"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_13",
+      "x": 152,
+      "y": 495,
+      "w": 223,
+      "h": 24,
+      "text": {
+        "de": "Geschlossen =25-B367",
+        "en": "Closed =25-B367",
+        "es": "cerrado =25-B367"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_41",
+      "x": 365,
+      "y": 469,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.MidCover.IX_Opened[4]"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_42",
+      "x": 365,
+      "y": 498,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.MidCover.IX_Closed[4]"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_43",
+      "x": 493,
+      "y": 469,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.MidCover.IX_Opened[3]"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_44",
+      "x": 493,
+      "y": 498,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.MidCover.IX_Closed[3]"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_45",
+      "x": 621,
+      "y": 469,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.MidCover.IX_Opened[2]"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_46",
+      "x": 621,
+      "y": 498,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.MidCover.IX_Closed[2]"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_47",
+      "x": 749,
+      "y": 469,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.MidCover.IX_Opened[1]"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_48",
+      "x": 749,
+      "y": 498,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.MidCover.IX_Closed[1]"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_49",
+      "x": 877,
+      "y": 469,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.MidCover.IX_Opened[0]"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_50",
+      "x": 877,
+      "y": 498,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "ScrapFlaps.InOut.MidCover.IX_Closed[0]"
+      }
+    },
+    {
+      "layer": "Layer_29",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    }
+  ]
+}

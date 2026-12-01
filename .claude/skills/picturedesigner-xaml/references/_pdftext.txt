@@ -1,0 +1,1456 @@
+Seite 1
+Schuler.Core.PictureDesigner - XAML-Format
+ 
+ 
+ Schuler.Core.PictureDesigner
+XAML-Exportformat – Referenz für KI-gestützte Generierung
+Diese Dokumentation beschreibt das XAML-Format, das der Schuler.Core.PictureDesigner beim
+Speichern eines Bildes erzeugt. Sie ist als Referenz gedacht, damit andere KI-Modelle anhand dieser
+Beschreibung selbständig gültige PictureDesigner-XAMLs für das SPACE-Projekt erstellen können.
+Grundlage ist der reale Export-Pfad in XamlExport.cs sowie die Markup-Extensions in
+Extensions/MarkupExtensions/. Alle Beispiele stammen aus realen, vom PictureDesigner
+exportierten XAML-Dateien.
+Repository
+schuler.core.picturedesigner
+Solution
+Development/Schuler.Core.PictureDesigner.sln
+Hauptassembly
+Schuler.Core.PictureDesigner
+Export-Klasse
+Schuler.Core.PictureDesigner.Export_Import.XamlExport
+Project-Type (Fokus)
+SPACE
+
+Seite 2
+Schuler.Core.PictureDesigner - XAML-Format
+1. Grundgerüst einer PictureDesigner-XAML
+Jede exportierte Datei folgt einer festen Wurzel-Hierarchie. Der Export wird durch
+XamlExport.Export() orchestriert und erzeugt zuerst Kommentare, dann das UserControl, die
+Resourcen und schließlich den Visual-Tree mit allen Controls in einem Canvas.
+1.1 Datei-Header und Kommentare
+Am Anfang jeder Datei stehen drei XML-Kommentare:
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created with PictureDesigner 1.0.3.163-->
+<!-- 05.05.2026 11:33:38 -->
+<!-- SPG129636/gpnarn03 -->
+1.2 UserControl-Wurzel und Namespaces
+Das Wurzelelement ist immer <UserControl>. Acht Namespaces werden fest am Wurzelelement
+deklariert. Wichtig: der Default-Namespace (winfx/2006/xaml/presentation) wird im realen Export
+als letztes Attribut geschrieben.
+<UserControl xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:ui="http://schemas.modernwpf.com/2019"
+             xmlns:sys="clr-namespace:System;assembly=mscorlib"
+             xmlns:converter="clr-namespace:SC.Lib.Gui.Wpf.Converter;assembly=SC.Lib.Gui.Wpf"
+             xmlns:style="clr-namespace:SC.Lib.Gui.Wpf.Style;assembly=SC.Lib.Gui.Wpf"
+             mc:Ignorable="d" d:DesignHeight="500" d:DesignWidth="1000"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+  ...
+</UserControl>
+Die PictureDesigner-Markup-Extensions (PicDTagBinding, PicDVariableBinding, PicDPDat,
+PicDLocalVariableBinding, PicDSubPage, TextRes, UserLevel) sind über XmlnsDefinition
+in den Default-XAML-Namespace eingebunden – sie werden ohne Prefix verwendet.
+1.3 Größenangabe
+Bei regulären Bildern wird d:DesignHeight="500" / d:DesignWidth="1000" am UserControl
+gesetzt; die echte Bildgröße steht am inneren Canvas (z.B. 1792×792 für SPACE).
+Bei Dialogen entfällt d:DesignHeight/Width; stattdessen wird DialogBorder.DialogSize="..."
+am UserControl gesetzt.
+1.4 Resourcen-Block
+Direkt unter dem UserControl steht ein <UserControl.Resources>-Block. Er enthält:
+ Für jede deklarierte Variable einen <VariableInitializer>.
+ Bei skalierbaren PictureTypes zusätzlich ein <sys:Double x:Key="AppliedScaleFactor">.
+Wenn keine Variablen und keine Skalierung vorhanden sind, schreibt der Export einen leeren
+Resources-Tag:
+<UserControl.Resources />
+Mit Variablen / Skalierung sieht das so aus:
+<UserControl.Resources>
+  <VariableInitializer x:Key="var0"
+                       InitMode="Once"
+                       VariableName="MyVar"
+                       IsLocal="True"
+
+Seite 3
+Schuler.Core.PictureDesigner - XAML-Format
+                       LongValue="0" />
+  <sys:Double x:Key="AppliedScaleFactor">1.5</sys:Double>
+</UserControl.Resources>
+Attribut
+Bedeutung
+x:Key
+Eindeutiger Resource-Name (z.B. var0, var1, ...).
+InitMode
+Once | Always.
+VariableName
+Name der referenzierten Variable.
+IsLocal
+True = Bild-lokal (PicDLocalVariableBinding), False = global.
+DoubleValue
+Initialwert bei DataType Double.
+LongValue
+Initialwert bei DataType Long.
+BoolValue
+Initialwert bei DataType Bool.
+StringValue
+Initialwert bei DataType String.
+1.5 Visueller Container
+Unter dem Resources-Block folgt der Container. Für SPACE ist es <BorderSimple
+Fill="Color_L">, innen ein <Canvas> mit fester Größe:
+<BorderSimple Fill="Color_L">
+  <Canvas Width="1792" Height="792">
+    <!-- alle Controls hier -->
+  </Canvas>
+</BorderSimple>
+Für Dialoge wird zusätzlich ein <DialogBorder> dazwischengeschoben:
+<BorderSimple Fill="Color_L">
+  <DialogBorder Title="{TextRes  Key=DialogTitle, Category=SC.PicD.MyProj, BindingFallbackValue=Title}"
+                Button1Visibility="Collapsed"
+                Button2Visibility="Collapsed">
+    <Canvas>
+      <!-- Controls -->
+    </Canvas>
+  </DialogBorder>
+</BorderSimple>
+Hinweis: Andere Project-Types schreiben einen anderen Container. Für Desktop ist es <DtBorder>; für BigView
+ist es <BorderSimple> ohne Fill. Diese Doku fokussiert auf SPACE.
+1.6 SPACE-PictureTypes (Canvas-Größen)
+Der SpacePictureTypeProvider legt fest, welche Bildgrößen und welcher äußere Container im Export
+verwendet werden. Die Tabelle zeigt alle 12 verfügbaren PictureTypes: Width/Height ist die Gesamtgröße
+des Bildes (mit Rahmen), ContentWidth/ContentHeight ist die Innengröße und gleichzeitig der Wert, der
+im Export an den <Canvas> geschrieben wird. IsDialog = ja bedeutet, dass <DialogBorder>
+verwendet und DialogBorder.DialogSize gesetzt wird; sonst <BorderSimple>.
+Klasse / Name
+Width × Height
+ContentW × ContentH
+ProjectType
+IsDialog (DialogSize)
+Skalierung
+StandardPictureType
+("Standard")
+1920×1080
+1792×792
+Space
+nein
+nein
+StatusScreenPictureType
+("StatusScreen")
+880×792
+880×792
+Space
+nein
+nein
+ActValScreenPictureType
+("ActValScreen")
+840×120
+800×104
+Space
+nein
+nein – aber Sonder-Canvas-Margin (8,8,32,8)
+CompactViewScreenPictureType
+("CompactViewScreen")
+1148×632
+1148×632
+Space
+nein
+nein
+CompactActValScreenPictureType
+("CompactActValScreen")
+501×122
+501×122
+Space
+nein
+nein – Light-Palette
+
+Seite 4
+Schuler.Core.PictureDesigner - XAML-Format
+Klasse / Name
+Width × Height
+ContentW × ContentH
+ProjectType
+IsDialog (DialogSize)
+Skalierung
+BigViewScreenPictureType
+("BigViewScreen")
+1920×1080
+1920×1080
+BigView
+nein
+ja (Position-basiert ab x≥280)
+Zooms: 1, 1.25, 1.5, 1.75, 2
+DialogFullPictureType
+("Dialog-Full")
+1792×792
+1739×707
+Space
+ja (Full)
+nein
+DialogHalfPictureScreen
+("Dialog-Half")
+896×792
+843×707
+Space
+ja (Half)
+nein
+DialogThirdPictureType
+("Dialog-Third")
+600×792
+544×707
+Space
+ja (Third)
+nein
+DialogThird23HeightPictureType
+("Dialog-Third 2/3 Height")
+597×528
+544×443
+Space
+ja (Third_2_3_Height)
+nein
+DialogThird13HeightPictureType
+("Dialog-Third 1/3 Height")
+597×264
+544×179
+Space
+ja (Third_1_3_Height)
+nein
+CustomizeScreenPictureType
+("CustomizeScreen")
+frei (Default 880×792)
+= Width × Height
+Space
+nein
+nein – einziger Typ mit IsPictureSizeEditable=true
+Wirkung im Export:
+ Bei nicht-Dialog-Typen schreibt der Export d:DesignHeight="500" und d:DesignWidth="1000"
+am UserControl, und Width/Height am Canvas mit den Content-Maßen.
+ Bei Dialog-Typen wird stattdessen DialogBorder.DialogSize="..." gesetzt (Werte: Full, Half,
+Third, Third_2_3_Height, Third_1_3_Height); der Canvas erhält keine Width/Height-Attribute
+mehr.
+ Bei BigViewScreen wird der Container <BorderSimple> ohne Fill geschrieben; ProjectType ist
+BigView.
+ Bei ActValScreen erhält der Canvas zusätzlich ein Margin="8,8,41,8"-Attribut
+(GetPictureMargin()).
+ Bei scalable-Typen (BigView) wird <sys:Double x:Key="AppliedScaleFactor"> in den
+Resourcen-Block aufgenommen und SPACEGeometry.ScaleFactor an alle skalierbaren Controls
+gesetzt (siehe 2.2).
+Beispiel-Headerausschnitte je PictureType:
+<!-- StandardPictureType -->
+<UserControl ... d:DesignHeight="500" d:DesignWidth="1000" ...>
+ <UserControl.Resources />
+ <BorderSimple Fill="Color_L">
+  <Canvas Width="1792" Height="792"> ... </Canvas>
+ </BorderSimple>
+</UserControl>
+<!-- DialogHalfPictureScreen -->
+<UserControl ... DialogBorder.DialogSize="Half" ...>
+ <UserControl.Resources />
+ <BorderSimple Fill="Color_L">
+  <DialogBorder Title="{TextRes  Key=DialogTitle, Category=SC.PicD.MyProj, BindingFallbackValue=Title}"
+                Button1Visibility="Collapsed" Button2Visibility="Collapsed">
+   <Canvas> ... </Canvas>
+  </DialogBorder>
+ </BorderSimple>
+</UserControl>
+<!-- ActValScreenPictureType -->
+<UserControl ... d:DesignHeight="500" d:DesignWidth="1000" ...>
+ <UserControl.Resources />
+ <BorderSimple Fill="Color_L">
+  <Canvas Width="800" Height="104" Margin="8,8,41,8"> ... </Canvas>
+ </BorderSimple>
+</UserControl>
+<!-- BigViewScreenPictureType (scalable) -->
+<UserControl ... d:DesignHeight="500" d:DesignWidth="1000" ...>
+ <UserControl.Resources>
+  <sys:Double x:Key="AppliedScaleFactor">1</sys:Double>
+ </UserControl.Resources>
+
+Seite 5
+Schuler.Core.PictureDesigner - XAML-Format
+ <BorderSimple>
+  <Canvas Width="1920" Height="1080"> ... </Canvas>
+ </BorderSimple>
+</UserControl>
+
+Seite 6
+Schuler.Core.PictureDesigner - XAML-Format
+2. Aufbau eines Control-Elements
+Jedes Control wird als eigenes XML-Element unterhalb des <Canvas> geschrieben. Der Export ruft intern
+WriteStartElement(prefix, localName, namespace) auf, wobei prefix und localName beide
+auf den TechnicalName der Control-Klasse gesetzt werden. Ergebnis ist die
+<TechnicalName:TechnicalName>-Form mit einem inline-Namespace am Element selbst:
+<BarGraphSimple:BarGraphSimple x:Name="BarGraphSimple"
+    Canvas.Left="448" Canvas.Top="8"
+    Panel.ZIndex="1" Visibility="Visible" IsHitTestVisible="False"
+    Width="224" Height="224"
+    Value="50"
+    UpperWarningThreshold="80" UpperErrorThreshold="90"
+    LowerWarningThreshold="20" LowerErrorThreshold="10"
+    xmlns:BarGraphSimple="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+Hinweis: Der Prefix entspricht immer dem TechnicalName des Controls – auch für Standard-Controls wie
+BarGraphSimple oder RectangleSimple. Es gibt keine thematischen Prefix wie hyd: oder safety:; das wäre
+kein gültiger Export.
+2.1 Standard-Properties (an JEDEM Control)
+Diese Properties erzeugt der PropertyFactory-Mechanismus für alle Controls. Die fett markierten werden
+im realen Export fast immer geschrieben – auch dann, wenn sie auf dem Default-Wert stehen, weil sie zur
+Bild-Topologie gehören:
+Property im Modell
+XAML-Attribut
+Bemerkung
+ControlNameInPicD
+x:Name
+Pflicht; entspricht der Control-ID.
+X
+Canvas.Left
+Pflicht; Position vom linken Canvas-Rand in Pixel.
+Y
+Canvas.Top
+Pflicht; Position vom oberen Canvas-Rand in Pixel.
+Layer
+Panel.ZIndex
+Schicht; im realen Export meist Panel.ZIndex="1".
+Visibility
+Visibility
+Wird IMMER geschrieben (Visible | Collapsed | Hidden) – auch als Default.
+IsHitTestVisible
+IsHitTestVisible
+Bei nicht-clickable Controls auf False; sonst weglassen.
+Width
+Width
+Pflicht; Breite in Pixel.
+Height
+Height
+Pflicht; Höhe in Pixel.
+LinkedMarker
+LineMarker.LinkedMarker
+Nur wenn an einen LineMarker gekoppelt.
+Die Reihenfolge der Attribute im Export ist stabil: zuerst x:Name, dann Position, dann Panel.ZIndex,
+Visibility, IsHitTestVisible, dann Width/Height, dann die kontroll-spezifischen Properties,
+ganz am Ende der xmlns:Prefix-Eintrag.
+2.2 Skalierbarkeit
+Bei Bildtypen, die IScalablePictureType implementieren, wird zusätzlich ein Attribut
+SPACEGeometry.ScaleFactor="{StaticResource AppliedScaleFactor}" an das Control
+angehängt – die Resource selbst steht im UserControl.Resources-Block (siehe 1.4).
+2.3 Properties die NIE ins XAML kommen
+ ControlNameInPicD – wird zu x:Name.
+ VisibilityInPicD – rein interner Designer-Status.
+ Properties mit IScExpressionBinding werden nicht als Attribut, sondern als Sub-Node
+(BoolExpression) geschrieben – siehe Abschnitt 4.
+ Properties mit Default-Wert und ohne explizite WriteDefault-Markierung – mit Ausnahme von
+Visibility.
+
+Seite 7
+Schuler.Core.PictureDesigner - XAML-Format
+3. Markup Extensions und Bindings
+Werte können entweder als literaler String (z.B. Width="120") oder als Markup-Extension (z.B.
+Value="{PicDTagBinding T1}") geschrieben werden. Die Auswahl richtet sich nach dem
+konfigurierten IScBinding der Property.
+3.1 PicDTagBinding
+Verbindet ein Property mit einem PLC-Tag. Generiert von XamlExport.GetTagBindingString().
+Wichtig: Im realen Export steht kein Leerzeichen nach dem Komma; das Format ist also
+{PicDTagBinding TagName,FallbackValue=...} und nicht {PicDTagBinding TagName,
+FallbackValue=...}.
+{PicDTagBinding TagName,FromHMI=OtherTag,FallbackValue=0,
+                UpdateSourceEvent=Actuated,InvertBool=true}
+Parameter
+Bedeutung
+1. Position
+Tag-Name (Pfad); Pflicht; ohne Schlüssel-Name.
+FromHMI
+Rückschreib-Tag (Two-Way) bei Eingabe-Controls.
+FallbackValue
+Wert wenn Tag nicht verfügbar – beliebiger String.
+UpdateSourceEvent
+Actuated = Update beim Loslassen statt sofort.
+InvertBool
+Bool-Wert invertieren.
+Sonderzeichen im Tag-Namen werden gemäß Escape() ersetzt: , → %C%, = → %E%, ' → %A%.
+Tag-Pfad-Konventionen
+Tag-Pfade folgen bestimmten Konventionen, die KIs beim Generieren kennen sollten:
+Pfad-Bestandteil
+Bedeutung / Beispiel
+X0_PLC.…
+Voll-qualifizierter PLC-Pfad (Maschine X0).
+#.…
+Platzhalter für die aktuelle Komponente; wird zur Laufzeit ersetzt (z.B. #.Hmi_Data.Mot[1].Speed).
+[index]
+Array-Index in einer Struktur (z.B. GraphInfos[0].StepsCount oder Mot[1].Speed).
+.ToHMI.…
+Lese-Pfad einer HMI-Struktur (Werte vom PLC zur HMI).
+.FromHMI.…
+Schreib-Pfad einer HMI-Struktur (Werte von HMI zum PLC).
+.Value / .Visible / .MinValue / .MaxValue
+Standard-Subfelder einer HMI-Struktur.
+.UpperLimitWarning.Value / .UpperLimitError.Value
+Schwellwerte einer HMI-Struktur.
+.DecimalPlaces / .Unit
+Numerische Anzeige-Metadaten.
+Value="{PicDTagBinding X0_PLC.G7_HMI.GraphInfos[0].StepsCount,FallbackValue=9999}"
+Value="{PicDTagBinding #.Hmi_Data.Mot[1].RmsCurrentRelativ.ToHMI.ActValue.Value,FallbackValue=0}"
+MinValue="{PicDTagBinding #.Hmi_Data.Mot[1].RmsCurrentRelativ.ToHMI.MinValue,FallbackValue=0}"
+Visibility="{PicDTagBinding #.Hmi_Data.Mot[1].DriveDiagNumber.ToHMI.Visible,FallbackValue=Visible}"
+3.2 PicDVariableBinding und PicDLocalVariableBinding
+Bindet an eine Bild-Variable. Local = Variable lebt nur während das Bild offen ist (ScreenVar = true), sonst
+global. Wird die Variable lokal verwendet, muss sie im UserControl.Resources-Block als
+VariableInitializer deklariert sein.
+{PicDVariableBinding MyGlobalVar,FallbackValue=0}
+{PicDLocalVariableBinding MyLocalVar,FallbackValue=0}
+3.3 PicDPDat
+Liefert ein Produkt-Daten-Objekt (PDat) als DataContext oder als konkreten Wert. Verwendung typisch:
+DataContext="{PicDPDat ProductionData/Recipe1,FallbackValue=}"
+Value="{PicDPDat ProductionData/Recipe1,Property=Speed,FallbackValue=0}"
+
+Seite 8
+Schuler.Core.PictureDesigner - XAML-Format
+Parameter
+Bedeutung
+1. Position
+PDat-Pfad.
+Property
+(optional) Eigenschaftsname am PDat-Objekt.
+FallbackValue
+Defaultwert; darf leer sein (FallbackValue=).
+3.4 TextRes
+Resource-basierte Text-Übersetzung über das TextSystem.
+{TextRes  Key=42, Category=SC.PicD.MyProject.Texts, BindingFallbackValue=Hallo Welt }
+Hinweis: Das Doppel-Leerzeichen nach TextRes (TextRes··Key=...) ist im realen Export-Output enthalten und
+sollte beibehalten werden.
+3.5 UserLevel
+{UserLevel Key=AdminLevel, Category=SC.PicD.MyProject.Users, FallbackValue=2 }
+3.6 PicDSubPage
+Markup-Extension für Querverweise zwischen Sub-Pages (Quell-Seite). Die Ziel-Seite verwendet ein
+normales WPF-Binding.
+<!-- Source-Side -->
+{PicDSubPage MySubPage, XamlTarget=Foo.xaml}
+<!-- Target-Side -->
+{Binding SubPages[MySubPage]}
+3.7 Standard-WPF-Binding
+Wird verwendet für:
+ Command-Bindings: Command="{Binding SetTagCommand}". Der ehemalige Name
+SetValueCommand wird beim Export auf SetTagCommand gemappt. Bei CommandName=="None" wird
+das Property komplett weggelassen.
+ LinkedMarker: LineMarker.LinkedMarker="{Binding ElementName=LineMarker}".
+ SubPage-Target: {Binding SubPages[Name]}.
+
+Seite 9
+Schuler.Core.PictureDesigner - XAML-Format
+4. Spezielle Property-Pattern
+4.1 Attached Properties
+Erkennbar durch einen Punkt im Property-Namen (Owner.Property). Häufige Attached Properties:
+Attached Property
+Verwendung
+Canvas.Left / Canvas.Top
+Position (immer).
+Panel.ZIndex
+Layer (im realen Export meist 1).
+LineMarker.LinkedMarker
+Verknüpfung mit einem LineMarker.
+SPACEGeometry.ScaleFactor
+Skalierungs-Anbindung.
+MfaProperties.FunctionNumber
+MFA-Function-Nummer (UcFunctionButton).
+MfaProperties.Component
+MFA-Komponente.
+MfaProperties.SelectedMfaFunction
+Aktuelle MFA-Function.
+MfaProperties.MfaMode
+MFA-Modus (UcModeButton).
+MfaProperties.OptionIndex
+Index des Options-Buttons (UcOptionButton).
+MfaProperties.InitForPicD
+Wird bei UcMfaButtons IMMER auf "true" gesetzt.
+PicDSynoptics.Address
+Synoptik-Adresse (UcSynPopup, UcSynopticControl).
+PicDSynoptics.Invert
+Bool invertieren.
+PicDS7G.GraphBlockName
+S7Graph-Block (UcGraphOverview).
+SubPageProperties.SelectedSubPage
+Aktuell sichtbare SubPage am ContentControl.
+SubPageProperties.OverrideComponent
+Übersteuerung der Komponente.
+SubPageProperties.SubPages
+Sub-Node mit PicDSubPageCollection.
+ComboBoxProperties.SelectedValue
+Wert-Binding der ComboBoxUserLock.
+ComboBoxProperties.ValueSelection
+Sub-Node mit Auswahlquelle.
+VLogProperties.ControlName
+Value-Log-Identifier (UcValueLogClient*).
+4.2 PDat-DataContext
+PDat-Controls erhalten ihren Datenkontext über das DataContext-Property. Wird ein
+VmAttachedProperty mit Flag IsPdatDataContextPropertie gesetzt, schreibt der Export
+entweder ein DataContext-Attribut oder einen entsprechenden Sub-Node:
+<PDatTextBox:PDatTextBox x:Name="PDatTextBox1"
+    Canvas.Left="0" Canvas.Top="0"
+    Panel.ZIndex="1" Visibility="Visible" Width="200" Height="32"
+    DataContext="{PicDPDat MyPath,FallbackValue=}"
+    xmlns:PDatTextBox="clr-namespace:SC.PDat.Client.Gui.Desktop;assembly=SC.PDat.Client" />
+4.3 Command und CommandParameter
+Beide werden zusammen behandelt. Wird ein Command (z.B. SetTagCommand) gebunden, schreibt der
+Export:
+Command="{Binding SetTagCommand}"
+CommandParameter="MyTag@1"
+Bei CommandName=="None" wird weder Command noch CommandParameter exportiert.
+4.4 BoolExpression als Sub-Node
+Soll ein Bool-Property (z.B. Visibility, IsEnabled) durch eine Bool-Expression aus mehreren Tags
+gesteuert werden, schreibt XamlExpressionExport einen Sub-Node anstelle eines Attributes:
+<BarGraphSimple:BarGraphSimple x:Name="Bar1"
+
+Seite 10
+Schuler.Core.PictureDesigner - XAML-Format
+    Canvas.Left="0" Canvas.Top="0" Panel.ZIndex="1"
+    Width="160" Height="80"
+    xmlns:BarGraphSimple="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf">
+  <BarGraphSimple:BarGraphSimple.Visibility>
+    <BoolExpression Expression="$0 AND NOT $1">
+      <BoolExpression.ResultOption>
+        <ResultOption TrueValue="Visible" FalseValue="Collapsed" />
+      </BoolExpression.ResultOption>
+      <BoolParameter Value="{PicDTagBinding Tag1}" />
+      <BoolParameter Value="{PicDTagBinding Tag2}" />
+    </BoolExpression>
+  </BarGraphSimple:BarGraphSimple.Visibility>
+</BarGraphSimple:BarGraphSimple>
+$0, $1 usw. sind Platzhalter für die BoolParameter-Einträge in Reihenfolge.
+4.5 TextCategory bei TextListBinding
+Wird ein TextListControl an eine Textliste gebunden, schreibt der Export TextCategory als literalen
+String (keine Markup-Extension). Das Format ist:
+TextCategory="SC.PicD.MyProject.Texts::TextList1"
+TextCategory="SC.PicD.TEST_TEXTLIST::TextList1"
+TextCategory="SC.PicD.H_Serv_ValveCharacteristic::Valves"
+Die ::-Notation trennt Kategorie und konkrete TextList. Identisches Format gilt für
+<TextCategoryDescription Category="..." /> in ComboBox-Sub-Nodes.
+4.6 FromHmi (Two-Way bei Eingabe-Controls)
+Eingabe-Controls wie ValueBoxUserLock, CheckBoxUserLock oder RadioButtonUserLock haben
+intern zwei Properties für dasselbe Konzept (Value und FromHmi.Value; bzw. IsChecked und
+FromHmi.IsChecked). Beim Export werden diese in einen PicDTagBinding mit zusätzlichem
+FromHMI=-Parameter zusammengeführt:
+Value="{PicDTagBinding ReadTag,FromHMI=WriteTag,UpdateSourceEvent=Actuated,FallbackValue=0}"
+
+Seite 11
+Schuler.Core.PictureDesigner - XAML-Format
+5. Container-Controls mit Sub-Nodes
+Manche Controls schreiben zusätzlich zu ihren Attributen Kind-Elemente. Das wird in
+WriteSubNodesForProperty() behandelt.
+5.1 ContentControl mit Sub-Pages
+ContentControl ist das einzige Control, das aus dem System-Namespace stammt:
+clr-namespace:System.Windows.Controls;assembly=PresentationFramework.
+<ContentControl:ContentControl x:Name="MainContent"
+    Canvas.Left="312" Canvas.Top="136"
+    Panel.ZIndex="1" Visibility="Visible"
+    Width="440" Height="168"
+    SubPageProperties.SelectedSubPage="Sub2A.xaml"
+    ClipToBounds="True"
+    xmlns:ContentControl="clr-namespace:System.Windows.Controls;assembly=PresentationFramework">
+  <SubPageProperties.SubPages>
+    <PicDSubPageCollection>
+      <PicDSubPage Index="0" XamlFile="Sub2A.xaml" />
+      <PicDSubPage Index="1" XamlFile="Sub2B.xaml" />
+    </PicDSubPageCollection>
+  </SubPageProperties.SubPages>
+</ContentControl:ContentControl>
+5.2 ComboBox-Varianten
+Für PDatComboBox, ComboBoxUserLock und DtCombobox gibt es zwei Modi.
+Variante A – Textliste:
+<ComboBoxUserLock:ComboBoxUserLock x:Name="cb1"
+    Canvas.Left="192" Canvas.Top="192" Panel.ZIndex="1"
+    Visibility="Visible" Width="224" Height="32"
+    ComboBoxProperties.SelectedValue="{PicDTagBinding #.Project.Mode,FallbackValue=}"
+    xmlns:ComboBoxUserLock="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf">
+  <ComboBoxProperties.ValueSelection>
+    <TextCategoryDescription Category="SC.PicD.TEST_TEXTLIST::TextList1" />
+  </ComboBoxProperties.ValueSelection>
+</ComboBoxUserLock:ComboBoxUserLock>
+Variante B – Bildliste (Format der ValueList im Modell: Index:Pfad;Index:Pfad;...):
+<PDatComboBox:PDatComboBox x:Name="cb2"
+    Canvas.Left="0" Canvas.Top="0" Panel.ZIndex="1" Visibility="Visible"
+    Width="224" Height="32"
+    xmlns:PDatComboBox="clr-namespace:SC.PDat.Client.Gui.Desktop;assembly=SC.PDat.Client">
+  <ComboBoxProperties.ValueSelection>
+    <TextKeyValueList>
+      <TextKeyValue Value="1" Category="#SCImage#" Key="Play.svg" />
+      <TextKeyValue Value="2" Category="#SCImage#" Key="Stop.svg" />
+    </TextKeyValueList>
+  </ComboBoxProperties.ValueSelection>
+</PDatComboBox:PDatComboBox>
+Wenn keine ValueList gesetzt ist, schreibt der Export trotzdem einen leeren Sub-Node:
+<ComboBoxProperties.ValueSelection>
+  <TextKeyValueList />
+</ComboBoxProperties.ValueSelection>
+5.3 ImageListSimple / DtImageList
+Format der ImageList-Property im Modell: Index:[Transformation:]Path;Index:Path;...
+<ImageListSimple:ImageListSimple x:Name="img1"
+    Canvas.Left="0" Canvas.Top="0" Panel.ZIndex="1" Visibility="Visible"
+    IsHitTestVisible="False" Width="96" Height="96"
+
+Seite 12
+Schuler.Core.PictureDesigner - XAML-Format
+    SelectedIndex="-1" DefaultImage="broken_image.svg"
+    xmlns:ImageListSimple="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf">
+  <ImageObject Index="1" Path="Play.svg" />
+  <ImageObject Index="2" Path="Stop.svg" ImageTransformation="Rotate180" />
+</ImageListSimple:ImageListSimple>
+Hinweis: DtImageList verwendet <DtImageObject> statt <ImageObject>.
+5.4 PicDTabControl
+<PicDTabControl:PicDTabControl x:Name="tabs"
+    Canvas.Left="0" Canvas.Top="0" Panel.ZIndex="1" Visibility="Visible"
+    Width="800" Height="600"
+    xmlns:PicDTabControl="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf">
+  <PicDTabItem Text="{TextRes  Key=0, Category=SC.PicD.MyProj.Tabs}"
+               XamlFile="Tab1.xaml" OverrideComponent="X1" />
+  <PicDTabItem Text="{TextRes  Key=1, Category=SC.PicD.MyProj.Tabs}"
+               XamlFile="Tab2.xaml" />
+</PicDTabControl:PicDTabControl>
+
+Seite 13
+Schuler.Core.PictureDesigner - XAML-Format
+6. Control-Katalog
+Pro Control: was es kann, was es typischerweise braucht und ein konkretes XAML-Beispiel.
+Default-Größen sind Richtwerte aus dem Repo – Width/Height können jederzeit überschrieben werden.
+Alle Beispiele verwenden die TechnicalName-als-Prefix-Konvention und enthalten die obligatorischen
+Standard-Attribute (x:Name, Canvas.Left/Top, Panel.ZIndex, Visibility, Width/Height) plus
+den inline-xmlns:Prefix-Eintrag.
+6.1 Standard-Controls (SC.Lib.Gui.Wpf)
+Namespace: clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf
+AngleChart
+Default-Größe
+296×296
+Was es kann
+Winkel-Diagramm mit zwei Wertepaaren je Achse (X1Value1, X1Value2, X2Value1, X2Value2 usw.).
+Properties:
+Property
+Typ / Bindings
+ActualValue
+Numerisch; Literal oder PicDTagBinding.
+X1Value1From / X1Value1To
+Erste Wertegrenzen für X1.
+X1Value2From / X1Value2To
+Zweite Wertegrenzen für X1.
+X2Value1From..To, X2Value2From..To
+Wertgrenzen X2.
+Y1.../Y2...
+Wertgrenzen Y1, Y2 (jeweils Value1 + Value2).
+Z1.../Z2...
+Wertgrenzen Z1, Z2.
+<AngleChart:AngleChart x:Name="AngleChart"
+    Canvas.Left="80" Canvas.Top="72" Panel.ZIndex="1"
+    Visibility="Visible" IsHitTestVisible="False"
+    Width="296" Height="296"
+    ActualValue="98.98"
+    X1Value1From="280" X1Value1To="60"
+    X1Value2From="100" X1Value2To="240"
+    Y1Value1From="200" Y1Value1To="280"
+    Z1Value1From="260" Z1Value1To="330"
+    xmlns:AngleChart="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+AngularPosition / AngularPositionCompact
+Default-Größe
+200×200 (Compact: 96×96)
+Was es kann
+Anzeige der Winkelposition in Grad. Wichtig: Property heißt Angle (nicht Value)!
+Properties:
+Property
+Typ / Bindings
+Angle
+Numerisch (Grad); PicDTagBinding.
+MinValue / MaxValue
+Wertegrenzen (optional).
+<AngularPosition:AngularPosition x:Name="AngularPosition"
+    Canvas.Left="584" Canvas.Top="312" Panel.ZIndex="1"
+    Visibility="Visible" IsHitTestVisible="False"
+    Width="200" Height="200"
+    Angle="{PicDTagBinding X0_PLC.PlcWatchdogCounterFromHMI,FallbackValue=0}"
+    xmlns:AngularPosition="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+BarGraphSimple
+Default-Größe
+224×224
+Was es kann
+Vertikaler Balken mit oberen und unteren Schwellwerten (Warning/Error oben und unten).
+Properties:
+
+Seite 14
+Schuler.Core.PictureDesigner - XAML-Format
+Property
+Typ / Bindings
+Value
+Numerisch; Literal oder PicDTagBinding.
+MinValue / MaxValue
+Wertegrenzen.
+UpperWarningThreshold / UpperErrorThreshold
+Obere Schwellwerte.
+LowerWarningThreshold / LowerErrorThreshold
+Untere Schwellwerte.
+<BarGraphSimple:BarGraphSimple x:Name="BarGraphSimple"
+    Canvas.Left="448" Canvas.Top="8" Panel.ZIndex="1"
+    Visibility="Visible" IsHitTestVisible="False"
+    Width="224" Height="224"
+    Value="50"
+    UpperWarningThreshold="80" UpperErrorThreshold="90"
+    LowerWarningThreshold="20" LowerErrorThreshold="10"
+    xmlns:BarGraphSimple="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+Boller
+Default-Größe
+42×28
+Was es kann
+Indikator (z.B. Kollision, Status). Bool-basiert.
+Properties:
+Property
+Typ / Bindings
+Value
+Bool; PicDTagBinding (mit InvertBool möglich).
+LineMarker.LinkedMarker
+Anbindung an einen LineMarker im selben Bild.
+<Boller:Boller x:Name="Boller1" Canvas.Left="0" Canvas.Top="0"
+    Panel.ZIndex="1" Visibility="Visible" Width="42" Height="28"
+    LineMarker.LinkedMarker="{Binding ElementName=LineMarker1}"
+    Value="{PicDTagBinding Plant.M1.Coll}"
+    xmlns:Boller="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+ButtonInvisible
+Default-Größe
+184×32
+Was es kann
+Unsichtbare klickbare Fläche; überlappt grafische Elemente.
+Properties:
+Property
+Typ / Bindings
+Command
+{Binding SetTagCommand}
+CommandParameter
+Tag@Wert (literal).
+LinkedMarker
+Optional.
+<ButtonInvisible:ButtonInvisible x:Name="BtnInv1"
+    Canvas.Left="0" Canvas.Top="0" Panel.ZIndex="1" Visibility="Visible"
+    Width="184" Height="32"
+    Command="{Binding SetTagCommand}"
+    CommandParameter="Plant.M1.Start@1"
+    xmlns:ButtonInvisible="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+ButtonUserLock / ButtonLedUserLock
+Default-Größe
+184×32 / 184×48
+Was es kann
+Standard-Button mit User-Lock; Led-Variante zeigt zusätzlich einen Status.
+Properties:
+Property
+Typ / Bindings
+Content
+String oder TextRes.
+Command
+{Binding SetTagCommand}.
+CommandParameter
+Tag@Wert (literal).
+RequiredUserLevel
+{UserLevel ...} (optional).
+LinkedMarker
+Optional.
+
+Seite 15
+Schuler.Core.PictureDesigner - XAML-Format
+<ButtonLedUserLock:ButtonLedUserLock x:Name="BtnStart"
+    Canvas.Left="816" Canvas.Top="352" Panel.ZIndex="1" Visibility="Visible"
+    Width="184" Height="48" Content="Enter text"
+    xmlns:ButtonLedUserLock="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+CheckBoxUserLock
+Default-Größe
+184×32
+Was es kann
+Checkbox mit User-Lock; Two-Way über FromHmi-Property.
+Properties:
+Property
+Typ / Bindings
+IsChecked
+Bool; PicDTagBinding (FromHMI=...).
+Content
+String / TextRes.
+Command
+{Binding SetTagCommand}.
+RequiredUserLevel
+{UserLevel ...}.
+<CheckBoxUserLock:CheckBoxUserLock x:Name="Chk1"
+    Canvas.Left="0" Canvas.Top="0" Panel.ZIndex="1" Visibility="Visible"
+    Width="184" Height="32" Content="Auto"
+    IsChecked="{PicDTagBinding Plant.M1.Auto,FromHMI=Plant.M1.AutoSet}"
+    xmlns:CheckBoxUserLock="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+ComboBoxUserLock
+Default-Größe
+224×32
+Was es kann
+Auswahl-Combobox mit User-Lock. Wert wird über die Attached Property ComboBoxProperties.SelectedValue gebunden. Auswahlquelle als Sub-Node.
+Properties:
+Property
+Typ / Bindings
+ComboBoxProperties.SelectedValue
+Attached; PicDTagBinding (oft mit FromHMI).
+RequiredUserLevel
+{UserLevel ...}.
+Sub-Node
+ComboBoxProperties.ValueSelection (Pflicht; siehe 5.2).
+<ComboBoxUserLock:ComboBoxUserLock x:Name="Cb1"
+    Canvas.Left="104" Canvas.Top="128" Panel.ZIndex="1" Visibility="Visible"
+    Width="640" Height="32"
+    ComboBoxProperties.SelectedValue=
+        "{PicDTagBinding #.Hmi_Administration.General.FromHmi.ProjectSpecifical.ValveChar.NumberVKL,FallbackValue=}"
+    xmlns:ComboBoxUserLock="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf">
+  <ComboBoxProperties.ValueSelection>
+    <TextCategoryDescription Category="SC.PicD.H_Serv_ValveCharacteristic::Valves" />
+  </ComboBoxProperties.ValueSelection>
+</ComboBoxUserLock:ComboBoxUserLock>
+EllipseSimple / RectangleSimple
+Default-Größe
+96×96
+Was es kann
+Reine Form-Elemente (statische Hintergründe, Rahmen).
+Properties:
+Property
+Typ / Bindings
+Fill
+Color_F / Color_L / Brush-Resource.
+Stroke
+Color_F / Color_L / Brush-Resource.
+StrokeThickness
+Double.
+<RectangleSimple:RectangleSimple x:Name="Bg1"
+    Canvas.Left="0" Canvas.Top="0" Panel.ZIndex="1" Visibility="Visible"
+    IsHitTestVisible="False"
+    Width="200" Height="80" StrokeThickness="1"
+    Fill="Color_F" Stroke="Color_F"
+    xmlns:RectangleSimple="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+<EllipseSimple:EllipseSimple x:Name="Lamp1"
+
+Seite 16
+Schuler.Core.PictureDesigner - XAML-Format
+    Canvas.Left="220" Canvas.Top="0" Panel.ZIndex="1" Visibility="Visible"
+    IsHitTestVisible="False"
+    Width="64" Height="64" StrokeThickness="1"
+    Fill="Color_F" Stroke="Color_F"
+    xmlns:EllipseSimple="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+ImageSimple
+Default-Größe
+48×48
+Was es kann
+Statisches Einzelbild (SVG / PNG aus dem Image-Pool).
+Properties:
+Property
+Typ / Bindings
+ImagePath
+Dateiname (z.B. "Alarm.svg").
+<ImageSimple:ImageSimple x:Name="ImgPlay"
+    Canvas.Left="0" Canvas.Top="0" Panel.ZIndex="1" Visibility="Visible"
+    IsHitTestVisible="False" Width="48" Height="48" ImagePath="Alarm.svg"
+    xmlns:ImageSimple="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+ImageListSimple
+Default-Größe
+96×96
+Was es kann
+Bildliste, ausgewählt durch SelectedIndex; Sub-Nodes ImageObject (siehe 5.3).
+Properties:
+Property
+Typ / Bindings
+DefaultImage
+Fallback-Bild (z.B. "broken_image.svg").
+SelectedIndex
+Int / PicDTagBinding / VarBinding (Long); -1 = unselected.
+Sub-Nodes
+ImageObject Index/Path/[ImageTransformation].
+<ImageListSimple:ImageListSimple x:Name="ImgList1"
+    Canvas.Left="0" Canvas.Top="0" Panel.ZIndex="1" Visibility="Visible"
+    IsHitTestVisible="False" Width="96" Height="96"
+    SelectedIndex="-1" DefaultImage="broken_image.svg"
+    xmlns:ImageListSimple="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf">
+  <ImageObject Index="1" Path="Play.svg" />
+  <ImageObject Index="2" Path="Stop.svg" />
+</ImageListSimple:ImageListSimple>
+LineMarker
+Default-Größe
+320×40
+Was es kann
+Sichtbarer/unsichtbarer Marker, an den andere Controls per LinkedMarker gekoppelt werden (Gruppen-Aufruf-Pattern).
+Properties: keine spezifischen über die Standard-Properties hinaus. Wichtig ist x:Name, da andere
+Controls per ElementName darauf referenzieren.
+<LineMarker:LineMarker x:Name="LineMarker1"
+    Canvas.Left="0" Canvas.Top="0" Panel.ZIndex="1" Visibility="Visible"
+    Width="320" Height="40"
+    xmlns:LineMarker="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+RadioButtonUserLock
+Default-Größe
+184×32
+Was es kann
+Radio-Button (mit GroupName); User-Lock.
+Properties:
+Property
+Typ / Bindings
+IsChecked
+Bool; PicDTagBinding (FromHMI möglich).
+GroupName
+String.
+Content
+String / TextRes.
+IsEnabled
+Bool / BoolExpression.
+
+Seite 17
+Schuler.Core.PictureDesigner - XAML-Format
+<RadioButtonUserLock:RadioButtonUserLock x:Name="Rb1"
+    Canvas.Left="0" Canvas.Top="0" Panel.ZIndex="1" Visibility="Visible"
+    Width="184" Height="32" Content="Manual" GroupName="Mode"
+    IsChecked="{PicDTagBinding Plant.M1.IsManual,FromHMI=Plant.M1.SetManual}"
+    xmlns:RadioButtonUserLock="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+TextBlockControl / TextBlockDebug
+Default-Größe
+128×32 / 128×24
+Was es kann
+Anzeige von statischem oder gebundenem Text. Debug-Variante ist nur im Debug-Modus sichtbar (PicDDebugBinding).
+Properties:
+Property
+Typ / Bindings
+Text
+String / TextRes / PicDTagBinding.
+TextVerticalAlignment
+Top | Center | Bottom.
+LinkedMarker
+Optional.
+<TextBlockControl:TextBlockControl x:Name="LblTagA"
+    Canvas.Left="480" Canvas.Top="24" Panel.ZIndex="1" Visibility="Visible"
+    IsHitTestVisible="False" Width="128" Height="32"
+    Text="{PicDTagBinding X0_PLC.TagId.A.ToHMI.UAKeyID,FallbackValue=TagId.A}"
+    TextVerticalAlignment="Center"
+    xmlns:TextBlockControl="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+TextBoxUserLock
+Default-Größe
+224×32
+Was es kann
+Eingabefeld für String mit User-Lock.
+<TextBoxUserLock:TextBoxUserLock x:Name="Tb1"
+    Canvas.Left="0" Canvas.Top="0" Panel.ZIndex="1" Visibility="Visible"
+    Width="224" Height="32"
+    Text="{PicDTagBinding Plant.M1.Name,FromHMI=Plant.M1.SetName}"
+    xmlns:TextBoxUserLock="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+ValueBlockSimple / ValueBoxUserLock
+Default-Größe
+96×32
+Was es kann
+ValueBlockSimple = nur Anzeige. ValueBoxUserLock = Eingabe mit Limits, Dialog-Titel für Edit-Popup.
+Properties:
+Property
+Typ / Bindings
+Value
+Numerisch; PicDTagBinding (FromHMI bei ValueBoxUserLock).
+MinValue / MaxValue
+Numerisch.
+DialogTitle
+String / TextRes (nur ValueBoxUserLock).
+TextVerticalAlignment
+Top|Center|Bottom (nur ValueBlockSimple).
+<ValueBlockSimple:ValueBlockSimple x:Name="Vb1"
+    Canvas.Left="64" Canvas.Top="48" Panel.ZIndex="1" Visibility="Visible"
+    IsHitTestVisible="False" Width="96" Height="32"
+    Value="{PicDTagBinding X0_PLC.G7_HMI.GraphInfos[0].StepsCount,FallbackValue=9999}"
+    TextVerticalAlignment="Center"
+    xmlns:ValueBlockSimple="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+GaugeSimple
+Default-Größe
+208×200
+Was es kann
+Tacho-Anzeige mit Schwellwerten, Einheit, Bild im Hintergrund und konfigurierbarer Nachkommastellen-Anzahl.
+Properties:
+Property
+Typ / Bindings
+Value
+Numerisch; PicDTagBinding.
+MinValue / MaxValue
+PicDTagBinding oder Literal.
+
+Seite 18
+Schuler.Core.PictureDesigner - XAML-Format
+Property
+Typ / Bindings
+UpperWarningThreshold / UpperErrorThreshold
+PicDTagBinding (oft .UpperLimitWarning.Value, .UpperLimitError.Value).
+LowerWarningThreshold / LowerErrorThreshold
+PicDTagBinding (oft .LowerLimitWarning.Value, .LowerLimitError.Value).
+Precision
+Anzahl Nachkommastellen; PicDTagBinding (.DecimalPlaces) oder Literal.
+Unit
+Einheit als String/PicDTagBinding (.Unit).
+ImageSource
+Hintergrundbild (z.B. "Manometer.svg").
+<GaugeSimple:GaugeSimple x:Name="GaugeSimple"
+    Canvas.Left="848" Canvas.Top="400" Panel.ZIndex="1"
+    Visibility="Visible" IsHitTestVisible="False" Width="208" Height="200"
+    Precision="{PicDTagBinding #.Hmi_Data.Mot[1].RmsCurrentRelativ.ToHMI.ActValue.DecimalPlaces,FallbackValue=0}"
+    Value="{PicDTagBinding #.Hmi_Data.Mot[1].RmsCurrentRelativ.ToHMI.ActValue.Value,FallbackValue=0}"
+    MinValue="{PicDTagBinding #.Hmi_Data.Mot[1].RmsCurrentRelativ.ToHMI.MinValue,FallbackValue=0}"
+    MaxValue="{PicDTagBinding #.Hmi_Data.Mot[1].RmsCurrentRelativ.ToHMI.MaxValue,FallbackValue=100}"
+    Unit="{PicDTagBinding #.Hmi_Data.Mot[1].RmsCurrentRelativ.ToHMI.ActValue.Unit,FallbackValue=%}"
+    UpperWarningThreshold="{PicDTagBinding #.Hmi_Data.Mot[1].RmsCurrentRelativ.ToHMI.UpperLimitWarning.Value,FallbackValue=}"
+    UpperErrorThreshold="{PicDTagBinding #.Hmi_Data.Mot[1].RmsCurrentRelativ.ToHMI.UpperLimitError.Value,FallbackValue=}"
+    LowerWarningThreshold="{PicDTagBinding #.Hmi_Data.Mot[1].RmsCurrentRelativ.ToHMI.LowerLimitWarning.Value,FallbackValue=}"
+    LowerErrorThreshold="{PicDTagBinding #.Hmi_Data.Mot[1].RmsCurrentRelativ.ToHMI.LowerLimitError.Value,FallbackValue=}"
+    ImageSource="Manometer.svg"
+    xmlns:GaugeSimple="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+StateGauge / StateGaugeLarge / SystemStatus / VerticalLED / VerticalLEDBool /
+ProgressbarGoodBad
+Default-Größen
+StateGauge 40×40, StateGaugeLarge 96×96, SystemStatus 36×46, VerticalLED 8×32, ProgressbarGoodBad 224×18
+Was sie können
+Status-Anzeigen. WICHTIG: VerticalLED bindet auf State (nicht Value)!
+Typische Properties:
+Property
+Typ / Bindings
+Value (StateGauge*, ProgressbarGoodBad)
+PicDTagBinding / VarBinding.
+State (VerticalLED, VerticalLEDBool)
+PicDTagBinding (Bool).
+Text (SystemStatus)
+Anzeigetext (literal oder TextRes).
+<VerticalLED:VerticalLED x:Name="VerticalLED"
+    Canvas.Left="328" Canvas.Top="32" Panel.ZIndex="1"
+    Visibility="Visible" IsHitTestVisible="False"
+    Width="8" Height="28"
+    State="{PicDTagBinding X0_PLC.VmkInUse11,FallbackValue=}"
+    xmlns:VerticalLED="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+<SystemStatus:SystemStatus x:Name="SystemStatus"
+    Canvas.Left="8" Canvas.Top="8" Panel.ZIndex="1"
+    Visibility="Visible" IsHitTestVisible="False"
+    Width="36" Height="46" Text="Enter text"
+    xmlns:SystemStatus="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+
+Seite 19
+Schuler.Core.PictureDesigner - XAML-Format
+6.2 Sicherheits-Elemente (SC.Lib.Gui.Wpf.SafetyElements)
+Namespace: clr-namespace:SC.Lib.Gui.Wpf.SafetyElements;assembly=SC.Lib.Gui.Wpf.
+Standard-Default 72×72. Alle haben den gleichen Bauplan: x:Name, Position, Größe und ein boolesches
+Status-Property gemäß Klassenfunktion.
+TechnicalName
+Bedeutung
+BeltStop
+Riemen-Notstopp.
+EmergencyStop
+Not-Aus.
+LiftGate
+Hubtor.
+Lock
+Verriegelung.
+MachineZone
+Maschinen-Zone.
+PhotoElectricSensorLightBarrier
+Lichtschranke.
+SafePosition
+Sichere Position.
+SafetyGate
+Schutztür.
+SafetyQuit
+Sicherheits-Quittierung.
+SafetySwitch
+Sicherheitsschalter.
+ScanningArea
+Scan-Bereich.
+ToolingChangingStation
+Werkzeugwechsel-Station.
+TwoHandConsole
+Zweihand-Bedienpult.
+WiredSwitchHousingWithEmergencyAndEnablingSwitch
+Schalter-Gehäuse mit Not-Aus.
+<EmergencyStop:EmergencyStop x:Name="EStop1"
+    Canvas.Left="0" Canvas.Top="0" Panel.ZIndex="1"
+    Visibility="Visible" IsHitTestVisible="False" Width="72" Height="72"
+    xmlns:EmergencyStop="clr-namespace:SC.Lib.Gui.Wpf.SafetyElements;assembly=SC.Lib.Gui.Wpf" />
+<Lock:Lock x:Name="Lock"
+    Canvas.Left="184" Canvas.Top="0" Panel.ZIndex="1"
+    Visibility="Visible" IsHitTestVisible="False" Width="72" Height="72"
+    xmlns:Lock="clr-namespace:SC.Lib.Gui.Wpf.SafetyElements;assembly=SC.Lib.Gui.Wpf" />
+6.3 Hydraulik-Elemente (SC.Lib.Gui.Wpf.HydElements)
+Namespace: clr-namespace:SC.Lib.Gui.Wpf.HydElements;assembly=SC.Lib.Gui.Wpf.
+Standard-Default 120×40. Schematische Hydraulik-Komponenten.
+TechnicalName
+Bedeutung
+Filter
+Filter-Symbol.
+FlowSensor
+Durchflusssensor.
+HorizontalValve / VerticalValve / PropValve
+Ventile (horiz./vert./proportional).
+Motor
+Motor.
+PressureSensor / PressureSwitch
+Druck-Sensor / -Schalter.
+TemperatureSensor
+Temperatur-Sensor.
+<Motor:Motor x:Name="Motor"
+    Canvas.Left="344" Canvas.Top="32" Panel.ZIndex="1"
+    Visibility="Visible" IsHitTestVisible="False"
+    Width="120" Height="40"
+    xmlns:Motor="clr-namespace:SC.Lib.Gui.Wpf.HydElements;assembly=SC.Lib.Gui.Wpf" />
+6.4 MFA-Controls (SC.Mfa.Client.UserControls)
+Namespace: clr-namespace:SC.Mfa.Client.UserControls;assembly=SC.Mfa.Client.
+MFA-Controls verwenden viele Attached Properties unter MfaProperties.
+
+Seite 20
+Schuler.Core.PictureDesigner - XAML-Format
+TechnicalName
+Wichtige Attached Properties
+UcFunctionButton
+MainText, MfaProperties.FunctionNumber, MfaProperties.Component.
+UcGroupTextBlock
+GroupText, MfaProperties.FunctionNumber.
+UcMfaButtons
+MfaProperties.SelectedMfaFunction, MfaProperties.Component, MfaProperties.InitForPicD="true".
+UcModeButton
+MfaProperties.MfaMode.
+UcOptionButton
+MfaProperties.OptionIndex.
+Hinweis: Bei UcMfaButtons wird MfaProperties.InitForPicD="true" vom Export immer geschrieben –
+bitte beim Generieren beibehalten.
+<UcMfaButtons:UcMfaButtons x:Name="MfaCtrl"
+    Canvas.Left="16" Canvas.Top="536" Panel.ZIndex="1"
+    Visibility="Visible" Width="880" Height="240"
+    MfaProperties.SelectedMfaFunction="0"
+    MfaProperties.InitForPicD="true"
+    xmlns:UcMfaButtons="clr-namespace:SC.Mfa.Client.UserControls;assembly=SC.Mfa.Client" />
+<UcFunctionButton:UcFunctionButton x:Name="MfaFn1"
+    Canvas.Left="16" Canvas.Top="424" Panel.ZIndex="1"
+    Visibility="Visible" Width="240" Height="48"
+    MainText="Enter text" MfaProperties.FunctionNumber="1"
+    xmlns:UcFunctionButton="clr-namespace:SC.Mfa.Client.UserControls;assembly=SC.Mfa.Client" />
+6.5 PDat-Controls (SC.PDat.Client.Gui.Desktop)
+Namespace: clr-namespace:SC.PDat.Client.Gui.Desktop;assembly=SC.PDat.Client. Alle
+PDat-Controls bekommen ihren Datenkontext über DataContext="{PicDPDat ...}".
+TechnicalName
+Beschreibung
+PDatCheckbox
+Bool-PDat Anzeige/Eingabe.
+PDatComboBox
+Auswahl-Combobox; ValueSelection als Sub-Node (siehe 5.2).
+PDatTextBox
+String-PDat Anzeige/Eingabe.
+PDatValueBox
+Numerisches PDat mit MinValue/MaxValue.
+PDatVerificationControl
+Eingabe-Verifizierungs-Icon (32x32, kein clickable).
+PDatPortableStrap
+Spezial-Anzeige (mobiles Gurt-Element); Default 232x32.
+<PDatValueBox:PDatValueBox x:Name="PDatValueBox"
+    Canvas.Left="536" Canvas.Top="144" Panel.ZIndex="1"
+    Visibility="Visible" Width="96" Height="32"
+    xmlns:PDatValueBox="clr-namespace:SC.PDat.Client.Gui.Desktop;assembly=SC.PDat.Client" />
+<PDatVerificationControl:PDatVerificationControl x:Name="PDatVerification"
+    Canvas.Left="720" Canvas.Top="104" Panel.ZIndex="1"
+    Visibility="Visible" IsHitTestVisible="False" Width="32" Height="32"
+    xmlns:PDatVerificationControl="clr-namespace:SC.PDat.Client.Gui.Desktop;assembly=SC.PDat.Client" />
+<PDatPortableStrap:PDatPortableStrap x:Name="PDatStrap"
+    Canvas.Left="576" Canvas.Top="40" Panel.ZIndex="1"
+    Visibility="Visible" Width="232" Height="32"
+    xmlns:PDatPortableStrap="clr-namespace:SC.PicDRT.Client.Gui.Desktop.Controls;assembly=SC.PicDRT.Client" />
+6.6 PicDRT-Controls (SC.PicDRT.Client.Gui.Desktop.Controls)
+Namespace:
+clr-namespace:SC.PicDRT.Client.Gui.Desktop.Controls;assembly=SC.PicDRT.Client.
+TechnicalName
+Beschreibung / Properties
+ButtonPdfDialog
+Button, der einen PDF-Dialog oeffnet. Properties: ButtonImage (Icon-Pfad), ButtonWidth ("Icon" | "Default" | numerisch), PdfDocument (z.B. "Helpfiles.DriveDiagnosis"), SearchText (PicDTagBinding mit dem Suchindex).
+TextBlockTextListControl
+Anzeige eines Text-Listen-Eintrags. Properties: Text (Default-Text), TextIndex (PicDTagBinding/PicDLocalVariableBinding fuer den Index), TextCategory (literal mit ::-Notation), TextVerticalAlignment.
+<ButtonPdfDialog:ButtonPdfDialog x:Name="ButtonPdfDialog"
+    Canvas.Left="848" Canvas.Top="664" Panel.ZIndex="1"
+    Visibility="{PicDTagBinding #.Hmi_Data.Mot[1].DriveDiagNumber.ToHMI.Visible,FallbackValue=Visible}"
+
+Seite 21
+Schuler.Core.PictureDesigner - XAML-Format
+    Width="184" Height="32"
+    ButtonWidth="Icon" ButtonImage="View.svg"
+    PdfDocument="Helpfiles.DriveDiagnosis"
+    SearchText="{PicDTagBinding #.Hmi_Data.Mot[1].DriveDiagNumber.ToHMI.Value,FallbackValue=}"
+    xmlns:ButtonPdfDialog="clr-namespace:SC.PicDRT.Client.Gui.Desktop.Controls;assembly=SC.PicDRT.Client" />
+<TextBlockTextListControl:TextBlockTextListControl x:Name="LblMode"
+    Canvas.Left="928" Canvas.Top="464" Panel.ZIndex="1"
+    Visibility="Visible" IsHitTestVisible="False" Width="128" Height="32"
+    TextVerticalAlignment="Center" Text="Enter text"
+    xmlns:TextBlockTextListControl="clr-namespace:SC.PicDRT.Client.Gui.Desktop.Controls;assembly=SC.PicDRT.Client" />
+6.7 Weitere SPACE-Controls
+TechnicalName
+Namespace + Hauptproperties
+UcValueLogClientSmall / UcValueLogClientBig
+clr-namespace:SC.VLog.Client.Client.Gui.Desktop;assembly=SC.VLog.Client. VLogProperties.ControlName.
+UcSynPopup
+clr-namespace:SC.Syn.Client.MVVM.Desktop;assembly=SC.Syn.Client. PicDSynoptics.Address, PicDSynoptics.Invert.
+UcSynopticControl
+clr-namespace:SC.Syn.Client;assembly=SC.Syn.Client. PicDSynoptics.Address, PicDSynoptics.Invert.
+UcGraphOverview / UcGraphOverviewReduced
+clr-namespace:SC.S7G.Client.ClientControls.MVVM;assembly=SC.S7G.Client. PicDS7G.GraphBlockName.
+MaDaListDialogButton
+clr-namespace:SC.MaDa.Client.Gui.Desktop;assembly=SC.MaDa.Client. ButtonImage, ButtonWidth, LinkedMarker.
+ContentControl
+clr-namespace:System.Windows.Controls;assembly=PresentationFramework. SubPageProperties.SelectedSubPage, SubPageProperties.OverrideComponent, ClipToBounds + Sub-Node SubPageProperties.SubPages (siehe 5.1).
+PicDTabControl
+clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf. Sub-Nodes PicDTabItem (Text/XamlFile/OverrideComponent).
+<UcValueLogClientSmall:UcValueLogClientSmall x:Name="UcVLog"
+    Canvas.Left="0" Canvas.Top="376" Panel.ZIndex="1" Visibility="Visible"
+    Width="864" Height="344" VLogProperties.ControlName="Control_1"
+    xmlns:UcValueLogClientSmall="clr-namespace:SC.VLog.Client.Client.Gui.Desktop;assembly=SC.VLog.Client" />
+<UcSynPopup:UcSynPopup x:Name="SynBoller"
+    Canvas.Left="984" Canvas.Top="16" Panel.ZIndex="1" Visibility="Visible"
+    Width="42" Height="28"
+    PicDSynoptics.Address="X0_PLC.dbReadyForOp.ReadyForOp"
+    xmlns:UcSynPopup="clr-namespace:SC.Syn.Client.MVVM.Desktop;assembly=SC.Syn.Client" />
+<UcGraphOverview:UcGraphOverview x:Name="S7GView"
+    Canvas.Left="0" Canvas.Top="256" Panel.ZIndex="1" Visibility="Visible"
+    Width="1025" Height="79"
+    PicDS7G.GraphBlockName="X0_PLC.G7_Example_Graph"
+    xmlns:UcGraphOverview="clr-namespace:SC.S7G.Client.ClientControls.MVVM;assembly=SC.S7G.Client" />
+6.8 SubXCtrl-Plugins
+Zusaetzlich werden zur Laufzeit Controls aus Assemblies SC.SubXCtrl.* und SCX.SubXCtrl.*
+geladen. Sie werden ueber die Attribute [ControlAttributeDefinition] oder [SPACEControl]
+erkannt. Fuer ein konkretes Sub-Control muss der CLR-Namespace und die Property-Liste aus dem
+jeweiligen Plugin-Assembly herangezogen werden – das Tag-Schema (TechnicalName als Prefix,
+inline-xmlns) bleibt aber identisch.
+
+Seite 22
+Schuler.Core.PictureDesigner - XAML-Format
+7. Komplettes Demo-XAML
+Das folgende Beispiel ist eine vollstaendige PictureDesigner-XAML fuer SPACE (StandardPictureType,
+1792x792 Canvas). Es zeigt UserControl-Wurzel mit korrekten Namespaces, leeren Resources-Block,
+BorderSimple/Canvas und eine repraesentative Auswahl an Controls aus den unterschiedlichen
+Bibliotheken – alle in der korrekten TechnicalName:TechnicalName-Form mit Standard-Attributen
+(x:Name, Canvas.Left/Top, Panel.ZIndex, Visibility, IsHitTestVisible, Width/Height)
+und inline-xmlns.
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created with PictureDesigner 1.0.3.163-->
+<!-- 05.05.2026 11:33:38 -->
+<!-- DemoMachine/demo -->
+<UserControl xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:ui="http://schemas.modernwpf.com/2019"
+             xmlns:sys="clr-namespace:System;assembly=mscorlib"
+             xmlns:converter="clr-namespace:SC.Lib.Gui.Wpf.Converter;assembly=SC.Lib.Gui.Wpf"
+             xmlns:style="clr-namespace:SC.Lib.Gui.Wpf.Style;assembly=SC.Lib.Gui.Wpf"
+             mc:Ignorable="d" d:DesignHeight="500" d:DesignWidth="1000"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+ <UserControl.Resources />
+ <BorderSimple Fill="Color_L">
+  <Canvas Width="1792" Height="792">
+   <BarGraphSimple:BarGraphSimple x:Name="BarGraphSimple"
+       Canvas.Left="448" Canvas.Top="8" Panel.ZIndex="1"
+       Visibility="Visible" IsHitTestVisible="False"
+       Width="224" Height="224"
+       Value="50"
+       UpperWarningThreshold="80" UpperErrorThreshold="90"
+       LowerWarningThreshold="20" LowerErrorThreshold="10"
+       xmlns:BarGraphSimple="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+   <AngleChart:AngleChart x:Name="AngleChart"
+       Canvas.Left="80" Canvas.Top="72" Panel.ZIndex="1"
+       Visibility="Visible" IsHitTestVisible="False"
+       Width="296" Height="296"
+       ActualValue="98.98"
+       X1Value1From="280" X1Value1To="60"
+       Y1Value1From="200" Y1Value1To="280"
+       Z1Value1From="260" Z1Value1To="330"
+       xmlns:AngleChart="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+   <ContentControl:ContentControl x:Name="ContentControl"
+       Canvas.Left="312" Canvas.Top="136" Panel.ZIndex="1"
+       Visibility="Visible" Width="440" Height="168"
+       SubPageProperties.SelectedSubPage="Sub2A.xaml"
+       ClipToBounds="True"
+       xmlns:ContentControl="clr-namespace:System.Windows.Controls;assembly=PresentationFramework" />
+   <UcValueLogClientSmall:UcValueLogClientSmall x:Name="UcVLog"
+       Canvas.Left="0" Canvas.Top="376" Panel.ZIndex="1"
+       Visibility="Visible" Width="864" Height="344"
+       VLogProperties.ControlName="Control_1"
+       xmlns:UcValueLogClientSmall="clr-namespace:SC.VLog.Client.Client.Gui.Desktop;assembly=SC.VLog.Client" />
+   <ValueBlockSimple:ValueBlockSimple x:Name="VbSteps"
+       Canvas.Left="64" Canvas.Top="48" Panel.ZIndex="1"
+       Visibility="Visible" IsHitTestVisible="False"
+       Width="96" Height="32"
+       Value="{PicDTagBinding X0_PLC.G7_HMI.GraphInfos[0].StepsCount,FallbackValue=9999}"
+       TextVerticalAlignment="Center"
+       xmlns:ValueBlockSimple="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+   <TextBlockControl:TextBlockControl x:Name="LblTagA"
+       Canvas.Left="480" Canvas.Top="24" Panel.ZIndex="1"
+       Visibility="Visible" IsHitTestVisible="False"
+
+Seite 23
+Schuler.Core.PictureDesigner - XAML-Format
+       Width="128" Height="32"
+       Text="{PicDTagBinding X0_PLC.TagId.A.ToHMI.UAKeyID,FallbackValue=TagId.A}"
+       TextVerticalAlignment="Center"
+       xmlns:TextBlockControl="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+   <UcMfaButtons:UcMfaButtons x:Name="MfaCtrl"
+       Canvas.Left="16" Canvas.Top="536" Panel.ZIndex="1"
+       Visibility="Visible" Width="880" Height="240"
+       MfaProperties.SelectedMfaFunction="0"
+       MfaProperties.InitForPicD="true"
+       xmlns:UcMfaButtons="clr-namespace:SC.Mfa.Client.UserControls;assembly=SC.Mfa.Client" />
+   <UcFunctionButton:UcFunctionButton x:Name="MfaFn1"
+       Canvas.Left="16" Canvas.Top="424" Panel.ZIndex="1"
+       Visibility="Visible" Width="240" Height="48"
+       MainText="Enter text" MfaProperties.FunctionNumber="1"
+       xmlns:UcFunctionButton="clr-namespace:SC.Mfa.Client.UserControls;assembly=SC.Mfa.Client" />
+   <UcSynPopup:UcSynPopup x:Name="SynBoller"
+       Canvas.Left="984" Canvas.Top="16" Panel.ZIndex="1"
+       Visibility="Visible" Width="42" Height="28"
+       PicDSynoptics.Address="X0_PLC.dbReadyForOp.ReadyForOp"
+       xmlns:UcSynPopup="clr-namespace:SC.Syn.Client.MVVM.Desktop;assembly=SC.Syn.Client" />
+   <UcGraphOverview:UcGraphOverview x:Name="S7GView"
+       Canvas.Left="0" Canvas.Top="256" Panel.ZIndex="1"
+       Visibility="Visible" Width="1025" Height="79"
+       PicDS7G.GraphBlockName="X0_PLC.G7_Example_Graph"
+       xmlns:UcGraphOverview="clr-namespace:SC.S7G.Client.ClientControls.MVVM;assembly=SC.S7G.Client" />
+   <ComboBoxUserLock:ComboBoxUserLock x:Name="CbValveChar"
+       Canvas.Left="104" Canvas.Top="128" Panel.ZIndex="1"
+       Visibility="Visible" Width="640" Height="32"
+       ComboBoxProperties.SelectedValue=
+         "{PicDTagBinding #.Hmi_Administration.General.FromHmi.ProjectSpecifical.ValveChar.NumberVKL,FallbackValue=}"
+       xmlns:ComboBoxUserLock="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf">
+    <ComboBoxProperties.ValueSelection>
+     <TextCategoryDescription Category="SC.PicD.H_Serv_ValveCharacteristic::Valves" />
+    </ComboBoxProperties.ValueSelection>
+   </ComboBoxUserLock:ComboBoxUserLock>
+   <ImageListSimple:ImageListSimple x:Name="ImgList"
+       Canvas.Left="432" Canvas.Top="392" Panel.ZIndex="1"
+       Visibility="Visible" IsHitTestVisible="False"
+       Width="96" Height="96"
+       SelectedIndex="-1" DefaultImage="broken_image.svg"
+       xmlns:ImageListSimple="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+   <ImageSimple:ImageSimple x:Name="ImgAlarm"
+       Canvas.Left="656" Canvas.Top="136" Panel.ZIndex="1"
+       Visibility="Visible" IsHitTestVisible="False"
+       Width="48" Height="48" ImagePath="Alarm.svg"
+       xmlns:ImageSimple="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+   <RectangleSimple:RectangleSimple x:Name="Bg1"
+       Canvas.Left="896" Canvas.Top="88" Panel.ZIndex="1"
+       Visibility="Visible" IsHitTestVisible="False"
+       Width="96" Height="96" StrokeThickness="1"
+       Fill="Color_F" Stroke="Color_F"
+       xmlns:RectangleSimple="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+   <ButtonLedUserLock:ButtonLedUserLock x:Name="BtnLed"
+       Canvas.Left="816" Canvas.Top="352" Panel.ZIndex="1"
+       Visibility="Visible" Width="184" Height="48" Content="Enter text"
+       xmlns:ButtonLedUserLock="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+   <AngularPosition:AngularPosition x:Name="AngularPos"
+       Canvas.Left="584" Canvas.Top="312" Panel.ZIndex="1"
+       Visibility="Visible" IsHitTestVisible="False"
+       Width="200" Height="200"
+       Angle="{PicDTagBinding X0_PLC.PlcWatchdogCounterFromHMI,FallbackValue=0}"
+
+Seite 24
+Schuler.Core.PictureDesigner - XAML-Format
+       xmlns:AngularPosition="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+   <VerticalLED:VerticalLED x:Name="VLed"
+       Canvas.Left="328" Canvas.Top="32" Panel.ZIndex="1"
+       Visibility="Visible" IsHitTestVisible="False"
+       Width="8" Height="28"
+       State="{PicDTagBinding X0_PLC.VmkInUse11,FallbackValue=}"
+       xmlns:VerticalLED="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+   <GaugeSimple:GaugeSimple x:Name="Gauge"
+       Canvas.Left="848" Canvas.Top="400" Panel.ZIndex="1"
+       Visibility="Visible" IsHitTestVisible="False"
+       Width="208" Height="200"
+       Precision="{PicDTagBinding #.Hmi_Data.Mot[1].RmsCurrentRelativ.ToHMI.ActValue.DecimalPlaces,FallbackValue=0}"
+       Value="{PicDTagBinding #.Hmi_Data.Mot[1].RmsCurrentRelativ.ToHMI.ActValue.Value,FallbackValue=0}"
+       MinValue="{PicDTagBinding #.Hmi_Data.Mot[1].RmsCurrentRelativ.ToHMI.MinValue,FallbackValue=0}"
+       MaxValue="{PicDTagBinding #.Hmi_Data.Mot[1].RmsCurrentRelativ.ToHMI.MaxValue,FallbackValue=100}"
+       Unit="{PicDTagBinding #.Hmi_Data.Mot[1].RmsCurrentRelativ.ToHMI.ActValue.Unit,FallbackValue=%}"
+       UpperWarningThreshold="{PicDTagBinding #.Hmi_Data.Mot[1].RmsCurrentRelativ.ToHMI.UpperLimitWarning.Value,FallbackValue=}"
+       UpperErrorThreshold="{PicDTagBinding #.Hmi_Data.Mot[1].RmsCurrentRelativ.ToHMI.UpperLimitError.Value,FallbackValue=}"
+       LowerWarningThreshold="{PicDTagBinding #.Hmi_Data.Mot[1].RmsCurrentRelativ.ToHMI.LowerLimitWarning.Value,FallbackValue=}"
+       LowerErrorThreshold="{PicDTagBinding #.Hmi_Data.Mot[1].RmsCurrentRelativ.ToHMI.LowerLimitError.Value,FallbackValue=}"
+       ImageSource="Manometer.svg"
+       xmlns:GaugeSimple="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+   <ButtonPdfDialog:ButtonPdfDialog x:Name="BtnPdf"
+       Canvas.Left="848" Canvas.Top="664" Panel.ZIndex="1"
+       Visibility="{PicDTagBinding #.Hmi_Data.Mot[1].DriveDiagNumber.ToHMI.Visible,FallbackValue=Visible}"
+       Width="184" Height="32"
+       ButtonWidth="Icon" ButtonImage="View.svg"
+       PdfDocument="Helpfiles.DriveDiagnosis"
+       SearchText="{PicDTagBinding #.Hmi_Data.Mot[1].DriveDiagNumber.ToHMI.Value,FallbackValue=}"
+       xmlns:ButtonPdfDialog="clr-namespace:SC.PicDRT.Client.Gui.Desktop.Controls;assembly=SC.PicDRT.Client" />
+   <SystemStatus:SystemStatus x:Name="SysStat"
+       Canvas.Left="8" Canvas.Top="8" Panel.ZIndex="1"
+       Visibility="Visible" IsHitTestVisible="False"
+       Width="36" Height="46" Text="Enter text"
+       xmlns:SystemStatus="clr-namespace:SC.Lib.Gui.Wpf;assembly=SC.Lib.Gui.Wpf" />
+   <Lock:Lock x:Name="Lock"
+       Canvas.Left="184" Canvas.Top="0" Panel.ZIndex="1"
+       Visibility="Visible" IsHitTestVisible="False"
+       Width="72" Height="72"
+       xmlns:Lock="clr-namespace:SC.Lib.Gui.Wpf.SafetyElements;assembly=SC.Lib.Gui.Wpf" />
+   <Motor:Motor x:Name="Motor"
+       Canvas.Left="344" Canvas.Top="32" Panel.ZIndex="1"
+       Visibility="Visible" IsHitTestVisible="False"
+       Width="120" Height="40"
+       xmlns:Motor="clr-namespace:SC.Lib.Gui.Wpf.HydElements;assembly=SC.Lib.Gui.Wpf" />
+   <PDatValueBox:PDatValueBox x:Name="PDatValueBox"
+       Canvas.Left="536" Canvas.Top="144" Panel.ZIndex="1"
+       Visibility="Visible" Width="96" Height="32"
+       xmlns:PDatValueBox="clr-namespace:SC.PDat.Client.Gui.Desktop;assembly=SC.PDat.Client" />
+   <PDatVerificationControl:PDatVerificationControl x:Name="PDatVerify"
+       Canvas.Left="720" Canvas.Top="104" Panel.ZIndex="1"
+       Visibility="Visible" IsHitTestVisible="False"
+       Width="32" Height="32"
+       xmlns:PDatVerificationControl="clr-namespace:SC.PDat.Client.Gui.Desktop;assembly=SC.PDat.Client" />
+   <PDatComboBox:PDatComboBox x:Name="PDatComboBox"
+       Canvas.Left="152" Canvas.Top="88" Panel.ZIndex="1"
+       Visibility="Visible" Width="224" Height="32"
+       xmlns:PDatComboBox="clr-namespace:SC.PDat.Client.Gui.Desktop;assembly=SC.PDat.Client">
+    <ComboBoxProperties.ValueSelection>
+     <TextKeyValueList />
+    </ComboBoxProperties.ValueSelection>
+   </PDatComboBox:PDatComboBox>
+
+Seite 25
+Schuler.Core.PictureDesigner - XAML-Format
+   <TextBlockTextListControl:TextBlockTextListControl x:Name="TbList"
+       Canvas.Left="928" Canvas.Top="464" Panel.ZIndex="1"
+       Visibility="Visible" IsHitTestVisible="False"
+       Width="128" Height="32" TextVerticalAlignment="Center" Text="Enter text"
+       xmlns:TextBlockTextListControl="clr-namespace:SC.PicDRT.Client.Gui.Desktop.Controls;assembly=SC.PicDRT.Client" />
+  </Canvas>
+ </BorderSimple>
+</UserControl>
+
+Seite 26
+Schuler.Core.PictureDesigner - XAML-Format
+8. Checkliste fuer KI-generiertes XAML
+Beim Erzeugen einer neuen PictureDesigner-XAML-Datei gilt:
+1. Datei-Header: XML-Deklaration + drei Kommentare (Version / Datum / Maschine.User).
+2. Wurzelelement ist <UserControl> mit den 8 Standard-Namespaces; der Default-Namespace
+(winfx/2006/xaml/presentation) steht als letztes Attribut.
+3. PictureType passend waehlen (siehe 1.6): Standard, StatusScreen, ActValScreen, Compact*,
+Dialog-Full/Half/Third*, BigViewScreen oder CustomizeScreen. Daraus ergeben sich Canvas-Groesse und
+Container-Form.
+4. Resources-Block: leer (<UserControl.Resources />) oder mit
+VariableInitializer-Eintraegen fuer lokale Variablen; bei Skalierung zusaetzlich <sys:Double
+x:Key="AppliedScaleFactor">.
+5. Container fuer SPACE: <BorderSimple Fill="Color_L"> > <Canvas Width Height>. Bei
+Dialogen zwischen BorderSimple und Canvas ein <DialogBorder>.
+6. Tag-Form jedes Controls: <TechnicalName:TechnicalName ...
+xmlns:TechnicalName="clr-namespace:...;assembly=..." />. Der Prefix ist immer der
+TechnicalName, der Namespace wird inline am Element gesetzt – nicht am UserControl.
+7. Standard-Attribute pro Control (in dieser Reihenfolge): x:Name, Canvas.Left, Canvas.Top,
+Panel.ZIndex="1", Visibility="Visible", (optional IsHitTestVisible="False"), Width,
+Height, dann control-spezifische Properties, dann inline-xmlns.
+8. Markup-Extensions ohne Leerzeichen nach dem Komma:
+ PLC-Tag → {PicDTagBinding TagName,FallbackValue=...}.
+ Bild-Variable → {PicDLocalVariableBinding ...} oder global {PicDVariableBinding ...}.
+ PDat → {PicDPDat ...}.
+ Texte → {TextRes ...}.
+ UserLevel → {UserLevel ...}.
+ Command → {Binding SetTagCommand} + literaler CommandParameter.
+9. Tag-Pfad-Konventionen respektieren: X0_PLC. fuer PLC-qualifiziert, #. fuer
+Komponenten-Platzhalter, [index] fuer Arrays, .ToHMI/.FromHMI fuer HMI-Strukturen.
+10. Sonderzeichen in Tag-Namen escapen: ,=%C%, ==%E%, '=%A%.
+11. FromHmi ist nicht ein eigenes XAML-Attribut, sondern ein FromHMI=...-Parameter innerhalb der
+{PicDTagBinding}-Extension.
+12. Property-Namens-Falle beachten:
+ AngularPosition.Angle (nicht Value).
+ VerticalLED.State (nicht Value).
+ ComboBoxUserLock.ComboBoxProperties.SelectedValue als Attached Property.
+ GaugeSimple hat zusaetzlich Precision, Unit, ImageSource.
+ ButtonPdfDialog hat ButtonImage, ButtonWidth, PdfDocument, SearchText.
+13. TextCategory-Format: Category::TextListName als literaler String.
+14. Container-Patterns immer als Sub-Node-Block verwenden: SubPageProperties.SubPages,
+ComboBoxProperties.ValueSelection (auch leer, falls keine Auswahl), ImageObject,
+PicDTabItem – siehe Abschnitt 5.
+15. BoolExpression ersetzt das Property-Attribut durch einen
+<Prefix:Control.Property>-Sub-Node.
+16. Bei UcMfaButtons immer MfaProperties.InitForPicD="true" setzen.
+17. Properties mit CommandName=="None" oder mit Default-Wert ueblicherweise weglassen – mit
+Ausnahme von Visibility.

@@ -1,0 +1,1380 @@
+{
+  "source": "2325 Synoptik Moving Bolster 2 Man.xml",
+  "screen": {
+    "name": "2325 Synoptik Moving Bolster 2 Man",
+    "type": "Screen",
+    "number": 2325,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 5
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 4
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 29
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 18
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_17",
+      "x": 112,
+      "y": 208,
+      "w": 464,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_19",
+      "x": 112,
+      "y": 264,
+      "w": 464,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_3",
+      "x": 112,
+      "y": 616,
+      "w": 746,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_31",
+      "x": 914,
+      "y": 116,
+      "w": 150,
+      "h": 40,
+      "text": {
+        "de": "Fahrtisch 2",
+        "en": "Moving bolster 2",
+        "es": "mesa móvil 2"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_1",
+      "x": 112,
+      "y": 84,
+      "w": 0,
+      "h": 403
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_8",
+      "x": 112,
+      "y": 420,
+      "w": 0,
+      "h": 393
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_3",
+      "x": 1464,
+      "y": 72,
+      "w": 367,
+      "h": 24,
+      "text": {
+        "de": "Fahrtisch verriegelt",
+        "en": "Moving bolster clamps in press locked",
+        "es": "Mesa móvil sujetada"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_3",
+      "x": 1440,
+      "y": 72,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusRedGreen",
+      "tags": {
+        "ProcessValue": "MB.Cams.Clamped"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 1464,
+      "y": 200,
+      "w": 252,
+      "h": 24,
+      "text": {
+        "de": "Hebezylinder ist angehoben",
+        "en": "Lifting cyl. raised",
+        "es": "Cyl. elevado"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_1",
+      "x": 1440,
+      "y": 200,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusRedGreen",
+      "tags": {
+        "ProcessValue": "MB.Cams.LiftCylIsLifted"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_2",
+      "x": 1464,
+      "y": 232,
+      "w": 233,
+      "h": 24,
+      "text": {
+        "de": "Hebezylinder ist abgesenkt",
+        "en": "Lifting cyl. lowered",
+        "es": "Cyl. bajada"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_2",
+      "x": 1440,
+      "y": 232,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusRedGreen",
+      "tags": {
+        "ProcessValue": "MB.Cams.LiftCylIsLowered"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_8",
+      "x": 1464,
+      "y": 104,
+      "w": 387,
+      "h": 24,
+      "text": {
+        "de": "Fahrtisch entriegelt",
+        "en": "Moving bolster clamps in press unlocked",
+        "es": "Mesa móvil liberada"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_8",
+      "x": 1440,
+      "y": 104,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusRedGreen",
+      "tags": {
+        "ProcessValue": "MB.Cams.UnClamped"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_4",
+      "x": 1464,
+      "y": 264,
+      "w": 311,
+      "h": 24,
+      "text": {
+        "de": "Fahrtisch ist angehoben",
+        "en": "Moving bolster raised",
+        "es": "Mesa móvil elevada"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_4",
+      "x": 1440,
+      "y": 264,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusRedGreen",
+      "tags": {
+        "ProcessValue": "MB.Cams.Lifted"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_5",
+      "x": 1464,
+      "y": 296,
+      "w": 233,
+      "h": 24,
+      "text": {
+        "de": "Fahrtisch ist abgesenkt",
+        "en": "Moving bolster lowered",
+        "es": "Mesa móvil bajada"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_5",
+      "x": 1440,
+      "y": 296,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusRedGreen",
+      "tags": {
+        "ProcessValue": "MB.Cams.Lowered"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_6",
+      "x": 1464,
+      "y": 344,
+      "w": 252,
+      "h": 24,
+      "text": {
+        "de": "Position in Presse",
+        "en": "Position in press",
+        "es": "Posición retracción"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_6",
+      "x": 1440,
+      "y": 344,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusRedGreen",
+      "tags": {
+        "ProcessValue": "MB.Cams.Mb[2].InPress"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_7",
+      "x": 1464,
+      "y": 376,
+      "w": 233,
+      "h": 24,
+      "text": {
+        "de": "Position Bremse in Presse",
+        "en": "Pos brake in press",
+        "es": "Posición retracción  de freno"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_7",
+      "x": 1440,
+      "y": 376,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusRedGreen",
+      "tags": {
+        "ProcessValue": "MB.Cams.Mb[2].InPressBreak"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_15",
+      "x": 1423,
+      "y": 41,
+      "w": 257,
+      "h": 32,
+      "text": {
+        "de": "Nocken/Endschalter",
+        "en": "Cam/limit switch",
+        "es": "Levas/Final de carrera"
+      },
+      "font": {
+        "size": 23,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_2",
+      "x": 576,
+      "y": 208,
+      "w": 0,
+      "h": 56
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_11",
+      "x": 1440,
+      "y": 152,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusRedGreen",
+      "tags": {
+        "ProcessValue": "MB.Syn.InPressClamped"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_10",
+      "x": 1464,
+      "y": 152,
+      "w": 348,
+      "h": 24,
+      "text": {
+        "de": "Fahrtischspanner gespannt",
+        "en": "Moving bolster clamp press locked",
+        "es": "Mesa móvil sujetada"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_5",
+      "x": 352,
+      "y": 208,
+      "w": 0,
+      "h": 57
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_34",
+      "x": 488,
+      "y": 617,
+      "w": 0,
+      "h": 187
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_4",
+      "x": 857,
+      "y": 617,
+      "w": 0,
+      "h": 186
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_9",
+      "x": 1464,
+      "y": 424,
+      "w": 233,
+      "h": 24,
+      "text": {
+        "de": "Position außerhalb Presse",
+        "en": "Position outside press",
+        "es": "Posición extendida"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_10",
+      "x": 1440,
+      "y": 424,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusRedGreen",
+      "tags": {
+        "ProcessValue": "MB.Cams.Mb[2].OutOfPress"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_11",
+      "x": 1464,
+      "y": 456,
+      "w": 318,
+      "h": 24,
+      "text": {
+        "de": "Position Bremse außerhalb Presse",
+        "en": "Pos brake outside press",
+        "es": "Posición extendida  de freno"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_9",
+      "x": 1440,
+      "y": 456,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusRedGreen",
+      "tags": {
+        "ProcessValue": "MB.Cams.Mb[2].OutOfPressBreak"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_2",
+      "x": 80,
+      "y": 64,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "Fahrtisch",
+        "en": "Moving bolster",
+        "es": "Mesa movil"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "MB.noError",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Kein Fehler",
+          "Text_Zeile_2": "Fahrtisch",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_4",
+      "x": 80,
+      "y": 216,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "Einrichten",
+        "en": "Setup",
+        "es": "Ajuste"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Gen.OpMode.Man",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Betriebsart",
+          "Text_Zeile_2": "Einrichten",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_12",
+      "x": 80,
+      "y": 272,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "verriegelt",
+        "en": "locked",
+        "es": "Bloqueado"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Lock.Syn.IsLocked",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Stößel",
+          "Text_Zeile_2": "verriegelt",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_Endpunkt_1",
+      "x": 80,
+      "y": 792,
+      "w": 198,
+      "h": 39,
+      "text": {
+        "de": "allgemein",
+        "en": "General",
+        "es": "General"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig_Endpunkt V 0.0.7",
+        "interface": {
+          "Zustand_NIO_IO": "MB.En.gen",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Freigabe fahren",
+          "Text_Zeile_2": "allgemein",
+          "WithLink": "HMI_True",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": [
+            {
+              "fn": "ActivatePreviousScreen",
+              "type": "SystemFunction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_7",
+      "x": 320,
+      "y": 216,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "Rüstem",
+        "en": "Inching",
+        "es": "Pulsar"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Gen.OpMode.Inching",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Betriebsart",
+          "Text_Zeile_2": "Rüstem",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_3",
+      "x": 80,
+      "y": 112,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "ist ein",
+        "en": "is on",
+        "es": "conectada"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Gen.Syn.CtrlOn",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Steuerspannung",
+          "Text_Zeile_2": "ist ein",
+          "WithLink": "HMI_True",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "2110"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_1",
+      "x": 544,
+      "y": 216,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "Werkzeugwechsel",
+        "en": "DieChange",
+        "es": "Cambio de matriz"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Gen.OpMode.DieChange",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Betriebsart",
+          "Text_Zeile_2": "Werkzeugwechsel",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_13",
+      "x": 80,
+      "y": 160,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "Not - Halt",
+        "en": "Emergency stop",
+        "es": "Parada de emergencia"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Gen.En.EStopOk",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "in Ordnung",
+          "Text_Zeile_2": "Not - Halt",
+          "WithLink": "HMI_True",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "3130"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_8",
+      "x": 80,
+      "y": 464,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "abgedockt",
+        "en": "undocked",
+        "es": "desacoplado"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "DieFct.Syn.MultiCoupl.IsUndocked",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Multikupplung",
+          "Text_Zeile_2": "abgedockt",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_5",
+      "x": 80,
+      "y": 368,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "ok",
+        "en": "ok",
+        "es": "ok"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "MB.En.pumpOk",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Antriebe",
+          "Text_Zeile_2": "ok",
+          "WithLink": "HMI_True",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "2410"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_6",
+      "x": 80,
+      "y": 416,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "geschlossen",
+        "en": "closed",
+        "es": "cerrado"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "ScrapFlaps.Syn.allClosed",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Schrottklappen",
+          "Text_Zeile_2": "geschlossen",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_10",
+      "x": 80,
+      "y": 320,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "nahe OT",
+        "en": "near TDC",
+        "es": "cerca de arriba"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Slide.Cams.posNearlyTdc",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Stößel",
+          "Text_Zeile_2": "nahe OT",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_19",
+      "x": 824,
+      "y": 720,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "Ausgefahren",
+        "en": "moved out",
+        "es": "arriba"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "MB.Cams.Mb[2].OutOfPress",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "nicht",
+          "Text_Zeile_2": "Ausgefahren",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_True"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_Endpunkt_3",
+      "x": 456,
+      "y": 792,
+      "w": 198,
+      "h": 39,
+      "text": {
+        "de": "Einfahren",
+        "en": "Move in",
+        "es": "Retraer"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig_Endpunkt V 0.0.7",
+        "interface": {
+          "Zustand_NIO_IO": "MB.En.mb[2].moveIn",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Freigabe",
+          "Text_Zeile_2": "Einfahren",
+          "WithLink": "HMI_True",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": [
+            {
+              "fn": "ActivatePreviousScreen",
+              "type": "SystemFunction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_Endpunkt_2",
+      "x": 824,
+      "y": 792,
+      "w": 198,
+      "h": 39,
+      "text": {
+        "de": "Ausfahren",
+        "en": "Extension",
+        "es": "Extension"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig_Endpunkt V 0.0.7",
+        "interface": {
+          "Zustand_NIO_IO": "MB.En.mb[2].moveOut",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Freigabe",
+          "Text_Zeile_2": "Ausfahren",
+          "WithLink": "HMI_True",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": [
+            {
+              "fn": "ActivatePreviousScreen",
+              "type": "SystemFunction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_9",
+      "x": 458,
+      "y": 624,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "offen",
+        "en": "open",
+        "es": "abrir"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "MB.En.mb[2].doorOpen",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Tor",
+          "Text_Zeile_2": "offen",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_11",
+      "x": 824,
+      "y": 624,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "offen",
+        "en": "open",
+        "es": "abrir"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "MB.En.mb[2].doorOpen",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Tor",
+          "Text_Zeile_2": "offen",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_14",
+      "x": 80,
+      "y": 512,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "X-.Achse",
+        "en": "in parkposition",
+        "es": "Eje X"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Peri.FromMech.MbEnFromFeeder",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Feeder Parkposition",
+          "Text_Zeile_2": "X-.Achse",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_1",
+      "x": 918,
+      "y": 117,
+      "w": 143,
+      "h": 38,
+      "mode": "Invisible",
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "2324"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    }
+  ]
+}

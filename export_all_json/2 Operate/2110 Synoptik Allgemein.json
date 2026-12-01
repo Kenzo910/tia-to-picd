@@ -1,0 +1,1196 @@
+{
+  "source": "2110 Synoptik Allgemein.xml",
+  "screen": {
+    "name": "2110 Synoptik Allgemein",
+    "type": "Screen",
+    "number": 2110,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 5
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 2
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 46
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 14
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_129",
+      "x": 520,
+      "y": 732,
+      "w": 360,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_35",
+      "x": 112,
+      "y": 732,
+      "w": 360,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_1",
+      "x": 112,
+      "y": 84,
+      "w": 0,
+      "h": 693
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_15",
+      "x": 112,
+      "y": 756,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_19",
+      "x": 520,
+      "y": 84,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_20",
+      "x": 520,
+      "y": 44,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_21",
+      "x": 472,
+      "y": 44,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_54",
+      "x": 520,
+      "y": 132,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_113",
+      "x": 472,
+      "y": 58,
+      "w": 0,
+      "h": 634
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_120",
+      "x": 472,
+      "y": 684,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_23",
+      "x": 472,
+      "y": 44,
+      "w": 48,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_140",
+      "x": 928,
+      "y": 84,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_141",
+      "x": 928,
+      "y": 44,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_142",
+      "x": 880,
+      "y": 44,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_143",
+      "x": 880,
+      "y": 84,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_145",
+      "x": 880,
+      "y": 92,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_146",
+      "x": 880,
+      "y": 132,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_148",
+      "x": 880,
+      "y": 180,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_150",
+      "x": 880,
+      "y": 228,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_152",
+      "x": 880,
+      "y": 276,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_154",
+      "x": 880,
+      "y": 324,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_156",
+      "x": 880,
+      "y": 372,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_158",
+      "x": 880,
+      "y": 420,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_160",
+      "x": 880,
+      "y": 468,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_162",
+      "x": 880,
+      "y": 516,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_164",
+      "x": 880,
+      "y": 564,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_166",
+      "x": 880,
+      "y": 612,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_168",
+      "x": 880,
+      "y": 660,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_170",
+      "x": 880,
+      "y": 684,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_176",
+      "x": 880,
+      "y": 44,
+      "w": 48,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_33",
+      "x": 520,
+      "y": 153,
+      "w": 0,
+      "h": 579
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_18",
+      "x": 520,
+      "y": 708,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_34",
+      "x": 520,
+      "y": 756,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_36",
+      "x": 928,
+      "y": 132,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_37",
+      "x": 928,
+      "y": 180,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_38",
+      "x": 928,
+      "y": 228,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_39",
+      "x": 928,
+      "y": 276,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_42",
+      "x": 928,
+      "y": 324,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_44",
+      "x": 928,
+      "y": 372,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_45",
+      "x": 928,
+      "y": 420,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_46",
+      "x": 928,
+      "y": 468,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_47",
+      "x": 928,
+      "y": 516,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_48",
+      "x": 928,
+      "y": 564,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_49",
+      "x": 928,
+      "y": 612,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_51",
+      "x": 928,
+      "y": 660,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_52",
+      "x": 928,
+      "y": 684,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_53",
+      "x": 928,
+      "y": 708,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_55",
+      "x": 928,
+      "y": 756,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_2",
+      "x": 81,
+      "y": 112,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "läuft",
+        "en": "running",
+        "es": "encendido"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Gen.En.Cpu",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "SPS-Programm",
+          "Text_Zeile_2": "läuft",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_3",
+      "x": 79,
+      "y": 160,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "Programm läuft",
+        "en": "Program running",
+        "es": "se está ejecutando"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Gen.En.FCpu",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Failsafe-",
+          "Text_Zeile_2": "Programm läuft",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_4",
+      "x": 80,
+      "y": 208,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "laufen",
+        "en": "running",
+        "es": "corrida"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Gen.En.Bus",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Bussysteme",
+          "Text_Zeile_2": "laufen",
+          "WithLink": "HMI_True",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "4190"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_5",
+      "x": 79,
+      "y": 64,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "Ein",
+        "en": "Switch on",
+        "es": "conectada"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Gen.En.CtrlPowerOn",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Steuerspannung",
+          "Text_Zeile_2": "Ein",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_12",
+      "x": 80,
+      "y": 352,
+      "w": 384,
+      "h": 39,
+      "text": {
+        "de": "in Ordnung",
+        "en": "OK",
+        "es": "bien"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Gen.En.CtrlPowerOn",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Spannungsversorgung",
+          "Text_Zeile_2": "in Ordnung",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_11",
+      "x": 488,
+      "y": 64,
+      "w": 414,
+      "h": 39,
+      "text": {
+        "de": "in Ordnung",
+        "en": "OK",
+        "es": "bien"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Gen.En.EStopOk",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Not - Halt",
+          "Text_Zeile_2": "in Ordnung",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_19",
+      "x": 896,
+      "y": 64,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "Betriebsbereit",
+        "en": "Ready for operation",
+        "es": "Listo para operacion"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Hyd.readyForOp",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Hydraulik",
+          "Text_Zeile_2": "Betriebsbereit",
+          "WithLink": "HMI_True",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "2410"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_21",
+      "x": 488,
+      "y": 112,
+      "w": 404,
+      "h": 39,
+      "text": {
+        "de": "in Ordnung",
+        "en": "OK",
+        "es": "bien"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Gen.En.BaOk",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Betriebsartenanw.",
+          "Text_Zeile_2": "in Ordnung",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_22",
+      "x": 488,
+      "y": 160,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "Fehler",
+        "en": "Fault",
+        "es": "Error"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Gen.NoError",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "kein allgemeiner",
+          "Text_Zeile_2": "Fehler",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_Endpunkt_1",
+      "x": 80,
+      "y": 792,
+      "w": 284,
+      "h": 39,
+      "text": {
+        "de": "ist Ein",
+        "en": "is ON",
+        "es": "conectada"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig_Endpunkt V 0.0.7",
+        "interface": {
+          "Zustand_NIO_IO": "Gen.Syn.CtrlOn",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Steuerspannung",
+          "Text_Zeile_2": "ist Ein",
+          "WithLink": "HMI_True",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": [
+            {
+              "fn": "ActivatePreviousScreen",
+              "type": "SystemFunction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_Endpunkt_3",
+      "x": 488,
+      "y": 792,
+      "w": 384,
+      "h": 39,
+      "text": {
+        "de": "ohne Hydraulik",
+        "en": "without hydr.",
+        "es": "sin hidráulico"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig_Endpunkt V 0.0.7",
+        "interface": {
+          "Zustand_NIO_IO": "Gen.Syn.SystemReadyNoHyd",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "System Bereit",
+          "Text_Zeile_2": "ohne Hydraulik",
+          "WithLink": "HMI_True",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": [
+            {
+              "fn": "ActivatePreviousScreen",
+              "type": "SystemFunction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_Endpunkt_2",
+      "x": 896,
+      "y": 792,
+      "w": 284,
+      "h": 39,
+      "text": {
+        "de": "System Bereit",
+        "en": "System ready",
+        "es": "Sistema listo"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig_Endpunkt V 0.0.7",
+        "interface": {
+          "Zustand_NIO_IO": "Gen.Syn.SystemReady",
+          "2_Zeilen": "HMI_False",
+          "Text_Zeile_1": "System Bereit",
+          "WithLink": "HMI_True",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": [
+            {
+              "fn": "ActivatePreviousScreen",
+              "type": "SystemFunction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_1",
+      "x": 80,
+      "y": 256,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "Profibus ok",
+        "en": "Profibus ok",
+        "es": "Profibus ok"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Gen.SysDiag.cpu.state.ProfibusOK",
+          "2_Zeilen": "HMI_False",
+          "Text_Zeile_1": "Profibus ok",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "4190"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_6",
+      "x": 80,
+      "y": 304,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "Profinet ok",
+        "en": "Profinet ok",
+        "es": "Profinet ok"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Gen.SysDiag.cpu.state.ProfinetOK",
+          "2_Zeilen": "HMI_False",
+          "Text_Zeile_1": "Profinet ok",
+          "WithLink": "HMI_True",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "4190"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,985 @@
+{
+  "source": "5001_Information.xml",
+  "screen": {
+    "name": "5001_Information",
+    "type": "Screen",
+    "number": 5001,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 0
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 32
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 11
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_10",
+      "x": 737,
+      "y": 562,
+      "w": 162,
+      "h": 28,
+      "text": {
+        "de": "Maschinentype:",
+        "en": "Machine type:",
+        "es": "Tipo de máquina:"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_11",
+      "x": 737,
+      "y": 594,
+      "w": 184,
+      "h": 28,
+      "text": {
+        "de": "Schaltplannummer:",
+        "en": "Schematic number:",
+        "es": "Núm. diag. de conex."
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_12",
+      "x": 737,
+      "y": 626,
+      "w": 162,
+      "h": 28,
+      "text": {
+        "de": "Modernisierung:",
+        "en": "Modernization:",
+        "es": "Modernización"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_22",
+      "x": 120,
+      "y": 360,
+      "w": 250,
+      "h": 28,
+      "text": {
+        "de": "Windows 10 Enterprise 2019 LTSC",
+        "en": "Windows 10 Enterprise 2019 LTSC",
+        "es": "Windows 10 Enterprise 2019 LTSC"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_23",
+      "x": 120,
+      "y": 392,
+      "w": 285,
+      "h": 28,
+      "text": {
+        "de": "Arbeitsspeicher:  HDD - LW D:\\",
+        "en": "Main memory:  HDD - LW D:\\",
+        "es": "La memoria principal: HDD - LW D"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_19",
+      "x": 120,
+      "y": 176,
+      "w": 250,
+      "h": 28,
+      "text": {
+        "de": "Schuler Basic View 3",
+        "en": "Schuler Basic View 3",
+        "es": "Schuler Basic View 3"
+      },
+      "font": {
+        "size": 21,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_24",
+      "x": 120,
+      "y": 208,
+      "w": 306,
+      "h": 28,
+      "text": {
+        "de": "Version TIA Advanced V17 Update 6",
+        "en": "Version TIA Advanced V17 Update 6",
+        "es": "Version TIA Advanced V17 Update 6"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_25",
+      "x": 120,
+      "y": 240,
+      "w": 290,
+      "h": 28,
+      "text": {
+        "de": "Release: 2.0  |   25.06.2024   |   SPa",
+        "en": "Release: 2.0  |   25.06.2024   |   SPa",
+        "es": "Release: 2.0  |   25.06.2024   |   SPa"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_5",
+      "x": 121,
+      "y": 530,
+      "w": 346,
+      "h": 28,
+      "text": {
+        "de": "Sicherheitsbetrieb aktiv:",
+        "en": "Safety operation active:",
+        "es": "Modo de seguridad activo:"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_26",
+      "x": 121,
+      "y": 562,
+      "w": 346,
+      "h": 28,
+      "text": {
+        "de": "Gesamtsignatur Failsafe-Programm:",
+        "en": "Total signature Security program:",
+        "es": "Firma total programa Failsafe:"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_27",
+      "x": 121,
+      "y": 594,
+      "w": 346,
+      "h": 28,
+      "text": {
+        "de": "Datum der Generierung:",
+        "en": "Date of generation:",
+        "es": "Fecha de generación:"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_28",
+      "x": 121,
+      "y": 626,
+      "w": 346,
+      "h": 28,
+      "text": {
+        "de": "Gesamtsignatur 1. Failsafe-Ablaufgruppe:",
+        "en": "Total signature 1. safety group:",
+        "es": "Firma total 1 Grupo de secuencia Failsafe:"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_29",
+      "x": 121,
+      "y": 658,
+      "w": 372,
+      "h": 28,
+      "text": {
+        "de": "Datum der Generierung 1. F-Ablaufgruppe:",
+        "en": "Date of generation 1st safety sequence group:",
+        "es": "Fecha de generación 1 Grupo de secuencia F:"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_9",
+      "x": 1265,
+      "y": 530,
+      "w": 250,
+      "h": 28,
+      "text": {
+        "de": "Schuler Pressen GmbH",
+        "en": "Schuler Pressen GmbH",
+        "es": "Schuler Pressen GmbH"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_16",
+      "x": 1265,
+      "y": 570,
+      "w": 250,
+      "h": 28,
+      "text": {
+        "de": "Schuler-Platz 1",
+        "en": "Schuler-Platz 1",
+        "es": "Schuler-Platz 1"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_17",
+      "x": 1265,
+      "y": 610,
+      "w": 250,
+      "h": 28,
+      "text": {
+        "de": "73033 Göppingen",
+        "en": "D-73033 Göppingen",
+        "es": "D-73033 Göppingen"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_18",
+      "x": 1265,
+      "y": 634,
+      "w": 250,
+      "h": 28,
+      "text": {
+        "de": "http://www.schulergroup.com",
+        "en": "http://www.schulergroup.com",
+        "es": "http://www.schulergroup.com"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_20",
+      "x": 1265,
+      "y": 674,
+      "w": 250,
+      "h": 28,
+      "text": {
+        "de": "Kontakt:",
+        "en": "Contact:",
+        "es": "Contacto:"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_21",
+      "x": 1265,
+      "y": 706,
+      "w": 250,
+      "h": 28,
+      "text": {
+        "de": "Telefon +49 7161 66-0",
+        "en": "Phone +49 7161 66-0",
+        "es": "Phone +49 7161 66-0"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_13",
+      "x": 921,
+      "y": 562,
+      "w": 306,
+      "h": 28,
+      "text": {
+        "de": "ZE 1250-45/29.1.8",
+        "en": "ZE 1250-45/29.1.8",
+        "es": "ZE 1250-45/29.1.8"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_14",
+      "x": 921,
+      "y": 594,
+      "w": 306,
+      "h": 28,
+      "text": {
+        "de": "7118_65",
+        "en": "7118_65",
+        "es": "7118_65"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_15",
+      "x": 921,
+      "y": 626,
+      "w": 306,
+      "h": 28,
+      "text": {
+        "de": "2024",
+        "en": "2024",
+        "es": "2024"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_30",
+      "x": 737,
+      "y": 530,
+      "w": 162,
+      "h": 28,
+      "text": {
+        "de": "Kunde:",
+        "en": "Customer:",
+        "es": "Cliente"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_31",
+      "x": 921,
+      "y": 530,
+      "w": 306,
+      "h": 28,
+      "text": {
+        "de": "Sonora Froming S.A.",
+        "en": "Sonora Froming S.A.",
+        "es": "Sonora Froming S.A."
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_1",
+      "x": 499,
+      "y": 560,
+      "w": 213,
+      "h": 28,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 8,
+        "pattern": "FFFFFFFF"
+      },
+      "tags": {
+        "ProcessValue": "RTG1SysInfo.F_SYSINFO.F_PROG_SIG"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_2",
+      "x": 497,
+      "y": 592,
+      "w": 215,
+      "h": 28,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 40,
+        "pattern": "9999999999999999999999999999999999999999"
+      },
+      "tags": {
+        "ProcessValue": "RTG1SysInfo.F_SYSINFO.F_PROG_DAT"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_3",
+      "x": 497,
+      "y": 658,
+      "w": 215,
+      "h": 28,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 40,
+        "pattern": "9999999999999999999999999999999999999999"
+      },
+      "tags": {
+        "ProcessValue": "RTG1SysInfo.F_SYSINFO.F_RTG_DAT"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_4",
+      "x": 520,
+      "y": 626,
+      "w": 192,
+      "h": 28,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 8,
+        "pattern": "FFFFFFFF"
+      },
+      "tags": {
+        "ProcessValue": "RTG1SysInfo.F_SYSINFO.F_RTG_SIG"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_1",
+      "x": 688,
+      "y": 528,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusGreenRed",
+      "tags": {
+        "ProcessValue": "RTG1SysInfo.MODE"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_32",
+      "x": 737,
+      "y": 688,
+      "w": 178,
+      "h": 28,
+      "text": {
+        "de": "Gesamtstückzähler:",
+        "en": "Part counter total:",
+        "es": "Contador de pza. total"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_23",
+      "x": 920,
+      "y": 688,
+      "w": 192,
+      "h": 28,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 13,
+        "pattern": "9999999999999"
+      },
+      "tags": {
+        "ProcessValue": "REM.StrokeCounter"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Schuler_33",
+      "x": 1265,
+      "y": 730,
+      "w": 250,
+      "h": 28,
+      "text": {
+        "de": "Hotline +49 7161 66-1400",
+        "en": "Hotline +49 7161 66-1400",
+        "es": "Hotline +49 7161 66-1400"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige",
+      "x": 1144,
+      "y": 48,
+      "w": 645,
+      "h": 162
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_1",
+      "x": 120,
+      "y": 160,
+      "w": 590,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Schuler_2",
+      "x": 120,
+      "y": 136,
+      "w": 167,
+      "h": 28,
+      "text": {
+        "de": "HMI Software Info",
+        "en": "HMI Software Info",
+        "es": "HMI Software Info"
+      },
+      "font": {
+        "size": 18,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_4",
+      "x": 120,
+      "y": 352,
+      "w": 590,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Schuler_7",
+      "x": 120,
+      "y": 328,
+      "w": 209,
+      "h": 28,
+      "text": {
+        "de": "System Info",
+        "en": "System Info",
+        "es": "Información del sistema"
+      },
+      "font": {
+        "size": 18,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_5",
+      "x": 736,
+      "y": 526,
+      "w": 501,
+      "h": 2
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Schuler_8",
+      "x": 736,
+      "y": 504,
+      "w": 319,
+      "h": 28,
+      "text": {
+        "de": "Informationen zur Maschine",
+        "en": "Information about the machine",
+        "es": "Información sobre la máquina"
+      },
+      "font": {
+        "size": 18,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_7",
+      "x": 120,
+      "y": 528,
+      "w": 590,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Schuler_3",
+      "x": 120,
+      "y": 504,
+      "w": 431,
+      "h": 28,
+      "text": {
+        "de": "Sicherheitsinformationen Failsafe Programm",
+        "en": "Information Security Program",
+        "es": "Información de seguridad del programa Failsafe"
+      },
+      "font": {
+        "size": 18,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_6",
+      "x": 1263,
+      "y": 526,
+      "w": 510,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Schuler_1",
+      "x": 1264,
+      "y": 504,
+      "w": 167,
+      "h": 28,
+      "text": {
+        "de": "Kontakt Schuler",
+        "en": "Schuler contact:",
+        "es": "Contacto Schuler"
+      },
+      "font": {
+        "size": 18,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    }
+  ]
+}

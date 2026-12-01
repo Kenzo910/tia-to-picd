@@ -1,0 +1,799 @@
+{
+  "source": "2090 DieChange.xml",
+  "screen": {
+    "name": "2090 DieChange",
+    "type": "Screen",
+    "number": 2090,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 0
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 2
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 3
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 19
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 19
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_22",
+      "x": 105,
+      "y": 616,
+      "w": 432,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_2",
+      "x": 537,
+      "y": 104,
+      "w": 112,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_6",
+      "x": 105,
+      "y": 105,
+      "w": 0,
+      "h": 511
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_1",
+      "x": 537,
+      "y": 105,
+      "w": 0,
+      "h": 511
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_3",
+      "x": 649,
+      "y": 105,
+      "w": 0,
+      "h": 633
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 86,
+      "y": 48,
+      "w": 840,
+      "h": 40,
+      "text": {
+        "de": "Status Schrittkette Werkzeugwechsel",
+        "en": "Sate of sequence tool change",
+        "es": "Estado de cambio matriz"
+      },
+      "font": {
+        "size": 21,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_13",
+      "x": 94,
+      "y": 119,
+      "w": 24,
+      "h": 24,
+      "mode": "Output",
+      "pictureList": "Status_rot_gruen",
+      "tags": {
+        "ProcessValue": "DieChange.DC.Precondition"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_14",
+      "x": 94,
+      "y": 167,
+      "w": 24,
+      "h": 24,
+      "mode": "Output",
+      "pictureList": "Status_rot_gruen",
+      "tags": {
+        "ProcessValue": "DieChange.DC.FSM_StateHMI.PressInHome"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_9",
+      "x": 93,
+      "y": 359,
+      "w": 24,
+      "h": 24,
+      "mode": "Output",
+      "pictureList": "Status_rot_gruen",
+      "tags": {
+        "ProcessValue": "DieChange.DC.FSM_StateHMI.SlideUpwards1"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_19",
+      "x": 620,
+      "y": 710,
+      "w": 60,
+      "h": 60,
+      "mode": "Output",
+      "pictureList": "SinoptikWhite",
+      "tags": {
+        "ProcessValue": "DieChange.DC.End"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_1",
+      "x": 93,
+      "y": 215,
+      "w": 24,
+      "h": 24,
+      "mode": "Output",
+      "pictureList": "Status_rot_gruen",
+      "tags": {
+        "ProcessValue": "DieChange.DC.FSM_StateHMI.SlideDown1"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_2",
+      "x": 93,
+      "y": 311,
+      "w": 24,
+      "h": 24,
+      "mode": "Output",
+      "pictureList": "Status_rot_gruen",
+      "tags": {
+        "ProcessValue": "DieChange.DC.FSM_StateHMI.UpperDieUnclamp"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_3",
+      "x": 93,
+      "y": 455,
+      "w": 24,
+      "h": 24,
+      "mode": "Output",
+      "pictureList": "Status_rot_gruen",
+      "tags": {
+        "ProcessValue": "DieChange.DC.FSM_StateHMI.ActivateDie"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_4",
+      "x": 93,
+      "y": 503,
+      "w": 24,
+      "h": 24,
+      "mode": "Output",
+      "pictureList": "Status_rot_gruen",
+      "tags": {
+        "ProcessValue": "DieChange.DC.FSM_StateHMI.DsaPositioning"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_5",
+      "x": 93,
+      "y": 551,
+      "w": 24,
+      "h": 24,
+      "mode": "Output",
+      "pictureList": "Status_rot_gruen",
+      "tags": {
+        "ProcessValue": "DieChange.DC.FSM_StateHMI.MultiCouplUndock"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_6",
+      "x": 637,
+      "y": 119,
+      "w": 24,
+      "h": 24,
+      "mode": "Output",
+      "pictureList": "Status_rot_gruen",
+      "tags": {
+        "ProcessValue": "DieChange.DC.FSM_StateHMI.BolsterUnclamp"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_7",
+      "x": 637,
+      "y": 167,
+      "w": 24,
+      "h": 24,
+      "mode": "Output",
+      "pictureList": "Status_rot_gruen",
+      "tags": {
+        "ProcessValue": "DieChange.DC.FSM_StateHMI.BolsterOut"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_8",
+      "x": 637,
+      "y": 215,
+      "w": 24,
+      "h": 24,
+      "mode": "Output",
+      "pictureList": "Status_rot_gruen",
+      "tags": {
+        "ProcessValue": "DieChange.DC.FSM_StateHMI.BolsterLower"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_10",
+      "x": 637,
+      "y": 263,
+      "w": 24,
+      "h": 24,
+      "mode": "Output",
+      "pictureList": "Status_rot_gruen",
+      "tags": {
+        "ProcessValue": "DieChange.DC.FSM_StateHMI.MultiCouplDock"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_11",
+      "x": 637,
+      "y": 311,
+      "w": 24,
+      "h": 24,
+      "mode": "Output",
+      "pictureList": "Status_rot_gruen",
+      "tags": {
+        "ProcessValue": "DieChange.DC.FSM_StateHMI.SlideUnlock"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_12",
+      "x": 637,
+      "y": 359,
+      "w": 24,
+      "h": 24,
+      "mode": "Output",
+      "pictureList": "Status_rot_gruen",
+      "tags": {
+        "ProcessValue": "DieChange.DC.FSM_StateHMI.SlideDown2"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_15",
+      "x": 637,
+      "y": 407,
+      "w": 24,
+      "h": 24,
+      "mode": "Output",
+      "pictureList": "Status_rot_gruen",
+      "tags": {
+        "ProcessValue": "DieChange.DC.FSM_StateHMI.UpperDieClamp"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_16",
+      "x": 637,
+      "y": 455,
+      "w": 24,
+      "h": 24,
+      "mode": "Output",
+      "pictureList": "Status_rot_gruen",
+      "tags": {
+        "ProcessValue": "DieChange.DC.FSM_StateHMI.SlideUp2"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_17",
+      "x": 93,
+      "y": 263,
+      "w": 24,
+      "h": 24,
+      "mode": "Output",
+      "pictureList": "Status_rot_gruen",
+      "tags": {
+        "ProcessValue": "DieChange.DC.FSM_StateHMI.SlideDownAbs1"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_18",
+      "x": 93,
+      "y": 407,
+      "w": 24,
+      "h": 24,
+      "mode": "Output",
+      "pictureList": "Status_rot_gruen",
+      "tags": {
+        "ProcessValue": "DieChange.DC.FSM_StateHMI.SlideLock"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_24",
+      "x": 135,
+      "y": 118,
+      "w": 330,
+      "h": 28,
+      "text": {
+        "de": "Vorbedingungen für Werkzeugechsel",
+        "en": "Preconditions for die change",
+        "es": "Cambio de matriz start"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_25",
+      "x": 135,
+      "y": 166,
+      "w": 330,
+      "h": 28,
+      "text": {
+        "de": "Presse in Grundstellung",
+        "en": "Press in home position",
+        "es": "Prensa no está listo"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_10",
+      "x": 135,
+      "y": 358,
+      "w": 259,
+      "h": 28,
+      "text": {
+        "de": "Stößel Auf",
+        "en": "Slide up",
+        "es": "Corredera arriba"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_18",
+      "x": 679,
+      "y": 726,
+      "w": 330,
+      "h": 28,
+      "text": {
+        "de": "Werkzeugwechsel Ende",
+        "en": "Die change sequnece end",
+        "es": "Cambio de matriz fin"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_2",
+      "x": 135,
+      "y": 214,
+      "w": 259,
+      "h": 28,
+      "text": {
+        "de": "Stößel Ab",
+        "en": "Slide down",
+        "es": "Corredera abajo"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_3",
+      "x": 135,
+      "y": 310,
+      "w": 259,
+      "h": 28,
+      "text": {
+        "de": "Oberwerkzeug lösen",
+        "en": "Upper die unclamp",
+        "es": "Sujetador de troquel soltar"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_4",
+      "x": 135,
+      "y": 454,
+      "w": 259,
+      "h": 28,
+      "text": {
+        "de": "Neues Werkzeug aktivieren",
+        "en": "Activate new die",
+        "es": "activar nueva matriz"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_5",
+      "x": 135,
+      "y": 502,
+      "w": 259,
+      "h": 28,
+      "text": {
+        "de": "Hubverstellung positionieren",
+        "en": "Stroke limit. positioning",
+        "es": "Limitador de carrera auto. Start"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_6",
+      "x": 135,
+      "y": 550,
+      "w": 259,
+      "h": 28,
+      "text": {
+        "de": "Multikupplung abdocken",
+        "en": "Multi-coupling undock",
+        "es": "Desenchufar multi-acoplamiento"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_7",
+      "x": 679,
+      "y": 118,
+      "w": 259,
+      "h": 28,
+      "text": {
+        "de": "Fahrtisch lösen / anheben",
+        "en": "Bolsters unclamp / lift",
+        "es": "Mesa detensar / subir"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_8",
+      "x": 679,
+      "y": 166,
+      "w": 259,
+      "h": 28,
+      "text": {
+        "de": "Fahrtische verfahren",
+        "en": "Move bolsters",
+        "es": "Mesa transp."
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_9",
+      "x": 679,
+      "y": 214,
+      "w": 259,
+      "h": 28,
+      "text": {
+        "de": "Fahrtisch absenken",
+        "en": "Bolsters lower",
+        "es": "Mesa bajar"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_11",
+      "x": 679,
+      "y": 262,
+      "w": 259,
+      "h": 28,
+      "text": {
+        "de": "Multikupplung andocken",
+        "en": "Multi-coupling dock",
+        "es": "Enchufar multi-acoplamiento"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_12",
+      "x": 679,
+      "y": 310,
+      "w": 259,
+      "h": 28,
+      "text": {
+        "de": "Stössel entsichern",
+        "en": "Slide unsecure",
+        "es": "Corredera liberar"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_13",
+      "x": 679,
+      "y": 358,
+      "w": 259,
+      "h": 28,
+      "text": {
+        "de": "Stössel Ab",
+        "en": "Slide down",
+        "es": "Corredera abajo"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_14",
+      "x": 679,
+      "y": 406,
+      "w": 259,
+      "h": 28,
+      "text": {
+        "de": "Oberwerkzeug spannen",
+        "en": "Upper die clamp",
+        "es": "Sujetador de troquel sujeta"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_15",
+      "x": 679,
+      "y": 454,
+      "w": 259,
+      "h": 28,
+      "text": {
+        "de": "Stößel Auf",
+        "en": "Slide up",
+        "es": "Corredera arriba"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_16",
+      "x": 135,
+      "y": 262,
+      "w": 259,
+      "h": 28,
+      "text": {
+        "de": "Stößel Drucklos Ab",
+        "en": "Slide down without pressure",
+        "es": "Corredera abajo max 10 mm/s"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_17",
+      "x": 135,
+      "y": 406,
+      "w": 259,
+      "h": 28,
+      "text": {
+        "de": "Stössel sichern",
+        "en": "Slide secure",
+        "es": "Corredera asegurar"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    }
+  ]
+}

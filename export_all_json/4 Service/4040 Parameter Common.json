@@ -1,0 +1,3492 @@
+{
+  "source": "4040 Parameter Common.xml",
+  "screen": {
+    "name": "4040 Parameter Common",
+    "type": "Screen",
+    "number": 4040,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 15
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 5
+    },
+    {
+      "name": "Variable",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 33
+    },
+    {
+      "name": "Text",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 41
+    },
+    {
+      "name": "Linien",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 24
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 3
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_7",
+      "x": 1568,
+      "y": 153,
+      "w": 276,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_8",
+      "x": 1568,
+      "y": 128,
+      "w": 276,
+      "h": 25,
+      "text": {
+        "de": "Parameterverwaltung",
+        "en": "Parameter admin",
+        "es": "Gestión de parámetros"
+      },
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Lib_HMI_Buttom3DMitGrafik_1",
+      "x": 1576,
+      "y": 160,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Laden",
+        "en": "Load",
+        "es": "Acumular"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DMitGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Laden",
+          "TextGedrückt": "Laden",
+          "TagPLC": "hmi_Operate_Settings_ButtonLoad"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "vbs_SettingsLoadRecord",
+              "type": "VBScript"
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Lib_HMI_Buttom3DMitGrafik_2",
+      "x": 1712,
+      "y": 160,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Speichern",
+        "en": "Save",
+        "es": "Guardar"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DMitGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Speichern",
+          "TextGedrückt": "Speichern",
+          "TagPLC": "hmi_Operate_Settings_ButtonSave"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "vbs_SettingsSaveRecord",
+              "type": "VBScript"
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_9",
+      "x": 272,
+      "y": 32,
+      "w": 200,
+      "h": 34,
+      "text": {
+        "de": "MD Grundbild",
+        "en": "MD home",
+        "es": "MD"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_2",
+      "x": 544,
+      "y": 136,
+      "w": 56,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "Hyd_MD_PuManoDisplayMax"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "20"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_3",
+      "x": 544,
+      "y": 176,
+      "w": 56,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "Hyd_MD_PuManoDisplayMin"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "22"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_9",
+      "x": 648,
+      "y": 136,
+      "w": 56,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "Sl_MD_OilManoDisplayMax"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "30"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_10",
+      "x": 648,
+      "y": 176,
+      "w": 56,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "Sl_MD_OilManoDisplayMin"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "32"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_15",
+      "x": 960,
+      "y": 136,
+      "w": 56,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "BCu_MD_LiftZylBeamDisplayMax"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "60"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_16",
+      "x": 960,
+      "y": 176,
+      "w": 56,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "BCu_MD_LiftZylBeamDisplayMin"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "62"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_21",
+      "x": 1168,
+      "y": 136,
+      "w": 56,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "SCu_MD_ManoDisplayMax"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "80"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_22",
+      "x": 1168,
+      "y": 176,
+      "w": 56,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "SCu_MD_ManoDisplayMin"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "82"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_6",
+      "x": 432,
+      "y": 296,
+      "w": 72,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "Sl_MD_BeamDisplayMax"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "110"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_7",
+      "x": 432,
+      "y": 336,
+      "w": 72,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "Sl_MD_BeamDisplayMin"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "140"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_11",
+      "x": 640,
+      "y": 296,
+      "w": 72,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "BCu_MD_BeamDisplayMax"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "120"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_12",
+      "x": 640,
+      "y": 336,
+      "w": 72,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "BCu_MD_BeamDisplayMin"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "150"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_13",
+      "x": 864,
+      "y": 296,
+      "w": 72,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "SCu_MD_BeamDisplayMax"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "130"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_14",
+      "x": 864,
+      "y": 336,
+      "w": 72,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "SCu_MD_BeamDisplayMin"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "160"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_5",
+      "x": 576,
+      "y": 456,
+      "w": 48,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "MD_HydTempDispMax"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "170"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_8",
+      "x": 576,
+      "y": 496,
+      "w": 48,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "MD_HydTempDispMin"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "180"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_1",
+      "x": 440,
+      "y": 136,
+      "w": 56,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "Hyd_MD_CtrPrManoDisplayMax"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "10"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_4",
+      "x": 440,
+      "y": 176,
+      "w": 56,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "Hyd_MD_CtrPrManoDisplayMin"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "12"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_19",
+      "x": 752,
+      "y": 296,
+      "w": 72,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "BCu_MD_BeamZylDisplayMax"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "121"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_20",
+      "x": 752,
+      "y": 336,
+      "w": 72,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "BCu_MD_BeamZylDisplayMin"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "151"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_23",
+      "x": 856,
+      "y": 136,
+      "w": 56,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "BCu_MD_StoreManoDisplayMax"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "50"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_24",
+      "x": 856,
+      "y": 176,
+      "w": 56,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "BCu_MD_StoreManoDisplayMin"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "52"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_25",
+      "x": 232,
+      "y": 728,
+      "w": 808,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "NamePartCounter_1"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "310"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_26",
+      "x": 232,
+      "y": 768,
+      "w": 808,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "NamePartCounter_2"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "320"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_27",
+      "x": 232,
+      "y": 808,
+      "w": 808,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "NamePartCounter_3"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "330"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_28",
+      "x": 424,
+      "y": 616,
+      "w": 72,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "Sl_MD_Force_Inner"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "210"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_29",
+      "x": 536,
+      "y": 616,
+      "w": 72,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "Sl_MD_Force_Outer"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "220"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_30",
+      "x": 752,
+      "y": 136,
+      "w": 56,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "Sl_MD_GasManoDisplayMax"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "40"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_31",
+      "x": 752,
+      "y": 176,
+      "w": 56,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "Sl_MD_GasManoDisplayMin"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "42"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_32",
+      "x": 1064,
+      "y": 136,
+      "w": 56,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "BCu_MD_PlungerManoDisplayMax"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "70"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_33",
+      "x": 1064,
+      "y": 176,
+      "w": 56,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "BCu_MD_PlungerManoDisplayMin"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "72"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_34",
+      "x": 536,
+      "y": 296,
+      "w": 72,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "Sl_MD_ZylBeamDisplayMax"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "112"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Variable",
+      "kind": "IOField",
+      "name": "EA_ST_35",
+      "x": 536,
+      "y": 336,
+      "w": 72,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "Sl_MD_ZylBeamDisplayMin"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "140"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_3_1",
+      "x": 72,
+      "y": 96,
+      "w": 320,
+      "h": 32,
+      "text": {
+        "de": "Manometeranzeige",
+        "en": "Manometer display",
+        "es": "Pantalla del manómetro"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_4_1",
+      "x": 1240,
+      "y": 46,
+      "w": 100,
+      "h": 80,
+      "text": {
+        "de": "Einheit:",
+        "en": "Unit:",
+        "es": "Unidad"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_1_2",
+      "x": 520,
+      "y": 46,
+      "w": 100,
+      "h": 80,
+      "text": {
+        "de": "Pumpen-druck",
+        "en": "Pumppressure",
+        "es": "Presiónde bomba"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_1_3",
+      "x": 624,
+      "y": 46,
+      "w": 100,
+      "h": 80,
+      "text": {
+        "de": "Stößeldr.Öl",
+        "en": "Slidepressureoil",
+        "es": "Presióndel correderade aceite"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_1_4",
+      "x": 928,
+      "y": 46,
+      "w": 116,
+      "h": 80,
+      "text": {
+        "de": "TischkissenHebezyl.",
+        "en": "Bed cushionliftingcylinders",
+        "es": "Agregarcojín cil.elevación"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_1_5",
+      "x": 1144,
+      "y": 46,
+      "w": 100,
+      "h": 80,
+      "text": {
+        "de": "St.-Kiss.",
+        "en": "Slidecushion",
+        "es": "Cojín delCorredera"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_1_1",
+      "x": 416,
+      "y": 46,
+      "w": 100,
+      "h": 80,
+      "text": {
+        "de": "Steuer-druck",
+        "en": "Controlpressure",
+        "es": "Presiónde control"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_1_12",
+      "x": 832,
+      "y": 46,
+      "w": 100,
+      "h": 80,
+      "text": {
+        "de": "TischkissenSpeicher",
+        "en": "Bedcushionaccumulator",
+        "es": "Agregarcojín elacumulador"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_1_15",
+      "x": 728,
+      "y": 46,
+      "w": 100,
+      "h": 80,
+      "text": {
+        "de": "Stößeldr.Gas",
+        "en": "Slidepressuregas",
+        "es": "Presióndel correderaGas"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_1_16",
+      "x": 1032,
+      "y": 46,
+      "w": 116,
+      "h": 80,
+      "text": {
+        "de": "TischkissenPlunger",
+        "en": "BedcushionPlunger",
+        "es": "Agregar cojínCorredera buzo"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_2",
+      "x": 72,
+      "y": 136,
+      "w": 320,
+      "h": 32,
+      "text": {
+        "de": "Anzeigewert Max:",
+        "en": "Display val. Max:",
+        "es": "Como máximo:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_4",
+      "x": 72,
+      "y": 176,
+      "w": 320,
+      "h": 32,
+      "text": {
+        "de": "Anzeigewert Min:",
+        "en": "Display val. Min:",
+        "es": "Al mínimo:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_3_2",
+      "x": 72,
+      "y": 216,
+      "w": 320,
+      "h": 72,
+      "text": {
+        "de": "Grenzen Kraftanz.",
+        "en": "Limits power disp.",
+        "es": "Límites Visualización de la fuerza"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_5",
+      "x": 72,
+      "y": 296,
+      "w": 320,
+      "h": 32,
+      "text": {
+        "de": "Anzeigewert Max:",
+        "en": "Display val. Max:",
+        "es": "Como máximo:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_6",
+      "x": 72,
+      "y": 336,
+      "w": 320,
+      "h": 32,
+      "text": {
+        "de": "Anzeigewert Min:",
+        "en": "Display val. Min:",
+        "es": "Al mínimo:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_3_3",
+      "x": 72,
+      "y": 376,
+      "w": 352,
+      "h": 72,
+      "text": {
+        "de": "Grenzen Öltemp., -stand",
+        "en": "Limits oil temp, level",
+        "es": "Limita la temperatura del aceite"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_1",
+      "x": 72,
+      "y": 456,
+      "w": 352,
+      "h": 32,
+      "text": {
+        "de": "Anzeigewert Max:",
+        "en": "Display val. Max:",
+        "es": "Como máximo:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_3",
+      "x": 72,
+      "y": 496,
+      "w": 352,
+      "h": 32,
+      "text": {
+        "de": "Anzeigewert Min:",
+        "en": "Display val. Min:",
+        "es": "Al mínimo:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_3_5",
+      "x": 72,
+      "y": 536,
+      "w": 320,
+      "h": 72,
+      "text": {
+        "de": "Grenzen Krafteing.",
+        "en": "Limits power disp.",
+        "es": "Límites Entrada de fuerza"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_7",
+      "x": 72,
+      "y": 616,
+      "w": 320,
+      "h": 32,
+      "text": {
+        "de": "Maximal:",
+        "en": "Display val. Max:",
+        "es": "Máximo:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_4_2",
+      "x": 944,
+      "y": 216,
+      "w": 112,
+      "h": 72,
+      "text": {
+        "de": "Einheit:",
+        "en": "Unit:",
+        "es": "Unidad"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_1_7",
+      "x": 408,
+      "y": 216,
+      "w": 112,
+      "h": 72,
+      "text": {
+        "de": "Stößel",
+        "en": "Slide",
+        "es": "Corredera"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_1_8",
+      "x": 616,
+      "y": 216,
+      "w": 112,
+      "h": 72,
+      "text": {
+        "de": "Tisch-kissengesamt",
+        "en": "Bedcusiontotal",
+        "es": "Agregarcojíngeneral"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_1_9",
+      "x": 848,
+      "y": 216,
+      "w": 112,
+      "h": 72,
+      "text": {
+        "de": "Stößel-kissen",
+        "en": "Slidecushion",
+        "es": "Cojín delCorredera"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_1_11",
+      "x": 736,
+      "y": 216,
+      "w": 112,
+      "h": 72,
+      "text": {
+        "de": "ZK Zyl.",
+        "en": "BedcushionCylinder",
+        "es": "Agregarcojíncilindro"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_3",
+      "x": 1264,
+      "y": 136,
+      "w": 48,
+      "h": 32,
+      "text": {
+        "de": "bar",
+        "en": "bar",
+        "es": "bar"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_4",
+      "x": 1264,
+      "y": 176,
+      "w": 48,
+      "h": 32,
+      "text": {
+        "de": "bar",
+        "en": "bar",
+        "es": "bar"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_1_6",
+      "x": 432,
+      "y": 376,
+      "w": 200,
+      "h": 72,
+      "text": {
+        "de": "Öltemperatur",
+        "en": "Oil temperature",
+        "es": "Temperatura del aceite"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_4_4",
+      "x": 640,
+      "y": 376,
+      "w": 72,
+      "h": 72,
+      "text": {
+        "de": "Einheit:",
+        "en": "Unit:",
+        "es": "Unidad"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_5",
+      "x": 960,
+      "y": 296,
+      "w": 64,
+      "h": 32,
+      "text": {
+        "de": "kN",
+        "en": "kN",
+        "es": "kN"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_6",
+      "x": 960,
+      "y": 336,
+      "w": 64,
+      "h": 32,
+      "text": {
+        "de": "kN",
+        "en": "kN",
+        "es": "kN"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_7",
+      "x": 632,
+      "y": 456,
+      "w": 48,
+      "h": 32,
+      "text": {
+        "de": "°C",
+        "en": "°C",
+        "es": "°C"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_8",
+      "x": 632,
+      "y": 496,
+      "w": 48,
+      "h": 32,
+      "text": {
+        "de": "°C",
+        "en": "°C",
+        "es": "°C"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_1_13",
+      "x": 408,
+      "y": 536,
+      "w": 92,
+      "h": 72,
+      "text": {
+        "de": "Zyl. Innen",
+        "en": "Slide",
+        "es": "Cyl."
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_1_14",
+      "x": 520,
+      "y": 536,
+      "w": 99,
+      "h": 72,
+      "text": {
+        "de": "Zyl. Außen",
+        "en": "Slide",
+        "es": "Cyl."
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_9",
+      "x": 616,
+      "y": 616,
+      "w": 64,
+      "h": 32,
+      "text": {
+        "de": "kN",
+        "en": "kN",
+        "es": "kN"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_8",
+      "x": 72,
+      "y": 728,
+      "w": 152,
+      "h": 32,
+      "text": {
+        "de": "Stückzähler 1:",
+        "en": "Piece count 1:",
+        "es": "El cuentapieza 1:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_9",
+      "x": 72,
+      "y": 768,
+      "w": 152,
+      "h": 32,
+      "text": {
+        "de": "Stückzähler 2:",
+        "en": "Piece count 2:",
+        "es": "El cuentapieza 2:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_10",
+      "x": 72,
+      "y": 808,
+      "w": 152,
+      "h": 32,
+      "text": {
+        "de": "Stückzähler 3:",
+        "en": "Piece count 3:",
+        "es": "El cuentapieza 3:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_3_4",
+      "x": 72,
+      "y": 696,
+      "w": 792,
+      "h": 30,
+      "text": {
+        "de": "Klartextbezeichnung Stückzähler:",
+        "en": "Plain text des. piece counter:",
+        "es": "Designación de texto plano Contador de piezas:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "OBJECT_1_17",
+      "x": 512,
+      "y": 216,
+      "w": 112,
+      "h": 72,
+      "text": {
+        "de": "Stößel Zyl.",
+        "en": "Slide",
+        "es": "Corredera"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_3",
+      "x": 1248,
+      "y": 124,
+      "w": 96,
+      "h": 0
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_5",
+      "x": 524,
+      "y": 124,
+      "w": 96,
+      "h": 0
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_6",
+      "x": 628,
+      "y": 124,
+      "w": 96,
+      "h": 0
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_8",
+      "x": 940,
+      "y": 124,
+      "w": 96,
+      "h": 0
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_10",
+      "x": 1148,
+      "y": 124,
+      "w": 96,
+      "h": 0
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_18",
+      "x": 420,
+      "y": 124,
+      "w": 96,
+      "h": 0
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_20",
+      "x": 836,
+      "y": 124,
+      "w": 96,
+      "h": 0
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_1",
+      "x": 72,
+      "y": 124,
+      "w": 336,
+      "h": 0
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_11",
+      "x": 72,
+      "y": 284,
+      "w": 336,
+      "h": 0
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_12",
+      "x": 952,
+      "y": 284,
+      "w": 96,
+      "h": 0
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_14",
+      "x": 420,
+      "y": 284,
+      "w": 96,
+      "h": 0
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_15",
+      "x": 628,
+      "y": 284,
+      "w": 96,
+      "h": 0
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_16",
+      "x": 852,
+      "y": 284,
+      "w": 96,
+      "h": 0
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_19",
+      "x": 740,
+      "y": 284,
+      "w": 96,
+      "h": 0
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_2",
+      "x": 72,
+      "y": 444,
+      "w": 336,
+      "h": 0
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_4",
+      "x": 428,
+      "y": 444,
+      "w": 200,
+      "h": 0
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_13",
+      "x": 640,
+      "y": 444,
+      "w": 64,
+      "h": 0
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_22",
+      "x": 72,
+      "y": 604,
+      "w": 336,
+      "h": 0
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_23",
+      "x": 420,
+      "y": 604,
+      "w": 80,
+      "h": 0
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_24",
+      "x": 532,
+      "y": 604,
+      "w": 80,
+      "h": 0
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_21",
+      "x": 72,
+      "y": 724,
+      "w": 972,
+      "h": 0
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_25",
+      "x": 732,
+      "y": 124,
+      "w": 96,
+      "h": 0
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_26",
+      "x": 1044,
+      "y": 124,
+      "w": 96,
+      "h": 0
+    },
+    {
+      "layer": "Linien",
+      "kind": "Line",
+      "name": "Linie_27",
+      "x": 524,
+      "y": 284,
+      "w": 96,
+      "h": 0
+    },
+    {
+      "layer": "Layer_15",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 1568,
+      "y": 232,
+      "w": 272,
+      "h": 136
+    },
+    {
+      "layer": "Layer_15",
+      "kind": "TextField",
+      "name": "Textfeld_24",
+      "x": 1568,
+      "y": 240,
+      "w": 272,
+      "h": 54,
+      "text": {
+        "de": "Speichern",
+        "en": "Save",
+        "es": "Guardar"
+      },
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_15",
+      "kind": "TextField",
+      "name": "Textfeld_25",
+      "x": 1568,
+      "y": 304,
+      "w": 272,
+      "h": 54,
+      "text": {
+        "de": "Bitte nicht vergessen!",
+        "en": "Please don't forget!",
+        "es": "Por favor, no lo olvides!"
+      },
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_10",
+      "x": 276,
+      "y": 35,
+      "w": 190,
+      "h": 28,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "4030"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_31",
+      "kind": "Button",
+      "name": "Schaltfläche_1",
+      "x": 56,
+      "y": 48,
+      "w": 1808,
+      "h": 808,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Texto",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Texto"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "UA_LevelRequired",
+                "Value": "10"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Userlevel",
+                "X coordinate": "652",
+                "Y coordinate": "264",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    }
+  ]
+}

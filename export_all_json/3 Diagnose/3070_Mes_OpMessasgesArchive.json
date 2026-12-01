@@ -1,0 +1,395 @@
+{
+  "source": "3070_Mes_OpMessasgesArchive.xml",
+  "screen": {
+    "name": "3070_Mes_OpMessasgesArchive",
+    "type": "Screen",
+    "number": 3070,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 0
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 3
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_2",
+      "x": 132,
+      "y": 64,
+      "w": 516,
+      "h": 32,
+      "text": {
+        "de": "Bedienermeldungsarchiv",
+        "en": "Operator message archive",
+        "es": "Archivo de mensajes del operador"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_5",
+      "x": 132,
+      "y": 94,
+      "w": 1500,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Lib_HMI_Buttom3DOhneGrafik_1",
+      "x": 1700,
+      "y": 104,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Archiv leeren",
+        "en": "Empty archive",
+        "es": "Archivo vacío"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DOhneGrafik V 0.0.5",
+        "interface": {
+          "TextNichtGedrückt": "Archiv leeren",
+          "TextGedrückt": "Archiv leeren",
+          "TagPLC": "hmi.Operate.Comman.FaultReset"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.Comman.FaultReset.Status.LED",
+                "Value": "HMI_ButtonColourFaultReset"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.Comman.FaultReset.Status.LED",
+                "Value": "1"
+              }
+            },
+            {
+              "fn": "ClearLog",
+              "type": "SystemFunction",
+              "params": {
+                "Log type": "1",
+                "Log": "ob_Archiv"
+              }
+            },
+            {
+              "fn": "ActivateScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Object number": "0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_1",
+      "x": 1700,
+      "y": 88,
+      "w": 136,
+      "h": 72,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "UA_LevelRequired",
+                "Value": "5"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Userlevel",
+                "X coordinate": "652",
+                "Y coordinate": "264",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    }
+  ]
+}

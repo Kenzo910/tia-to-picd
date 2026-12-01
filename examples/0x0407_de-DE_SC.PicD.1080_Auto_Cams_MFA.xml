@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schuler.Core.TextService cultureLCID="0x0407" cultureName="de-DE">
+  <Category name="SC.PicD.1080_Auto_Cams_MFA">
+    <Text key="Title" value="Automatik-Nocken" />
+    <Text key="ColNr" value="Nr." />
+    <Text key="ColPreselect" value="Vor-wahl" />
+    <Text key="ColStatus" value="Status" />
+    <Text key="ColSwitchOn" value="Einschalten" />
+    <Text key="ColSwitchOff" value="Ausschalten" />
+    <Text key="ColDescription" value="Bezeichnung" />
+    <Text key="UnitMm" value="mm" />
+    <Text key="MfaOnline" value="Online" />
+    <Text key="MfaOffline" value="Offline" />
+    <Text key="MfaHelp" value="Hilfe" />
+  </Category>
+</Schuler.Core.TextService>

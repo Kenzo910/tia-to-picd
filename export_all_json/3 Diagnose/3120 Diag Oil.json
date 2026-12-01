@@ -1,0 +1,442 @@
+{
+  "source": "3120 Diag Oil.xml",
+  "screen": {
+    "name": "3120 Diag Oil",
+    "type": "Screen",
+    "number": 3120,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 5
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 5
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 3
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "Bar",
+      "name": "Balken_2",
+      "x": 192,
+      "y": 80,
+      "w": 136,
+      "h": 648,
+      "format": {
+        "precision": 0
+      },
+      "min": 0,
+      "max": 70,
+      "tags": {
+        "ProcessValue": "Hyd.act.oilTemp",
+        "MaximumValue": "MD_HydTempDispMax",
+        "MinimumValue": "MD_HydTempDispMin"
+      },
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_5",
+      "x": 360,
+      "y": 696,
+      "w": 136,
+      "h": 20,
+      "text": {
+        "de": "Presse Aus",
+        "en": "Press off",
+        "es": "Prensa apagada"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_6",
+      "x": 360,
+      "y": 696,
+      "w": 296,
+      "h": 20,
+      "text": {
+        "de": "Freigabe Pumpen",
+        "en": "Enable pumps",
+        "es": "Liberación de Bombas"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_8",
+      "x": 360,
+      "y": 718,
+      "w": 298,
+      "h": 20,
+      "text": {
+        "de": "Freigabe Heizen",
+        "en": "Enable heating",
+        "es": "Liberación encender la calefacción"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 360,
+      "y": 718,
+      "w": 298,
+      "h": 20,
+      "text": {
+        "de": "Kein Produktionshub möglich",
+        "en": "No production stroke possible",
+        "es": "No es posible un golpe de producción"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "IOField",
+      "name": "EA-Feld_Zeiger_8",
+      "x": 194,
+      "y": 744,
+      "w": 67,
+      "h": 25,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "9999.9"
+      },
+      "tags": {
+        "ProcessValue": "Hyd.act.oilTemp"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_20",
+      "x": 255,
+      "y": 744,
+      "w": 47,
+      "h": 25,
+      "text": {
+        "de": "°C",
+        "en": "°C",
+        "es": "°C"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_23",
+      "x": 152,
+      "y": 768,
+      "w": 232,
+      "h": 57,
+      "text": {
+        "de": "Öltemperatur Tank [°C]",
+        "en": "Oil temperature tank [°C]",
+        "es": "Temperaturadel aceite [°C]"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "Line",
+      "name": "Linie_5",
+      "x": 344,
+      "y": 717,
+      "w": 80,
+      "h": 0
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Line",
+      "name": "Linie_7",
+      "x": 344,
+      "y": 717,
+      "w": 80,
+      "h": 0
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "Line",
+      "name": "Linie_8",
+      "x": 344,
+      "y": 717,
+      "w": 81,
+      "h": 0
+    },
+    {
+      "layer": "Layer_11",
+      "kind": "Line",
+      "name": "Linie_1",
+      "x": 344,
+      "y": 717,
+      "w": 81,
+      "h": 0
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "source": "Record_MessageBoxLoad.xml",
+  "screen": {
+    "name": "Record_MessageBoxLoad",
+    "type": "ScreenPopup",
+    "number": null,
+    "width": 300,
+    "height": 200,
+    "activeLayer": 0
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 4
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 0,
+      "y": 0,
+      "w": 300,
+      "h": 200
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_10",
+      "x": 0,
+      "y": 0,
+      "w": 300,
+      "h": 25,
+      "text": {
+        "de": "Parameter Laden",
+        "en": "Load parameters",
+        "es": "Cargar parámetros"
+      },
+      "font": {
+        "size": 18,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMIButtom3DMitText_2",
+      "x": 89,
+      "y": 155,
+      "w": 122,
+      "h": 35,
+      "text": {
+        "de": "O.K.",
+        "en": "OK",
+        "es": "O.K."
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@HMIButtom3DMitText V 0.0.3",
+        "interface": {
+          "TextNichtGedrückt": "O.K.",
+          "TextGedrückt": "O.K."
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_2",
+      "x": 0,
+      "y": 65,
+      "w": 300,
+      "h": 30,
+      "text": {
+        "de": "Parameter wurden geladen",
+        "en": "Parameters loaded",
+        "es": "Parámetros cargados"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    }
+  ]
+}

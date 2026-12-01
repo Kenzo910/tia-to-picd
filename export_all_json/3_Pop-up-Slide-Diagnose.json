@@ -1,0 +1,1745 @@
+{
+  "source": "3_Pop-up-Slide-Diagnose.xml",
+  "screen": {
+    "name": "3_Pop-up-Slide-Diagnose",
+    "type": "ScreenPopup",
+    "number": null,
+    "width": 1134,
+    "height": 408,
+    "activeLayer": 1
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 28
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 2
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 2
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 28
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_1",
+      "x": 24,
+      "y": 35,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_1"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_2",
+      "x": 147,
+      "y": 35,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_2"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_3",
+      "x": 270,
+      "y": 35,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_3"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_4",
+      "x": 393,
+      "y": 35,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_4"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_5",
+      "x": 516,
+      "y": 35,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_5"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_6",
+      "x": 639,
+      "y": 35,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_6"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_7",
+      "x": 762,
+      "y": 35,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_7"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_8",
+      "x": 885,
+      "y": 35,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_8"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_9",
+      "x": 1008,
+      "y": 35,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_9"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_10",
+      "x": 24,
+      "y": 159,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_10"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_11",
+      "x": 147,
+      "y": 159,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_11"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_12",
+      "x": 270,
+      "y": 159,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_12"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_13",
+      "x": 393,
+      "y": 159,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_13"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_14",
+      "x": 516,
+      "y": 159,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_14"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_15",
+      "x": 639,
+      "y": 159,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_15"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_16",
+      "x": 762,
+      "y": 159,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_16"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_17",
+      "x": 885,
+      "y": 159,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_17"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_18",
+      "x": 1008,
+      "y": 159,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_18"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_19",
+      "x": 24,
+      "y": 283,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_19"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_20",
+      "x": 147,
+      "y": 283,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_20"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_21",
+      "x": 270,
+      "y": 283,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_21"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_22",
+      "x": 393,
+      "y": 283,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_22"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_23",
+      "x": 516,
+      "y": 283,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_23"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_24",
+      "x": 639,
+      "y": 283,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_24"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_25",
+      "x": 762,
+      "y": 283,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_25"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_26",
+      "x": 885,
+      "y": 283,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_26"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Menu_Button_MB_27",
+      "x": 1008,
+      "y": 283,
+      "w": 120,
+      "h": 120,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Menu_Button V 0.0.11",
+        "interface": {
+          "Prozesswert": "D_PicNumber_27"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutPcMenue_1",
+      "x": 0,
+      "y": 0,
+      "w": 21,
+      "h": 408,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutPcMenue V 0.0.2",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Rectangle",
+      "name": "RechteckBedienen1",
+      "x": 19,
+      "y": 0,
+      "w": 1114,
+      "h": 408
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_1",
+      "x": 3,
+      "y": 240,
+      "w": 11,
+      "h": 0
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "TextField",
+      "name": "Textfeld_10",
+      "x": 19,
+      "y": 0,
+      "w": 1014,
+      "h": 30,
+      "text": {
+        "de": "Diagnose",
+        "en": "Diagnos.",
+        "es": "Diagnóstico"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 1033,
+      "y": 0,
+      "w": 100,
+      "h": 30,
+      "text": {
+        "de": "X",
+        "en": "X",
+        "es": "X"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_28",
+      "x": 1033,
+      "y": 0,
+      "w": 100,
+      "h": 30,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_1",
+      "x": 24,
+      "y": 35,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_1"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_2",
+      "x": 147,
+      "y": 35,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_2"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_3",
+      "x": 270,
+      "y": 35,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_3"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_4",
+      "x": 393,
+      "y": 35,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_4"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_5",
+      "x": 516,
+      "y": 35,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_5"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_6",
+      "x": 639,
+      "y": 35,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_6"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_7",
+      "x": 762,
+      "y": 35,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_7"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_8",
+      "x": 885,
+      "y": 35,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_8"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_9",
+      "x": 1008,
+      "y": 35,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_9"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_10",
+      "x": 24,
+      "y": 159,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_10"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_11",
+      "x": 147,
+      "y": 159,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_11"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_12",
+      "x": 270,
+      "y": 159,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_12"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_13",
+      "x": 393,
+      "y": 159,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_13"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_14",
+      "x": 516,
+      "y": 159,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_14"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_15",
+      "x": 639,
+      "y": 159,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_15"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_16",
+      "x": 762,
+      "y": 159,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_16"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_17",
+      "x": 885,
+      "y": 159,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_17"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_18",
+      "x": 1008,
+      "y": 159,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_18"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_19",
+      "x": 24,
+      "y": 283,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_19"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_20",
+      "x": 147,
+      "y": 283,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_20"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_21",
+      "x": 270,
+      "y": 283,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_21"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_22",
+      "x": 393,
+      "y": 283,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_22"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_23",
+      "x": 516,
+      "y": 283,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_23"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_24",
+      "x": 639,
+      "y": 283,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_24"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_25",
+      "x": 762,
+      "y": 283,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_25"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_26",
+      "x": 885,
+      "y": 283,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_26"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_27",
+      "x": 1008,
+      "y": 283,
+      "w": 120,
+      "h": 120,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "D_PicNumber_27"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    }
+  ]
+}

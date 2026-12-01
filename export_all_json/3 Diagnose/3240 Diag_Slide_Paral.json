@@ -1,0 +1,558 @@
+{
+  "source": "3240 Diag_Slide_Paral.xml",
+  "screen": {
+    "name": "3240 Diag_Slide_Paral",
+    "type": "Screen",
+    "number": 3240,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 5
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 3
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 4
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 13
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_5",
+      "x": 588,
+      "y": 485,
+      "w": 530,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "StatischerText8_25",
+      "x": 598,
+      "y": 453,
+      "w": 368,
+      "h": 32,
+      "text": {
+        "de": "Parallelität links - rechts",
+        "en": "Parallelisim left - right",
+        "es": "Paralelismo izquierda - derecha"
+      },
+      "font": {
+        "size": 21,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Heading_Unit1_3",
+      "x": 1240,
+      "y": 267,
+      "w": 56,
+      "h": 32,
+      "text": {
+        "de": "mm",
+        "en": "mm",
+        "es": "mm"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Heading_Unit1_2",
+      "x": 480,
+      "y": 267,
+      "w": 56,
+      "h": 32,
+      "text": {
+        "de": "mm",
+        "en": "mm",
+        "es": "mm"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "IOField",
+      "name": "EA-Feld_Zeiger_2",
+      "x": 762,
+      "y": 512,
+      "w": 67,
+      "h": 25,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "9999.9"
+      },
+      "tags": {
+        "ProcessValue": "Slide.Act.tiltLRNorm"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "IOField",
+      "name": "EA-Feld_Zeiger_9",
+      "x": 762,
+      "y": 536,
+      "w": 67,
+      "h": 25,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "9999.9"
+      },
+      "tags": {
+        "ProcessValue": "Slide.Act.dP.tiltLRNorm"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "IOField",
+      "name": "EA-Feld_Zeiger_11",
+      "x": 1162,
+      "y": 267,
+      "w": 80,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "9999.9"
+      },
+      "tags": {
+        "ProcessValue": "Slide.Act.encPositions[0]"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "IOField",
+      "name": "EA-Feld_Zeiger_8",
+      "x": 402,
+      "y": 267,
+      "w": 80,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "9999.9"
+      },
+      "tags": {
+        "ProcessValue": "Slide.Act.encPositions[1]"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_9",
+      "kind": "Polygon",
+      "name": "Polygon_1_3240",
+      "x": 592,
+      "y": 215,
+      "w": 515,
+      "h": 82
+    },
+    {
+      "layer": "Layer_9",
+      "kind": "Polygon",
+      "name": "Polygon_2",
+      "x": 914,
+      "y": 216,
+      "w": 191,
+      "h": 103
+    },
+    {
+      "layer": "Layer_9",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 592,
+      "y": 296,
+      "w": 323,
+      "h": 24
+    },
+    {
+      "layer": "Layer_9",
+      "kind": "Line",
+      "name": "Linie_1",
+      "x": 553,
+      "y": 256,
+      "w": 140,
+      "h": 0
+    },
+    {
+      "layer": "Layer_9",
+      "kind": "Line",
+      "name": "Linie_2",
+      "x": 1025,
+      "y": 256,
+      "w": 140,
+      "h": 0
+    },
+    {
+      "layer": "Layer_9",
+      "kind": "Line",
+      "name": "Linie_3",
+      "x": 930,
+      "y": 168,
+      "w": 112,
+      "h": 48
+    },
+    {
+      "layer": "Layer_9",
+      "kind": "Line",
+      "name": "Linie_4",
+      "x": 642,
+      "y": 310,
+      "w": 112,
+      "h": 48
+    },
+    {
+      "layer": "Layer_9",
+      "kind": "TextField",
+      "name": "Textfeld_9",
+      "x": 894,
+      "y": 214,
+      "w": 60,
+      "h": 26,
+      "text": {
+        "de": "Hinten",
+        "en": "Rear",
+        "es": "trasera"
+      },
+      "font": {
+        "size": 21,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_9",
+      "kind": "TextField",
+      "name": "Textfeld_10",
+      "x": 750,
+      "y": 270,
+      "w": 68,
+      "h": 26,
+      "text": {
+        "de": "Vorne",
+        "en": "Front",
+        "es": "Delante"
+      },
+      "font": {
+        "size": 21,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_9",
+      "kind": "GraphicIOField",
+      "name": "glParaLeft",
+      "x": 662,
+      "y": 517,
+      "w": 32,
+      "h": 32,
+      "mode": "Output",
+      "pictureList": "glArrowBlue"
+    },
+    {
+      "layer": "Layer_9",
+      "kind": "GraphicIOField",
+      "name": "glParaRight",
+      "x": 950,
+      "y": 517,
+      "w": 32,
+      "h": 32,
+      "mode": "Output",
+      "pictureList": "glArrowBlue"
+    },
+    {
+      "layer": "Layer_9",
+      "kind": "TextField",
+      "name": "txtUnit_3",
+      "x": 832,
+      "y": 504,
+      "w": 60,
+      "h": 40,
+      "text": {
+        "de": "mm/m",
+        "en": "mm/m",
+        "es": "mm/m"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_9",
+      "kind": "TextField",
+      "name": "txtUnit_7",
+      "x": 832,
+      "y": 528,
+      "w": 60,
+      "h": 40,
+      "text": {
+        "de": "mm/m",
+        "en": "mm/m",
+        "es": "mm/m"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    }
+  ]
+}

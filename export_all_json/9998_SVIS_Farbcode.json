@@ -1,0 +1,922 @@
+{
+  "source": "9998_SVIS_Farbcode.xml",
+  "screen": {
+    "name": "9998_SVIS_Farbcode",
+    "type": "Screen",
+    "number": 9998,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 0
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 60
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_5",
+      "x": 1100,
+      "y": 104,
+      "w": 100,
+      "h": 60
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_10",
+      "x": 1200,
+      "y": 104,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "___________",
+        "en": "Text",
+        "es": "___________"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_4",
+      "x": 800,
+      "y": 104,
+      "w": 100,
+      "h": 60
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_7",
+      "x": 1200,
+      "y": 134,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "255 / 255 / 255",
+        "en": "255 / 255 / 255",
+        "es": "255 / 255 / 255"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_8",
+      "x": 900,
+      "y": 104,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "Aktiver Button",
+        "en": "Active button",
+        "es": "Active button"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_5",
+      "x": 900,
+      "y": 134,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "147 / 148 / 150",
+        "en": "147 / 148 / 150",
+        "es": "147 / 148 / 150"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_2",
+      "x": 500,
+      "y": 104,
+      "w": 100,
+      "h": 60
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_3",
+      "x": 600,
+      "y": 134,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "61 / 60 / 63",
+        "en": "61 / 60 / 63",
+        "es": "61 / 60 / 63"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_4",
+      "x": 600,
+      "y": 107,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "Icons, Fonts",
+        "en": "Icons, fonts",
+        "es": "Icons, Fonts"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 200,
+      "y": 104,
+      "w": 100,
+      "h": 60
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 300,
+      "y": 134,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "182 / 189 / 192",
+        "en": "182 / 189 / 192",
+        "es": "182 / 189 / 192"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_2",
+      "x": 300,
+      "y": 104,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "Schnellmenü",
+        "en": "Quick menu",
+        "es": "Menue"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_3",
+      "x": 1100,
+      "y": 204,
+      "w": 100,
+      "h": 60
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_6",
+      "x": 1200,
+      "y": 204,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "Status LED Grün",
+        "en": "Status LED green",
+        "es": "Status LED Grün"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_6",
+      "x": 800,
+      "y": 204,
+      "w": 100,
+      "h": 60
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_9",
+      "x": 1200,
+      "y": 234,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "17 / 233 / 44",
+        "en": "17 / 233 / 44",
+        "es": "17 / 233 / 44"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_11",
+      "x": 900,
+      "y": 204,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "Status LED Rot",
+        "en": "Status LED red",
+        "es": "Status LED Rot"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_12",
+      "x": 900,
+      "y": 234,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "221 / 3 / 3",
+        "en": "221 / 3 / 3",
+        "es": "221 / 3 / 3"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_7",
+      "x": 500,
+      "y": 204,
+      "w": 100,
+      "h": 60
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_13",
+      "x": 600,
+      "y": 234,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "249 / 149 / 18",
+        "en": "249 / 149 / 18",
+        "es": "249 / 149 / 18"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_14",
+      "x": 600,
+      "y": 207,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "Status LED Orange",
+        "en": "Status LED orange",
+        "es": "Status LED Orange"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_8",
+      "x": 200,
+      "y": 204,
+      "w": 100,
+      "h": 60
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_15",
+      "x": 300,
+      "y": 234,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "255 / 255 / 23",
+        "en": "255 / 255 / 23",
+        "es": "255 / 255 / 23"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_16",
+      "x": 300,
+      "y": 204,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "Status LED Gelb",
+        "en": "Status LED yellow",
+        "es": "Status LED Gelb"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_9",
+      "x": 1100,
+      "y": 304,
+      "w": 100,
+      "h": 60
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_17",
+      "x": 1200,
+      "y": 304,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "___________",
+        "en": "Text",
+        "es": "___________"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_10",
+      "x": 800,
+      "y": 304,
+      "w": 100,
+      "h": 60
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_18",
+      "x": 1200,
+      "y": 334,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "255 / 255 / 255",
+        "en": "255 / 255 / 255",
+        "es": "255 / 255 / 255"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_19",
+      "x": 900,
+      "y": 304,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "___________",
+        "en": "Text",
+        "es": "___________"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_20",
+      "x": 900,
+      "y": 334,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "255 / 255 / 255",
+        "en": "255 / 255 / 255",
+        "es": "255 / 255 / 255"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_11",
+      "x": 500,
+      "y": 304,
+      "w": 100,
+      "h": 60
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_21",
+      "x": 600,
+      "y": 334,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "255 / 255 / 255",
+        "en": "255 / 255 / 255",
+        "es": "255 / 255 / 255"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_22",
+      "x": 600,
+      "y": 307,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "___________",
+        "en": "Text",
+        "es": "___________"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_12",
+      "x": 200,
+      "y": 304,
+      "w": 100,
+      "h": 60
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_23",
+      "x": 300,
+      "y": 334,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "227 / 228 / 229",
+        "en": "227 / 228 / 229",
+        "es": "Text"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_24",
+      "x": 300,
+      "y": 304,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "Status LED AUS",
+        "en": "Status LED OFF",
+        "es": "Status LED AUS"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_13",
+      "x": 1100,
+      "y": 404,
+      "w": 100,
+      "h": 60
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_25",
+      "x": 1200,
+      "y": 404,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "Service",
+        "en": "Service",
+        "es": "Servicio"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_14",
+      "x": 800,
+      "y": 404,
+      "w": 100,
+      "h": 60
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_26",
+      "x": 1200,
+      "y": 434,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "33 / 173 / 63",
+        "en": "33 / 173 / 63",
+        "es": "33 / 173 / 63"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_27",
+      "x": 900,
+      "y": 404,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "Diagnose",
+        "en": "Diagnos.",
+        "es": "Diagnóstico"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_28",
+      "x": 900,
+      "y": 434,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "255 / 253 / 154",
+        "en": "255 / 253 / 154",
+        "es": "255 / 253 / 154"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_15",
+      "x": 500,
+      "y": 404,
+      "w": 100,
+      "h": 60
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_29",
+      "x": 600,
+      "y": 434,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "194 / 114 / 118",
+        "en": "194 / 114 / 118",
+        "es": "194 / 114 / 118"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_30",
+      "x": 600,
+      "y": 407,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "Bedienung",
+        "en": "Operation",
+        "es": "Operar"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_16",
+      "x": 200,
+      "y": 404,
+      "w": 100,
+      "h": 60
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_31",
+      "x": 300,
+      "y": 434,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "104 / 155 / 199",
+        "en": "104 / 155 / 199",
+        "es": "Text"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_32",
+      "x": 300,
+      "y": 404,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "Produktdaten",
+        "en": "Product data",
+        "es": "Datos de producto"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_17",
+      "x": 1100,
+      "y": 504,
+      "w": 100,
+      "h": 60
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_33",
+      "x": 1200,
+      "y": 504,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "___________",
+        "en": "Text",
+        "es": "___________"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_18",
+      "x": 800,
+      "y": 504,
+      "w": 100,
+      "h": 60
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_34",
+      "x": 1200,
+      "y": 534,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "255 / 255 / 255",
+        "en": "255 / 255 / 255",
+        "es": "255 / 255 / 255"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_35",
+      "x": 900,
+      "y": 504,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "___________",
+        "en": "Text",
+        "es": "___________"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_36",
+      "x": 900,
+      "y": 534,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "255 / 255 / 255",
+        "en": "255 / 255 / 255",
+        "es": "255 / 255 / 255"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_19",
+      "x": 500,
+      "y": 504,
+      "w": 100,
+      "h": 60
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_37",
+      "x": 600,
+      "y": 534,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "164 / 195 / 221",
+        "en": "164 / 195 / 221",
+        "es": "164 / 195 / 221"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_38",
+      "x": 600,
+      "y": 507,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "Selektiert",
+        "en": "Selected",
+        "es": "Selctiv."
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_20",
+      "x": 200,
+      "y": 504,
+      "w": 100,
+      "h": 60
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_39",
+      "x": 300,
+      "y": 534,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "155 / 157 / 158",
+        "en": "155 / 157 / 158",
+        "es": "155 / 157 / 158"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_40",
+      "x": 300,
+      "y": 504,
+      "w": 180,
+      "h": 30,
+      "text": {
+        "de": "Disabled",
+        "en": "Disabled",
+        "es": "Desel."
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schuler.Core.TextService cultureLCID="0x0407" cultureName="de-DE">
+  <Category name="SC.PicD.L_Diag_Lubrication">
+    <Text key="Overallstatusofhydraulicsystem" value="Gesamtstatus Hydraulik" />
+    <Text key="OilTemperature" value="Öltemperatur" />
+    <Text key="OilTankFillLevel" value="Füllstand Öltank" />
+    <Text key="Aggregate" value="Aggregat" />
+    <Text key="AdditionalSensors" value="Zusätzliche Sensoren" />
+    <Text key="EPlan" value="EPlan" />
+    <Text key="HeatingOn" value="Heizung Ein" />
+    <Text key="BmkAddress" value="BMK Adresse anzeigen" />
+    <Text key="On" value="Ein" />
+    <Text key="Off" value="Aus" />
+    <Text key="CoolingOn" value="Kühlung Ein" />
+    <Text key="SetValCooling" value="Solltemperatur" />
+    <Text key="Cooling" value="Kühlung" />
+    <Text key="HighPressure" value="Hochdruck" />
+    <Text key="LowPressure" value="Niederdruck" />
+    <Text key="Tank" value="Tank" />
+    <Text key="CoolingPump" value="Kühlpumpe" />
+    <Text key="Filter1" value="Filter 1" />
+    <Text key="Filter2" value="Filter 2" />
+    <Text key="ValveCooling" value="Ventil Kühlwasser" />
+    <Text key="PressureSensor" value="Drucksensor" />
+    <Text key="FlowSensor" value="Durchflusssensor" />
+    <Text key="HighPressure1" value="Hochdruckpumpe 1" />
+    <Text key="HighPressure2" value="Hochdruckpumpe 2" />
+    <Text key="HighPressure3" value="Hochdruckpumpe 3" />
+    <Text key="FilterPump1" value="Filter Pumpe 1" />
+    <Text key="FilterPump2" value="Filter Pumpe 2" />
+    <Text key="FilterPump3" value="Filter Pumpe 3" />
+    <Text key="ValvePump1" value="Ventil Pumpe 1" />
+    <Text key="ValvePump2" value="Ventil Pumpe 2" />
+    <Text key="ValvePump3" value="Ventil Pumpe 3" />
+    <Text key="SystemPressureValve" value="Ventil Systemdruck" />
+    <Text key="PressureSensorHigh" value="Drucksensor Hochdruck" />
+    <Text key="PressureSwitch" value="Druckschalter" />
+    <Text key="PressureSensorSystem" value="Drucksensor Systemdruck" />
+    <Text key="PressureSensorHighPressure" value="Drucksensor Hochdruck Speicher" />
+    <Text key="LowPressurePump" value="Niederdruckpumpe" />
+    <Text key="FilterReturn" value="Filter Rücklauf 1" />
+    <Text key="FilterReturn2" value="Filter Rücklauf 2" />
+    <Text key="ValveOilFiltering" value="Ventil Ölfilterung" />
+    <Text key="FillingValve" value="Ventil Befüllung" />
+    <Text key="Legend" value="Legende" />
+    <Text key="Temperature" value="Temperatur" />
+    <Text key="FilterOeilFiltering" value="Filter Ölfilterung" />
+    <Text key="OilFilteringPump" value="Pumpe Filterung" />
+    <Text key="ValveLowPressure" value="Ventil Kühlwasser" />
+    <Text key="Lubrication" value="Schmierung" />
+    <Text key="Pump1" value="Pumpe 1" />
+    <Text key="Pump2" value="Pumpe 2" />
+    <Text key="CondensateandLEagageOilTank" value="Kondensat- und@/@Leckölbehälter" />
+    <Text key="ValveCondensate" value="Ventil Kondensat" />
+    <Text key="ValveLeakgage" value="Ventil Lecköl" />
+    <Text key="Leakgage" value="Lecköl" />
+    <Text key="Condensate" value="Kondensat" />
+    <Text key="GreasLub" value="Fettschmierung" />
+    <Text key="ValveD84" value="Verteiler D84" />
+    <Text key="ValveD86" value="Verteiler D86" />
+    <Text key="OverallstatusofLubricationSystem" value="Gesamtstatus Schmierung" />
+    <Text key="TemperatureWater" value="Temperatur Wasser" />
+    <Text key="TemperatureOIl" value="Temperatur Öl" />
+  </Category>
+</Schuler.Core.TextService>

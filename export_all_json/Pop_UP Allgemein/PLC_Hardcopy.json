@@ -1,0 +1,226 @@
+{
+  "source": "PLC_Hardcopy.xml",
+  "screen": {
+    "name": "PLC_Hardcopy",
+    "type": "ScreenPopup",
+    "number": null,
+    "width": 541,
+    "height": 258,
+    "activeLayer": 1
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 3
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 2
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 4
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 0,
+      "y": 0,
+      "w": 541,
+      "h": 258
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMIButtom3DMitText_2",
+      "x": 112,
+      "y": 168,
+      "w": 122,
+      "h": 35,
+      "text": {
+        "de": "Aktuelle Seite",
+        "en": "Current screen",
+        "es": "Lado actual"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@HMIButtom3DMitText V 0.0.3",
+        "interface": {
+          "TextNichtGedrückt": "Aktuelle Seite",
+          "TextGedrückt": "Aktuelle Seite"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Loslassen",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "2"
+              }
+            },
+            {
+              "fn": "vbs_Wait",
+              "type": "VBScript",
+              "params": {
+                "Sek": "2"
+              }
+            },
+            {
+              "fn": "PrintScreen",
+              "type": "SystemFunction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMIButtom3DMitText_1",
+      "x": 320,
+      "y": 168,
+      "w": 122,
+      "h": 35,
+      "text": {
+        "de": "Alle Masken",
+        "en": "All masks",
+        "es": "Todas las máscaras"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@HMIButtom3DMitText V 0.0.3",
+        "interface": {
+          "TextNichtGedrückt": "Alle Masken",
+          "TextGedrückt": "Alle Masken"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Loslassen",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            },
+            {
+              "fn": "vbs_Hardcopy_All",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 0,
+      "y": 0,
+      "w": 541,
+      "h": 30,
+      "text": {
+        "de": "Hardcopy",
+        "en": "Hard copy",
+        "es": "Copia impresa"
+      },
+      "font": {
+        "size": 16,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_2",
+      "x": 9,
+      "y": 83,
+      "w": 525,
+      "h": 27,
+      "text": {
+        "de": "Hardcopy der Bildschirmmasken",
+        "en": "Hard copy of screen masks",
+        "es": "Copia impresa de las ventanas"
+      },
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_0",
+      "x": 398,
+      "y": 7,
+      "w": 105,
+      "h": 16
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_1",
+      "x": 511,
+      "y": 2,
+      "w": 25,
+      "h": 25
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_4",
+      "x": 78,
+      "y": 173,
+      "w": 23,
+      "h": 23
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_2",
+      "x": 278,
+      "y": 173,
+      "w": 23,
+      "h": 23
+    }
+  ]
+}

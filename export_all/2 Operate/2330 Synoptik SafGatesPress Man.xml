@@ -1,0 +1,3196 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Document>
+  <Engineering version="V20" />
+  <DocumentInfo>
+    <Created>2026-07-02T11:16:25.0989465Z</Created>
+    <ExportSetting>WithDefaults</ExportSetting>
+    <InstalledProducts>
+      <Product>
+        <DisplayName>Totally Integrated Automation Portal</DisplayName>
+        <DisplayVersion>V20 Update 4</DisplayVersion>
+      </Product>
+      <OptionPackage>
+        <DisplayName>TIA Portal Openness</DisplayName>
+        <DisplayVersion>V20 Update 4</DisplayVersion>
+      </OptionPackage>
+      <OptionPackage>
+        <DisplayName>TIA Portal Teamcenter Gateway</DisplayName>
+        <DisplayVersion>V20 Update 4</DisplayVersion>
+      </OptionPackage>
+      <OptionPackage>
+        <DisplayName>TIA Portal Version Control Interface</DisplayName>
+        <DisplayVersion>V20 Update 4</DisplayVersion>
+      </OptionPackage>
+      <Product>
+        <DisplayName>SINAMICS Startdrive Advanced</DisplayName>
+        <DisplayVersion>V20 SP1</DisplayVersion>
+      </Product>
+      <OptionPackage>
+        <DisplayName>SINAMICS Startdrive G130, G150, S120, S150, SINAMICS MV, G220, S200, S210</DisplayName>
+        <DisplayVersion>V20 SP1</DisplayVersion>
+      </OptionPackage>
+      <OptionPackage>
+        <DisplayName>SINAMICS Startdrive G110M, G120, G120C, G120D, G120P, G115D</DisplayName>
+        <DisplayVersion>V20 SP1</DisplayVersion>
+      </OptionPackage>
+      <Product>
+        <DisplayName>STEP 7 Professional</DisplayName>
+        <DisplayVersion>V20 Update 4</DisplayVersion>
+      </Product>
+      <OptionPackage>
+        <DisplayName>STEP 7 Safety</DisplayName>
+        <DisplayVersion>V20 Update 2</DisplayVersion>
+      </OptionPackage>
+      <Product>
+        <DisplayName>WinCC Basic/Comfort/Advanced</DisplayName>
+        <DisplayVersion>V20 Update 4</DisplayVersion>
+      </Product>
+      <Product>
+        <DisplayName>WinCC Professional</DisplayName>
+        <DisplayVersion>V20 Update 4</DisplayVersion>
+      </Product>
+    </InstalledProducts>
+  </DocumentInfo>
+  <Hmi.Screen.Screen ID="0">
+    <AttributeList>
+      <ActiveLayer>5</ActiveLayer>
+      <BackColor>255, 255, 255</BackColor>
+      <GridColor>0, 0, 0</GridColor>
+      <Height>920</Height>
+      <Name>2330 Synoptik SafGatesPress Man</Name>
+      <Number>2330</Number>
+      <Visible>true</Visible>
+      <Width>1920</Width>
+    </AttributeList>
+    <LinkList>
+      <Template TargetID="@OpenLink">
+        <Name>FullHD</Name>
+      </Template>
+    </LinkList>
+    <ObjectList>
+      <MultilingualText ID="2" CompositionName="HelpText">
+        <ObjectList>
+          <MultilingualTextItem ID="3" CompositionName="Items">
+            <AttributeList>
+              <Culture>de-DE</Culture>
+              <Text />
+            </AttributeList>
+          </MultilingualTextItem>
+          <MultilingualTextItem ID="4" CompositionName="Items">
+            <AttributeList>
+              <Culture>en-US</Culture>
+              <Text />
+            </AttributeList>
+          </MultilingualTextItem>
+          <MultilingualTextItem ID="5" CompositionName="Items">
+            <AttributeList>
+              <Culture>es-MX</Culture>
+              <Text />
+            </AttributeList>
+          </MultilingualTextItem>
+        </ObjectList>
+      </MultilingualText>
+      <Hmi.Screen.ScreenLayer ID="6" CompositionName="Layers">
+        <AttributeList>
+          <Index>0</Index>
+          <Name>Layer_0</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+        <ObjectList>
+          <Hmi.Screen.Line ID="7" CompositionName="ScreenItems">
+            <AttributeList>
+              <BackColor>255, 255, 255</BackColor>
+              <Color>24, 28, 49</Color>
+              <EndLeft>865</EndLeft>
+              <EndStyle>NoEnd</EndStyle>
+              <EndTop>488</EndTop>
+              <FillStyle>Transparent</FillStyle>
+              <Flashing>None</Flashing>
+              <Height>0</Height>
+              <Left>632</Left>
+              <LineEndShapeStyle>Round</LineEndShapeStyle>
+              <LineWidth>2</LineWidth>
+              <ObjectName>Linie_17</ObjectName>
+              <StartLeft>632</StartLeft>
+              <StartStyle>NoEnd</StartStyle>
+              <StartTop>488</StartTop>
+              <Style>Solid</Style>
+              <TabIndex>-1</TabIndex>
+              <Top>488</Top>
+              <UseDesignColorSchema>false</UseDesignColorSchema>
+              <Width>233</Width>
+            </AttributeList>
+          </Hmi.Screen.Line>
+          <Hmi.Screen.Line ID="8" CompositionName="ScreenItems">
+            <AttributeList>
+              <BackColor>255, 255, 255</BackColor>
+              <Color>24, 28, 49</Color>
+              <EndLeft>864</EndLeft>
+              <EndStyle>NoEnd</EndStyle>
+              <EndTop>544</EndTop>
+              <FillStyle>Transparent</FillStyle>
+              <Flashing>None</Flashing>
+              <Height>0</Height>
+              <Left>632</Left>
+              <LineEndShapeStyle>Round</LineEndShapeStyle>
+              <LineWidth>2</LineWidth>
+              <ObjectName>Linie_19</ObjectName>
+              <StartLeft>632</StartLeft>
+              <StartStyle>NoEnd</StartStyle>
+              <StartTop>544</StartTop>
+              <Style>Solid</Style>
+              <TabIndex>-1</TabIndex>
+              <Top>544</Top>
+              <UseDesignColorSchema>false</UseDesignColorSchema>
+              <Width>232</Width>
+            </AttributeList>
+          </Hmi.Screen.Line>
+          <Hmi.Screen.Line ID="9" CompositionName="ScreenItems">
+            <AttributeList>
+              <BackColor>255, 255, 255</BackColor>
+              <Color>24, 28, 49</Color>
+              <EndLeft>1298</EndLeft>
+              <EndStyle>NoEnd</EndStyle>
+              <EndTop>368</EndTop>
+              <FillStyle>Transparent</FillStyle>
+              <Flashing>None</Flashing>
+              <Height>0</Height>
+              <Left>112</Left>
+              <LineEndShapeStyle>Round</LineEndShapeStyle>
+              <LineWidth>2</LineWidth>
+              <ObjectName>Linie_3</ObjectName>
+              <StartLeft>112</StartLeft>
+              <StartStyle>NoEnd</StartStyle>
+              <StartTop>368</StartTop>
+              <Style>Solid</Style>
+              <TabIndex>-1</TabIndex>
+              <Top>368</Top>
+              <UseDesignColorSchema>false</UseDesignColorSchema>
+              <Width>1186</Width>
+            </AttributeList>
+          </Hmi.Screen.Line>
+          <Hmi.Screen.Line ID="A" CompositionName="ScreenItems">
+            <AttributeList>
+              <BackColor>255, 255, 255</BackColor>
+              <Color>24, 28, 49</Color>
+              <EndLeft>1529</EndLeft>
+              <EndStyle>NoEnd</EndStyle>
+              <EndTop>488</EndTop>
+              <FillStyle>Transparent</FillStyle>
+              <Flashing>None</Flashing>
+              <Height>0</Height>
+              <Left>1296</Left>
+              <LineEndShapeStyle>Round</LineEndShapeStyle>
+              <LineWidth>2</LineWidth>
+              <ObjectName>Linie_5</ObjectName>
+              <StartLeft>1296</StartLeft>
+              <StartStyle>NoEnd</StartStyle>
+              <StartTop>488</StartTop>
+              <Style>Solid</Style>
+              <TabIndex>-1</TabIndex>
+              <Top>488</Top>
+              <UseDesignColorSchema>false</UseDesignColorSchema>
+              <Width>233</Width>
+            </AttributeList>
+          </Hmi.Screen.Line>
+          <Hmi.Screen.Line ID="B" CompositionName="ScreenItems">
+            <AttributeList>
+              <BackColor>255, 255, 255</BackColor>
+              <Color>24, 28, 49</Color>
+              <EndLeft>1528</EndLeft>
+              <EndStyle>NoEnd</EndStyle>
+              <EndTop>544</EndTop>
+              <FillStyle>Transparent</FillStyle>
+              <Flashing>None</Flashing>
+              <Height>0</Height>
+              <Left>1296</Left>
+              <LineEndShapeStyle>Round</LineEndShapeStyle>
+              <LineWidth>2</LineWidth>
+              <ObjectName>Linie_6</ObjectName>
+              <StartLeft>1296</StartLeft>
+              <StartStyle>NoEnd</StartStyle>
+              <StartTop>544</StartTop>
+              <Style>Solid</Style>
+              <TabIndex>-1</TabIndex>
+              <Top>544</Top>
+              <UseDesignColorSchema>false</UseDesignColorSchema>
+              <Width>232</Width>
+            </AttributeList>
+          </Hmi.Screen.Line>
+        </ObjectList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="C" CompositionName="Layers">
+        <AttributeList>
+          <Index>1</Index>
+          <Name>Layer_1</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+        <ObjectList>
+          <Hmi.Screen.Line ID="D" CompositionName="ScreenItems">
+            <AttributeList>
+              <BackColor>255, 255, 255</BackColor>
+              <Color>24, 28, 49</Color>
+              <EndLeft>112</EndLeft>
+              <EndStyle>NoEnd</EndStyle>
+              <EndTop>487</EndTop>
+              <FillStyle>Transparent</FillStyle>
+              <Flashing>None</Flashing>
+              <Height>403</Height>
+              <Left>112</Left>
+              <LineEndShapeStyle>Round</LineEndShapeStyle>
+              <LineWidth>2</LineWidth>
+              <ObjectName>Linie_1</ObjectName>
+              <StartLeft>112</StartLeft>
+              <StartStyle>NoEnd</StartStyle>
+              <StartTop>84</StartTop>
+              <Style>Solid</Style>
+              <TabIndex>-1</TabIndex>
+              <Top>84</Top>
+              <UseDesignColorSchema>false</UseDesignColorSchema>
+              <Width>0</Width>
+            </AttributeList>
+          </Hmi.Screen.Line>
+          <Hmi.Screen.Line ID="E" CompositionName="ScreenItems">
+            <AttributeList>
+              <BackColor>255, 255, 255</BackColor>
+              <Color>24, 28, 49</Color>
+              <EndLeft>112</EndLeft>
+              <EndStyle>NoEnd</EndStyle>
+              <EndTop>812</EndTop>
+              <FillStyle>Transparent</FillStyle>
+              <Flashing>None</Flashing>
+              <Height>392</Height>
+              <Left>112</Left>
+              <LineEndShapeStyle>Round</LineEndShapeStyle>
+              <LineWidth>2</LineWidth>
+              <ObjectName>Linie_8</ObjectName>
+              <StartLeft>112</StartLeft>
+              <StartStyle>NoEnd</StartStyle>
+              <StartTop>420</StartTop>
+              <Style>Solid</Style>
+              <TabIndex>-1</TabIndex>
+              <Top>420</Top>
+              <UseDesignColorSchema>false</UseDesignColorSchema>
+              <Width>0</Width>
+            </AttributeList>
+          </Hmi.Screen.Line>
+          <Hmi.Screen.Line ID="F" CompositionName="ScreenItems">
+            <AttributeList>
+              <BackColor>255, 255, 255</BackColor>
+              <Color>24, 28, 49</Color>
+              <EndLeft>400</EndLeft>
+              <EndStyle>NoEnd</EndStyle>
+              <EndTop>804</EndTop>
+              <FillStyle>Transparent</FillStyle>
+              <Flashing>None</Flashing>
+              <Height>435</Height>
+              <Left>400</Left>
+              <LineEndShapeStyle>Round</LineEndShapeStyle>
+              <LineWidth>2</LineWidth>
+              <ObjectName>Linie_34</ObjectName>
+              <StartLeft>400</StartLeft>
+              <StartStyle>NoEnd</StartStyle>
+              <StartTop>369</StartTop>
+              <Style>Solid</Style>
+              <TabIndex>-1</TabIndex>
+              <Top>369</Top>
+              <UseDesignColorSchema>false</UseDesignColorSchema>
+              <Width>0</Width>
+            </AttributeList>
+          </Hmi.Screen.Line>
+          <Hmi.Screen.Line ID="10" CompositionName="ScreenItems">
+            <AttributeList>
+              <BackColor>255, 255, 255</BackColor>
+              <Color>24, 28, 49</Color>
+              <EndLeft>864</EndLeft>
+              <EndStyle>NoEnd</EndStyle>
+              <EndTop>545</EndTop>
+              <FillStyle>Transparent</FillStyle>
+              <Flashing>None</Flashing>
+              <Height>57</Height>
+              <Left>864</Left>
+              <LineEndShapeStyle>Round</LineEndShapeStyle>
+              <LineWidth>2</LineWidth>
+              <ObjectName>Linie_2</ObjectName>
+              <StartLeft>864</StartLeft>
+              <StartStyle>NoEnd</StartStyle>
+              <StartTop>488</StartTop>
+              <Style>Solid</Style>
+              <TabIndex>-1</TabIndex>
+              <Top>488</Top>
+              <UseDesignColorSchema>false</UseDesignColorSchema>
+              <Width>0</Width>
+            </AttributeList>
+          </Hmi.Screen.Line>
+          <Hmi.Screen.Line ID="11" CompositionName="ScreenItems">
+            <AttributeList>
+              <BackColor>255, 255, 255</BackColor>
+              <Color>24, 28, 49</Color>
+              <EndLeft>633</EndLeft>
+              <EndStyle>NoEnd</EndStyle>
+              <EndTop>803</EndTop>
+              <FillStyle>Transparent</FillStyle>
+              <Flashing>None</Flashing>
+              <Height>434</Height>
+              <Left>633</Left>
+              <LineEndShapeStyle>Round</LineEndShapeStyle>
+              <LineWidth>2</LineWidth>
+              <ObjectName>Linie_4</ObjectName>
+              <StartLeft>633</StartLeft>
+              <StartStyle>NoEnd</StartStyle>
+              <StartTop>369</StartTop>
+              <Style>Solid</Style>
+              <TabIndex>-1</TabIndex>
+              <Top>369</Top>
+              <UseDesignColorSchema>false</UseDesignColorSchema>
+              <Width>0</Width>
+            </AttributeList>
+          </Hmi.Screen.Line>
+          <Hmi.Screen.Line ID="12" CompositionName="ScreenItems">
+            <AttributeList>
+              <BackColor>255, 255, 255</BackColor>
+              <Color>24, 28, 49</Color>
+              <EndLeft>1064</EndLeft>
+              <EndStyle>NoEnd</EndStyle>
+              <EndTop>804</EndTop>
+              <FillStyle>Transparent</FillStyle>
+              <Flashing>None</Flashing>
+              <Height>435</Height>
+              <Left>1064</Left>
+              <LineEndShapeStyle>Round</LineEndShapeStyle>
+              <LineWidth>2</LineWidth>
+              <ObjectName>Linie_7</ObjectName>
+              <StartLeft>1064</StartLeft>
+              <StartStyle>NoEnd</StartStyle>
+              <StartTop>369</StartTop>
+              <Style>Solid</Style>
+              <TabIndex>-1</TabIndex>
+              <Top>369</Top>
+              <UseDesignColorSchema>false</UseDesignColorSchema>
+              <Width>0</Width>
+            </AttributeList>
+          </Hmi.Screen.Line>
+          <Hmi.Screen.Line ID="13" CompositionName="ScreenItems">
+            <AttributeList>
+              <BackColor>255, 255, 255</BackColor>
+              <Color>24, 28, 49</Color>
+              <EndLeft>1528</EndLeft>
+              <EndStyle>NoEnd</EndStyle>
+              <EndTop>545</EndTop>
+              <FillStyle>Transparent</FillStyle>
+              <Flashing>None</Flashing>
+              <Height>57</Height>
+              <Left>1528</Left>
+              <LineEndShapeStyle>Round</LineEndShapeStyle>
+              <LineWidth>2</LineWidth>
+              <ObjectName>Linie_9</ObjectName>
+              <StartLeft>1528</StartLeft>
+              <StartStyle>NoEnd</StartStyle>
+              <StartTop>488</StartTop>
+              <Style>Solid</Style>
+              <TabIndex>-1</TabIndex>
+              <Top>488</Top>
+              <UseDesignColorSchema>false</UseDesignColorSchema>
+              <Width>0</Width>
+            </AttributeList>
+          </Hmi.Screen.Line>
+          <Hmi.Screen.Line ID="14" CompositionName="ScreenItems">
+            <AttributeList>
+              <BackColor>255, 255, 255</BackColor>
+              <Color>24, 28, 49</Color>
+              <EndLeft>1297</EndLeft>
+              <EndStyle>NoEnd</EndStyle>
+              <EndTop>803</EndTop>
+              <FillStyle>Transparent</FillStyle>
+              <Flashing>None</Flashing>
+              <Height>434</Height>
+              <Left>1297</Left>
+              <LineEndShapeStyle>Round</LineEndShapeStyle>
+              <LineWidth>2</LineWidth>
+              <ObjectName>Linie_10</ObjectName>
+              <StartLeft>1297</StartLeft>
+              <StartStyle>NoEnd</StartStyle>
+              <StartTop>369</StartTop>
+              <Style>Solid</Style>
+              <TabIndex>-1</TabIndex>
+              <Top>369</Top>
+              <UseDesignColorSchema>false</UseDesignColorSchema>
+              <Width>0</Width>
+            </AttributeList>
+          </Hmi.Screen.Line>
+        </ObjectList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="15" CompositionName="Layers">
+        <AttributeList>
+          <Index>2</Index>
+          <Name>Layer_2</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+        <ObjectList>
+          <Hmi.Screen.FaceplateInstance ID="16" CompositionName="ScreenItems">
+            <AttributeList>
+              <FaceplateTypeName>HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12</FaceplateTypeName>
+              <Height>39</Height>
+              <Left>80</Left>
+              <ObjectName>Glob_Sinoptik_2_Zeilig_3</ObjectName>
+              <Resizing>FixedSize</Resizing>
+              <TabIndex>1</TabIndex>
+              <Top>64</Top>
+              <Width>354</Width>
+            </AttributeList>
+            <ObjectList>
+              <Hmi.Event.Event ID="17" CompositionName="Events">
+                <AttributeList>
+                  <Name>KlickenLink</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Event.FunctionListEventHandler ID="18" CompositionName="EventHandler">
+                    <ObjectList>
+                      <Hmi.Event.FunctionListEntry ID="19" CompositionName="FunctionListEntries">
+                        <AttributeList>
+                          <Name>SetTag</Name>
+                          <Type>SystemFunction</Type>
+                        </AttributeList>
+                        <ObjectList>
+                          <Hmi.Event.FunctionListEntryParameter ID="1A" CompositionName="Parameters">
+                            <AttributeList>
+                              <Name>Tag</Name>
+                            </AttributeList>
+                            <LinkList>
+                              <Value TargetID="@OpenLink">
+                                <Name>PicNumber</Name>
+                              </Value>
+                            </LinkList>
+                          </Hmi.Event.FunctionListEntryParameter>
+                          <Hmi.Event.FunctionListEntryParameter ID="1C" CompositionName="Parameters">
+                            <AttributeList>
+                              <Name>Value</Name>
+                              <Value Type="System.Double">2110</Value>
+                            </AttributeList>
+                          </Hmi.Event.FunctionListEntryParameter>
+                        </ObjectList>
+                      </Hmi.Event.FunctionListEntry>
+                      <Hmi.Event.FunctionListEntry ID="1D" CompositionName="FunctionListEntries">
+                        <AttributeList>
+                          <Name>vbs_Menue</Name>
+                          <Type>VBScript</Type>
+                        </AttributeList>
+                        <ObjectList>
+                          <Hmi.Event.FunctionListEntryParameter ID="1E" CompositionName="Parameters">
+                            <AttributeList>
+                              <Name>Bild</Name>
+                            </AttributeList>
+                            <LinkList>
+                              <Value TargetID="@OpenLink">
+                                <Name>PicNumber</Name>
+                              </Value>
+                            </LinkList>
+                          </Hmi.Event.FunctionListEntryParameter>
+                        </ObjectList>
+                      </Hmi.Event.FunctionListEntry>
+                    </ObjectList>
+                  </Hmi.Event.FunctionListEventHandler>
+                </ObjectList>
+              </Hmi.Event.Event>
+              <Hmi.Screen.InterfacePropertySimple ID="1F" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Zustand_NIO_IO</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="20" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>"Gen.Syn.CtrlOn"</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="22" CompositionName="Interface">
+                <AttributeList>
+                  <Name>2_Zeilen</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="23" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_True</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertyText ID="25" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_1</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="26" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="27" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>Steuerspannung</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="28" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>Control voltage</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="29" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>Tensión de control </Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyText ID="2A" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_2</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="2B" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="2C" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>ist ein</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="2D" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>is on</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="2E" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>conectada</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyFont ID="2F" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Font</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Globalization.MultiLingualFont ID="30" CompositionName="Font">
+                    <ObjectList>
+                      <Hmi.Globalization.FontItem ID="31" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="32" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="33" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                    </ObjectList>
+                  </Hmi.Globalization.MultiLingualFont>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyFont>
+              <Hmi.Screen.InterfacePropertySimple ID="34" CompositionName="Interface">
+                <AttributeList>
+                  <Name>BreiteTextfeld</Name>
+                  <Value Type="System.Int32">310</Value>
+                </AttributeList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="35" CompositionName="Interface">
+                <AttributeList>
+                  <Name>WithLink</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="36" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_True</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="37" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Invertiert</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="38" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_False</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+            </ObjectList>
+          </Hmi.Screen.FaceplateInstance>
+          <Hmi.Screen.FaceplateInstance ID="3A" CompositionName="ScreenItems">
+            <AttributeList>
+              <FaceplateTypeName>HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12</FaceplateTypeName>
+              <Height>39</Height>
+              <Left>600</Left>
+              <ObjectName>Glob_Sinoptik_2_Zeilig_19</ObjectName>
+              <Resizing>FixedSize</Resizing>
+              <TabIndex>2</TabIndex>
+              <Top>496</Top>
+              <Width>354</Width>
+            </AttributeList>
+            <ObjectList>
+              <Hmi.Event.Event ID="3B" CompositionName="Events">
+                <AttributeList>
+                  <Name>KlickenLink</Name>
+                </AttributeList>
+              </Hmi.Event.Event>
+              <Hmi.Screen.InterfacePropertySimple ID="3C" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Zustand_NIO_IO</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="3D" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>"MB.Cams.Mb[1].OutOfPress"</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="3F" CompositionName="Interface">
+                <AttributeList>
+                  <Name>2_Zeilen</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="40" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_True</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertyText ID="41" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_1</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="42" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="43" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>Fahrtisch 1</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="44" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>Bolster 1</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="45" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>Mesa movil 1</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyText ID="46" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_2</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="47" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="48" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>ausgefahren</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="49" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>moved out</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="4A" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>arriba</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyFont ID="4B" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Font</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Globalization.MultiLingualFont ID="4C" CompositionName="Font">
+                    <ObjectList>
+                      <Hmi.Globalization.FontItem ID="4D" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="4E" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="4F" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                    </ObjectList>
+                  </Hmi.Globalization.MultiLingualFont>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyFont>
+              <Hmi.Screen.InterfacePropertySimple ID="50" CompositionName="Interface">
+                <AttributeList>
+                  <Name>BreiteTextfeld</Name>
+                  <Value Type="System.Int32">310</Value>
+                </AttributeList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="51" CompositionName="Interface">
+                <AttributeList>
+                  <Name>WithLink</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="52" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_False</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="53" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Invertiert</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="54" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_False</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+            </ObjectList>
+          </Hmi.Screen.FaceplateInstance>
+          <Hmi.Screen.FaceplateInstance ID="55" CompositionName="ScreenItems">
+            <AttributeList>
+              <FaceplateTypeName>HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig_Endpunkt V 0.0.7</FaceplateTypeName>
+              <Height>39</Height>
+              <Left>80</Left>
+              <ObjectName>Glob_Sinoptik_2_Zeilig_Endpunkt_1</ObjectName>
+              <Resizing>FixedSize</Resizing>
+              <TabIndex>3</TabIndex>
+              <Top>792</Top>
+              <Width>284</Width>
+            </AttributeList>
+            <ObjectList>
+              <Hmi.Event.Event ID="56" CompositionName="Events">
+                <AttributeList>
+                  <Name>KlickenLink</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Event.FunctionListEventHandler ID="57" CompositionName="EventHandler">
+                    <ObjectList>
+                      <Hmi.Event.FunctionListEntry ID="58" CompositionName="FunctionListEntries">
+                        <AttributeList>
+                          <Name>ActivatePreviousScreen</Name>
+                          <Type>SystemFunction</Type>
+                        </AttributeList>
+                      </Hmi.Event.FunctionListEntry>
+                    </ObjectList>
+                  </Hmi.Event.FunctionListEventHandler>
+                </ObjectList>
+              </Hmi.Event.Event>
+              <Hmi.Screen.InterfacePropertySimple ID="59" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Zustand_NIO_IO</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="5A" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>"Prot.En.enGatesGen"</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="5C" CompositionName="Interface">
+                <AttributeList>
+                  <Name>2_Zeilen</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="5D" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_True</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertyText ID="5E" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_1</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="5F" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="60" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>Freigabe fahren</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="61" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>Enable move</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="62" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>Liberación del accionamiento</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyText ID="63" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_2</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="64" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="65" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>allgemein</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="66" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>General</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="67" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>General</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyFont ID="68" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Font</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Globalization.MultiLingualFont ID="69" CompositionName="Font">
+                    <ObjectList>
+                      <Hmi.Globalization.FontItem ID="6A" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>21</FontSize>
+                          <FontStyle>Bold</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="6B" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>21</FontSize>
+                          <FontStyle>Bold</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="6C" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>21</FontSize>
+                          <FontStyle>Bold</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                    </ObjectList>
+                  </Hmi.Globalization.MultiLingualFont>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyFont>
+              <Hmi.Screen.InterfacePropertySimple ID="6D" CompositionName="Interface">
+                <AttributeList>
+                  <Name>BreiteTextfeld</Name>
+                  <Value Type="System.Int32">240</Value>
+                </AttributeList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="6E" CompositionName="Interface">
+                <AttributeList>
+                  <Name>WithLink</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="6F" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_True</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="70" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Invertiert</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="71" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_False</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+            </ObjectList>
+          </Hmi.Screen.FaceplateInstance>
+          <Hmi.Screen.FaceplateInstance ID="72" CompositionName="ScreenItems">
+            <AttributeList>
+              <FaceplateTypeName>HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig_Endpunkt V 0.0.7</FaceplateTypeName>
+              <Height>39</Height>
+              <Left>368</Left>
+              <ObjectName>Glob_Sinoptik_2_Zeilig_Endpunkt_3</ObjectName>
+              <Resizing>FixedSize</Resizing>
+              <TabIndex>4</TabIndex>
+              <Top>792</Top>
+              <Width>274</Width>
+            </AttributeList>
+            <ObjectList>
+              <Hmi.Event.Event ID="73" CompositionName="Events">
+                <AttributeList>
+                  <Name>KlickenLink</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Event.FunctionListEventHandler ID="74" CompositionName="EventHandler">
+                    <ObjectList>
+                      <Hmi.Event.FunctionListEntry ID="75" CompositionName="FunctionListEntries">
+                        <AttributeList>
+                          <Name>ActivatePreviousScreen</Name>
+                          <Type>SystemFunction</Type>
+                        </AttributeList>
+                      </Hmi.Event.FunctionListEntry>
+                    </ObjectList>
+                  </Hmi.Event.FunctionListEventHandler>
+                </ObjectList>
+              </Hmi.Event.Event>
+              <Hmi.Screen.InterfacePropertySimple ID="76" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Zustand_NIO_IO</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="77" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>"Prot.En.gateRightOpen"</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="79" CompositionName="Interface">
+                <AttributeList>
+                  <Name>2_Zeilen</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="7A" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_True</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertyText ID="7B" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_1</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="7C" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="7D" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>Freigabe rechts</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="7E" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>Enable open</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="7F" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>Liberación derecha</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyText ID="80" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_2</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="81" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="82" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>öffnen</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="83" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>gate right</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="84" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>subir</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyFont ID="85" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Font</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Globalization.MultiLingualFont ID="86" CompositionName="Font">
+                    <ObjectList>
+                      <Hmi.Globalization.FontItem ID="87" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>21</FontSize>
+                          <FontStyle>Bold</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="88" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>21</FontSize>
+                          <FontStyle>Bold</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="89" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>21</FontSize>
+                          <FontStyle>Bold</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                    </ObjectList>
+                  </Hmi.Globalization.MultiLingualFont>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyFont>
+              <Hmi.Screen.InterfacePropertySimple ID="8A" CompositionName="Interface">
+                <AttributeList>
+                  <Name>BreiteTextfeld</Name>
+                  <Value Type="System.Int32">230</Value>
+                </AttributeList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="8B" CompositionName="Interface">
+                <AttributeList>
+                  <Name>WithLink</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="8C" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_True</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="8D" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Invertiert</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="8E" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_False</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+            </ObjectList>
+          </Hmi.Screen.FaceplateInstance>
+          <Hmi.Screen.FaceplateInstance ID="8F" CompositionName="ScreenItems">
+            <AttributeList>
+              <FaceplateTypeName>HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig_Endpunkt V 0.0.7</FaceplateTypeName>
+              <Height>39</Height>
+              <Left>600</Left>
+              <ObjectName>Glob_Sinoptik_2_Zeilig_Endpunkt_2</ObjectName>
+              <Resizing>FixedSize</Resizing>
+              <TabIndex>5</TabIndex>
+              <Top>792</Top>
+              <Width>273</Width>
+            </AttributeList>
+            <ObjectList>
+              <Hmi.Event.Event ID="90" CompositionName="Events">
+                <AttributeList>
+                  <Name>KlickenLink</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Event.FunctionListEventHandler ID="91" CompositionName="EventHandler">
+                    <ObjectList>
+                      <Hmi.Event.FunctionListEntry ID="92" CompositionName="FunctionListEntries">
+                        <AttributeList>
+                          <Name>ActivatePreviousScreen</Name>
+                          <Type>SystemFunction</Type>
+                        </AttributeList>
+                      </Hmi.Event.FunctionListEntry>
+                    </ObjectList>
+                  </Hmi.Event.FunctionListEventHandler>
+                </ObjectList>
+              </Hmi.Event.Event>
+              <Hmi.Screen.InterfacePropertySimple ID="93" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Zustand_NIO_IO</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="94" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>"Prot.En.gateRightClose"</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="96" CompositionName="Interface">
+                <AttributeList>
+                  <Name>2_Zeilen</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="97" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_True</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertyText ID="98" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_1</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="99" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="9A" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>Freigabe rechts</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="9B" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>Enable close</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="9C" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>Liberación derecha</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyText ID="9D" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_2</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="9E" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="9F" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>schliessen</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="A0" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>gate right</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="A1" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>bajar</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyFont ID="A2" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Font</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Globalization.MultiLingualFont ID="A3" CompositionName="Font">
+                    <ObjectList>
+                      <Hmi.Globalization.FontItem ID="A4" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>21</FontSize>
+                          <FontStyle>Bold</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="A5" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>21</FontSize>
+                          <FontStyle>Bold</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="A6" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>21</FontSize>
+                          <FontStyle>Bold</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                    </ObjectList>
+                  </Hmi.Globalization.MultiLingualFont>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyFont>
+              <Hmi.Screen.InterfacePropertySimple ID="A7" CompositionName="Interface">
+                <AttributeList>
+                  <Name>BreiteTextfeld</Name>
+                  <Value Type="System.Int32">230</Value>
+                </AttributeList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="A8" CompositionName="Interface">
+                <AttributeList>
+                  <Name>WithLink</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="A9" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_True</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="AA" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Invertiert</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="AB" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_False</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+            </ObjectList>
+          </Hmi.Screen.FaceplateInstance>
+          <Hmi.Screen.FaceplateInstance ID="AC" CompositionName="ScreenItems">
+            <AttributeList>
+              <FaceplateTypeName>HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12</FaceplateTypeName>
+              <Height>39</Height>
+              <Left>80</Left>
+              <ObjectName>Glob_Sinoptik_2_Zeilig_1</ObjectName>
+              <Resizing>FixedSize</Resizing>
+              <TabIndex>6</TabIndex>
+              <Top>112</Top>
+              <Width>354</Width>
+            </AttributeList>
+            <ObjectList>
+              <Hmi.Event.Event ID="AD" CompositionName="Events">
+                <AttributeList>
+                  <Name>KlickenLink</Name>
+                </AttributeList>
+              </Hmi.Event.Event>
+              <Hmi.Screen.InterfacePropertySimple ID="AE" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Zustand_NIO_IO</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="AF" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>"Gen.En.EStopOk"</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="B1" CompositionName="Interface">
+                <AttributeList>
+                  <Name>2_Zeilen</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="B2" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_True</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertyText ID="B3" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_1</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="B4" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="B5" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>Not - Halt</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="B6" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>Em stop</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="B7" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>Parada de emergencia </Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyText ID="B8" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_2</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="B9" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="BA" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>in Ordnung</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="BB" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>OK</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="BC" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>bien</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyFont ID="BD" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Font</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Globalization.MultiLingualFont ID="BE" CompositionName="Font">
+                    <ObjectList>
+                      <Hmi.Globalization.FontItem ID="BF" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="C0" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="C1" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                    </ObjectList>
+                  </Hmi.Globalization.MultiLingualFont>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyFont>
+              <Hmi.Screen.InterfacePropertySimple ID="C2" CompositionName="Interface">
+                <AttributeList>
+                  <Name>BreiteTextfeld</Name>
+                  <Value Type="System.Int32">310</Value>
+                </AttributeList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="C3" CompositionName="Interface">
+                <AttributeList>
+                  <Name>WithLink</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="C4" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_False</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="C5" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Invertiert</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="C6" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_False</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+            </ObjectList>
+          </Hmi.Screen.FaceplateInstance>
+          <Hmi.Screen.FaceplateInstance ID="C7" CompositionName="ScreenItems">
+            <AttributeList>
+              <FaceplateTypeName>HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12</FaceplateTypeName>
+              <Height>39</Height>
+              <Left>80</Left>
+              <ObjectName>Glob_Sinoptik_2_Zeilig_21</ObjectName>
+              <Resizing>FixedSize</Resizing>
+              <TabIndex>7</TabIndex>
+              <Top>208</Top>
+              <Width>374</Width>
+            </AttributeList>
+            <ObjectList>
+              <Hmi.Event.Event ID="C8" CompositionName="Events">
+                <AttributeList>
+                  <Name>KlickenLink</Name>
+                </AttributeList>
+              </Hmi.Event.Event>
+              <Hmi.Screen.InterfacePropertySimple ID="C9" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Zustand_NIO_IO</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="CA" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>"Gen.En.BaOk"</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="CC" CompositionName="Interface">
+                <AttributeList>
+                  <Name>2_Zeilen</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="CD" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_True</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertyText ID="CE" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_1</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="CF" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="D0" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>Betriebsartenanw.</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="D1" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>Operating mode selection</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="D2" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>Selección del modo de</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyText ID="D3" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_2</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="D4" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="D5" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>in Ordnung</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="D6" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>OK</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="D7" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>bien</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyFont ID="D8" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Font</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Globalization.MultiLingualFont ID="D9" CompositionName="Font">
+                    <ObjectList>
+                      <Hmi.Globalization.FontItem ID="DA" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="DB" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="DC" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                    </ObjectList>
+                  </Hmi.Globalization.MultiLingualFont>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyFont>
+              <Hmi.Screen.InterfacePropertySimple ID="DD" CompositionName="Interface">
+                <AttributeList>
+                  <Name>BreiteTextfeld</Name>
+                  <Value Type="System.Int32">330</Value>
+                </AttributeList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="DE" CompositionName="Interface">
+                <AttributeList>
+                  <Name>WithLink</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="DF" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_False</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="E0" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Invertiert</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="E1" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_False</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+            </ObjectList>
+          </Hmi.Screen.FaceplateInstance>
+          <Hmi.Screen.FaceplateInstance ID="E2" CompositionName="ScreenItems">
+            <AttributeList>
+              <FaceplateTypeName>HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12</FaceplateTypeName>
+              <Height>39</Height>
+              <Left>80</Left>
+              <ObjectName>Glob_Sinoptik_2_Zeilig_2</ObjectName>
+              <Resizing>FixedSize</Resizing>
+              <TabIndex>8</TabIndex>
+              <Top>160</Top>
+              <Width>354</Width>
+            </AttributeList>
+            <ObjectList>
+              <Hmi.Event.Event ID="E3" CompositionName="Events">
+                <AttributeList>
+                  <Name>KlickenLink</Name>
+                </AttributeList>
+              </Hmi.Event.Event>
+              <Hmi.Screen.InterfacePropertySimple ID="E4" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Zustand_NIO_IO</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="E5" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>"Prot.noError"</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="E7" CompositionName="Interface">
+                <AttributeList>
+                  <Name>2_Zeilen</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="E8" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_False</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertyText ID="E9" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_1</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="EA" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="EB" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>Kein Fehler</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="EC" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>No fault</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="ED" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>No hay error </Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyText ID="EE" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_2</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="EF" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="F0" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text />
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="F1" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text />
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="F2" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text />
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyFont ID="F3" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Font</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Globalization.MultiLingualFont ID="F4" CompositionName="Font">
+                    <ObjectList>
+                      <Hmi.Globalization.FontItem ID="F5" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="F6" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="F7" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                    </ObjectList>
+                  </Hmi.Globalization.MultiLingualFont>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyFont>
+              <Hmi.Screen.InterfacePropertySimple ID="F8" CompositionName="Interface">
+                <AttributeList>
+                  <Name>BreiteTextfeld</Name>
+                  <Value Type="System.Int32">310</Value>
+                </AttributeList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="F9" CompositionName="Interface">
+                <AttributeList>
+                  <Name>WithLink</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="FA" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_False</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="FB" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Invertiert</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="FC" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_False</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+            </ObjectList>
+          </Hmi.Screen.FaceplateInstance>
+          <Hmi.Screen.FaceplateInstance ID="FD" CompositionName="ScreenItems">
+            <AttributeList>
+              <FaceplateTypeName>HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12</FaceplateTypeName>
+              <Height>39</Height>
+              <Left>832</Left>
+              <ObjectName>Glob_Sinoptik_2_Zeilig_4</ObjectName>
+              <Resizing>FixedSize</Resizing>
+              <TabIndex>9</TabIndex>
+              <Top>496</Top>
+              <Width>354</Width>
+            </AttributeList>
+            <ObjectList>
+              <Hmi.Event.Event ID="FE" CompositionName="Events">
+                <AttributeList>
+                  <Name>KlickenLink</Name>
+                </AttributeList>
+              </Hmi.Event.Event>
+              <Hmi.Screen.InterfacePropertySimple ID="FF" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Zustand_NIO_IO</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="100" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>"MB.Cams.Mb[1].InPress"</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="102" CompositionName="Interface">
+                <AttributeList>
+                  <Name>2_Zeilen</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="103" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_True</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertyText ID="104" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_1</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="105" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="106" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>Fahrtisch 1</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="107" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>Bolster 1</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="108" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>Mesa movil 1</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyText ID="109" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_2</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="10A" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="10B" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>eingefahren</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="10C" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>moved in</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="10D" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>retraída</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyFont ID="10E" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Font</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Globalization.MultiLingualFont ID="10F" CompositionName="Font">
+                    <ObjectList>
+                      <Hmi.Globalization.FontItem ID="110" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="111" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="112" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                    </ObjectList>
+                  </Hmi.Globalization.MultiLingualFont>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyFont>
+              <Hmi.Screen.InterfacePropertySimple ID="113" CompositionName="Interface">
+                <AttributeList>
+                  <Name>BreiteTextfeld</Name>
+                  <Value Type="System.Int32">310</Value>
+                </AttributeList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="114" CompositionName="Interface">
+                <AttributeList>
+                  <Name>WithLink</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="115" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_False</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="116" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Invertiert</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="117" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_False</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+            </ObjectList>
+          </Hmi.Screen.FaceplateInstance>
+          <Hmi.Screen.FaceplateInstance ID="118" CompositionName="ScreenItems">
+            <AttributeList>
+              <FaceplateTypeName>HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12</FaceplateTypeName>
+              <Height>39</Height>
+              <Left>1264</Left>
+              <ObjectName>Glob_Sinoptik_2_Zeilig_5</ObjectName>
+              <Resizing>FixedSize</Resizing>
+              <TabIndex>10</TabIndex>
+              <Top>496</Top>
+              <Width>354</Width>
+            </AttributeList>
+            <ObjectList>
+              <Hmi.Event.Event ID="119" CompositionName="Events">
+                <AttributeList>
+                  <Name>KlickenLink</Name>
+                </AttributeList>
+              </Hmi.Event.Event>
+              <Hmi.Screen.InterfacePropertySimple ID="11A" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Zustand_NIO_IO</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="11B" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>"MB.Cams.Mb[2].OutOfPress"</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="11D" CompositionName="Interface">
+                <AttributeList>
+                  <Name>2_Zeilen</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="11E" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_True</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertyText ID="11F" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_1</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="120" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="121" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>Fahrtisch 2</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="122" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>Bolster 2</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="123" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>Mesa movil 2</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyText ID="124" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_2</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="125" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="126" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>ausgefahren</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="127" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>moved out</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="128" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>arriba</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyFont ID="129" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Font</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Globalization.MultiLingualFont ID="12A" CompositionName="Font">
+                    <ObjectList>
+                      <Hmi.Globalization.FontItem ID="12B" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="12C" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="12D" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                    </ObjectList>
+                  </Hmi.Globalization.MultiLingualFont>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyFont>
+              <Hmi.Screen.InterfacePropertySimple ID="12E" CompositionName="Interface">
+                <AttributeList>
+                  <Name>BreiteTextfeld</Name>
+                  <Value Type="System.Int32">310</Value>
+                </AttributeList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="12F" CompositionName="Interface">
+                <AttributeList>
+                  <Name>WithLink</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="130" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_False</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="131" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Invertiert</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="132" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_False</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+            </ObjectList>
+          </Hmi.Screen.FaceplateInstance>
+          <Hmi.Screen.FaceplateInstance ID="133" CompositionName="ScreenItems">
+            <AttributeList>
+              <FaceplateTypeName>HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig_Endpunkt V 0.0.7</FaceplateTypeName>
+              <Height>39</Height>
+              <Left>1032</Left>
+              <ObjectName>Glob_Sinoptik_2_Zeilig_Endpunkt_4</ObjectName>
+              <Resizing>FixedSize</Resizing>
+              <TabIndex>11</TabIndex>
+              <Top>792</Top>
+              <Width>274</Width>
+            </AttributeList>
+            <ObjectList>
+              <Hmi.Event.Event ID="134" CompositionName="Events">
+                <AttributeList>
+                  <Name>KlickenLink</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Event.FunctionListEventHandler ID="135" CompositionName="EventHandler">
+                    <ObjectList>
+                      <Hmi.Event.FunctionListEntry ID="136" CompositionName="FunctionListEntries">
+                        <AttributeList>
+                          <Name>ActivatePreviousScreen</Name>
+                          <Type>SystemFunction</Type>
+                        </AttributeList>
+                      </Hmi.Event.FunctionListEntry>
+                    </ObjectList>
+                  </Hmi.Event.FunctionListEventHandler>
+                </ObjectList>
+              </Hmi.Event.Event>
+              <Hmi.Screen.InterfacePropertySimple ID="137" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Zustand_NIO_IO</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="138" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>"Prot.En.gateLeftOpen"</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="13A" CompositionName="Interface">
+                <AttributeList>
+                  <Name>2_Zeilen</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="13B" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_True</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertyText ID="13C" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_1</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="13D" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="13E" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>Freigabe links</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="13F" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>Enable open</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="140" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>Liberación izquierda</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyText ID="141" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_2</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="142" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="143" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>öffnen</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="144" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>gate left</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="145" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>subir</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyFont ID="146" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Font</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Globalization.MultiLingualFont ID="147" CompositionName="Font">
+                    <ObjectList>
+                      <Hmi.Globalization.FontItem ID="148" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>21</FontSize>
+                          <FontStyle>Bold</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="149" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>21</FontSize>
+                          <FontStyle>Bold</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="14A" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>21</FontSize>
+                          <FontStyle>Bold</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                    </ObjectList>
+                  </Hmi.Globalization.MultiLingualFont>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyFont>
+              <Hmi.Screen.InterfacePropertySimple ID="14B" CompositionName="Interface">
+                <AttributeList>
+                  <Name>BreiteTextfeld</Name>
+                  <Value Type="System.Int32">230</Value>
+                </AttributeList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="14C" CompositionName="Interface">
+                <AttributeList>
+                  <Name>WithLink</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="14D" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_True</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="14E" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Invertiert</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="14F" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_False</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+            </ObjectList>
+          </Hmi.Screen.FaceplateInstance>
+          <Hmi.Screen.FaceplateInstance ID="150" CompositionName="ScreenItems">
+            <AttributeList>
+              <FaceplateTypeName>HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig_Endpunkt V 0.0.7</FaceplateTypeName>
+              <Height>39</Height>
+              <Left>1264</Left>
+              <ObjectName>Glob_Sinoptik_2_Zeilig_Endpunkt_5</ObjectName>
+              <Resizing>FixedSize</Resizing>
+              <TabIndex>12</TabIndex>
+              <Top>792</Top>
+              <Width>273</Width>
+            </AttributeList>
+            <ObjectList>
+              <Hmi.Event.Event ID="151" CompositionName="Events">
+                <AttributeList>
+                  <Name>KlickenLink</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Event.FunctionListEventHandler ID="152" CompositionName="EventHandler">
+                    <ObjectList>
+                      <Hmi.Event.FunctionListEntry ID="153" CompositionName="FunctionListEntries">
+                        <AttributeList>
+                          <Name>ActivatePreviousScreen</Name>
+                          <Type>SystemFunction</Type>
+                        </AttributeList>
+                      </Hmi.Event.FunctionListEntry>
+                    </ObjectList>
+                  </Hmi.Event.FunctionListEventHandler>
+                </ObjectList>
+              </Hmi.Event.Event>
+              <Hmi.Screen.InterfacePropertySimple ID="154" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Zustand_NIO_IO</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="155" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>"Prot.En.gateLeftClose"</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="157" CompositionName="Interface">
+                <AttributeList>
+                  <Name>2_Zeilen</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="158" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_True</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertyText ID="159" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_1</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="15A" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="15B" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>Freigabe links</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="15C" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>Enable close</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="15D" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>Liberación izquierda</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyText ID="15E" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_2</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="15F" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="160" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>schliessen</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="161" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>gate left</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="162" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>bajar</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyFont ID="163" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Font</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Globalization.MultiLingualFont ID="164" CompositionName="Font">
+                    <ObjectList>
+                      <Hmi.Globalization.FontItem ID="165" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>21</FontSize>
+                          <FontStyle>Bold</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="166" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>21</FontSize>
+                          <FontStyle>Bold</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="167" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>21</FontSize>
+                          <FontStyle>Bold</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                    </ObjectList>
+                  </Hmi.Globalization.MultiLingualFont>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyFont>
+              <Hmi.Screen.InterfacePropertySimple ID="168" CompositionName="Interface">
+                <AttributeList>
+                  <Name>BreiteTextfeld</Name>
+                  <Value Type="System.Int32">230</Value>
+                </AttributeList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="169" CompositionName="Interface">
+                <AttributeList>
+                  <Name>WithLink</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="16A" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_True</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="16B" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Invertiert</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="16C" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_False</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+            </ObjectList>
+          </Hmi.Screen.FaceplateInstance>
+          <Hmi.Screen.FaceplateInstance ID="16D" CompositionName="ScreenItems">
+            <AttributeList>
+              <FaceplateTypeName>HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12</FaceplateTypeName>
+              <Height>39</Height>
+              <Left>1496</Left>
+              <ObjectName>Glob_Sinoptik_2_Zeilig_6</ObjectName>
+              <Resizing>FixedSize</Resizing>
+              <TabIndex>13</TabIndex>
+              <Top>496</Top>
+              <Width>354</Width>
+            </AttributeList>
+            <ObjectList>
+              <Hmi.Event.Event ID="16E" CompositionName="Events">
+                <AttributeList>
+                  <Name>KlickenLink</Name>
+                </AttributeList>
+              </Hmi.Event.Event>
+              <Hmi.Screen.InterfacePropertySimple ID="16F" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Zustand_NIO_IO</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="170" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>"MB.Cams.Mb[2].InPress"</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="172" CompositionName="Interface">
+                <AttributeList>
+                  <Name>2_Zeilen</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="173" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_True</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertyText ID="174" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_1</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="175" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="176" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>Fahrtisch 2</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="177" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>Bolster 2</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="178" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>Mesa movil 2</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyText ID="179" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Text_Zeile_2</Name>
+                </AttributeList>
+                <ObjectList>
+                  <MultilingualText ID="17A" CompositionName="Text">
+                    <ObjectList>
+                      <MultilingualTextItem ID="17B" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <Text>eingefahren</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="17C" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <Text>moved in</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                      <MultilingualTextItem ID="17D" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <Text>retraída</Text>
+                        </AttributeList>
+                      </MultilingualTextItem>
+                    </ObjectList>
+                  </MultilingualText>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyText>
+              <Hmi.Screen.InterfacePropertyFont ID="17E" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Font</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Globalization.MultiLingualFont ID="17F" CompositionName="Font">
+                    <ObjectList>
+                      <Hmi.Globalization.FontItem ID="180" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>de-DE</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="181" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>en-US</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                      <Hmi.Globalization.FontItem ID="182" CompositionName="Items">
+                        <AttributeList>
+                          <Culture>es-MX</Culture>
+                          <FontFamily>Calibri</FontFamily>
+                          <FontSize>19</FontSize>
+                          <FontStyle>Regular</FontStyle>
+                        </AttributeList>
+                      </Hmi.Globalization.FontItem>
+                    </ObjectList>
+                  </Hmi.Globalization.MultiLingualFont>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertyFont>
+              <Hmi.Screen.InterfacePropertySimple ID="183" CompositionName="Interface">
+                <AttributeList>
+                  <Name>BreiteTextfeld</Name>
+                  <Value Type="System.Int32">310</Value>
+                </AttributeList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="184" CompositionName="Interface">
+                <AttributeList>
+                  <Name>WithLink</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="185" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_False</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+              <Hmi.Screen.InterfacePropertySimple ID="186" CompositionName="Interface">
+                <AttributeList>
+                  <Name>Invertiert</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="187" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_False</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+            </ObjectList>
+          </Hmi.Screen.FaceplateInstance>
+        </ObjectList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="188" CompositionName="Layers">
+        <AttributeList>
+          <Index>3</Index>
+          <Name>Layer_3</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="189" CompositionName="Layers">
+        <AttributeList>
+          <Index>4</Index>
+          <Name>Layer_4</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="18A" CompositionName="Layers">
+        <AttributeList>
+          <Index>5</Index>
+          <Name>Layer_5</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="18B" CompositionName="Layers">
+        <AttributeList>
+          <Index>6</Index>
+          <Name>Layer_6</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="18C" CompositionName="Layers">
+        <AttributeList>
+          <Index>7</Index>
+          <Name>Layer_7</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="18D" CompositionName="Layers">
+        <AttributeList>
+          <Index>8</Index>
+          <Name>Layer_8</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="18E" CompositionName="Layers">
+        <AttributeList>
+          <Index>9</Index>
+          <Name>Layer_9</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="18F" CompositionName="Layers">
+        <AttributeList>
+          <Index>10</Index>
+          <Name>Layer_10</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="190" CompositionName="Layers">
+        <AttributeList>
+          <Index>11</Index>
+          <Name>Layer_11</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="191" CompositionName="Layers">
+        <AttributeList>
+          <Index>12</Index>
+          <Name>Layer_12</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="192" CompositionName="Layers">
+        <AttributeList>
+          <Index>13</Index>
+          <Name>Layer_13</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="193" CompositionName="Layers">
+        <AttributeList>
+          <Index>14</Index>
+          <Name>Layer_14</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="194" CompositionName="Layers">
+        <AttributeList>
+          <Index>15</Index>
+          <Name>Layer_15</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="195" CompositionName="Layers">
+        <AttributeList>
+          <Index>16</Index>
+          <Name>Layer_16</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="196" CompositionName="Layers">
+        <AttributeList>
+          <Index>17</Index>
+          <Name>Layer_17</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="197" CompositionName="Layers">
+        <AttributeList>
+          <Index>18</Index>
+          <Name>Layer_18</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="198" CompositionName="Layers">
+        <AttributeList>
+          <Index>19</Index>
+          <Name>Layer_19</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="199" CompositionName="Layers">
+        <AttributeList>
+          <Index>20</Index>
+          <Name>Layer_20</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="19A" CompositionName="Layers">
+        <AttributeList>
+          <Index>21</Index>
+          <Name>Layer_21</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="19B" CompositionName="Layers">
+        <AttributeList>
+          <Index>22</Index>
+          <Name>Layer_22</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="19C" CompositionName="Layers">
+        <AttributeList>
+          <Index>23</Index>
+          <Name>Layer_23</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="19D" CompositionName="Layers">
+        <AttributeList>
+          <Index>24</Index>
+          <Name>Layer_24</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="19E" CompositionName="Layers">
+        <AttributeList>
+          <Index>25</Index>
+          <Name>Layer_25</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="19F" CompositionName="Layers">
+        <AttributeList>
+          <Index>26</Index>
+          <Name>Layer_26</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="1A0" CompositionName="Layers">
+        <AttributeList>
+          <Index>27</Index>
+          <Name>Layer_27</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="1A1" CompositionName="Layers">
+        <AttributeList>
+          <Index>28</Index>
+          <Name>Layer_28</Name>
+          <VisibleES>true</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="1A2" CompositionName="Layers">
+        <AttributeList>
+          <Index>29</Index>
+          <Name>FadeOut</Name>
+          <VisibleES>false</VisibleES>
+        </AttributeList>
+        <ObjectList>
+          <Hmi.Screen.FaceplateInstance ID="1A3" CompositionName="ScreenItems">
+            <AttributeList>
+              <FaceplateTypeName>HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3</FaceplateTypeName>
+              <Height>854</Height>
+              <Left>0</Left>
+              <ObjectName>FadeOutFullHD_1</ObjectName>
+              <Resizing>FixedSize</Resizing>
+              <TabIndex>-1</TabIndex>
+              <Top>0</Top>
+              <Width>1920</Width>
+            </AttributeList>
+            <ObjectList>
+              <Hmi.Screen.InterfacePropertySimple ID="1A4" CompositionName="Interface">
+                <AttributeList>
+                  <Name>LockScreen</Name>
+                </AttributeList>
+                <ObjectList>
+                  <Hmi.Dynamic.TagConnectionDynamic ID="1A5" CompositionName="Dynamic">
+                    <AttributeList>
+                      <Indirect>false</Indirect>
+                    </AttributeList>
+                    <LinkList>
+                      <Tag TargetID="@OpenLink">
+                        <Name>HMI_LockScreen</Name>
+                      </Tag>
+                    </LinkList>
+                  </Hmi.Dynamic.TagConnectionDynamic>
+                </ObjectList>
+              </Hmi.Screen.InterfacePropertySimple>
+            </ObjectList>
+          </Hmi.Screen.FaceplateInstance>
+        </ObjectList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="1A7" CompositionName="Layers">
+        <AttributeList>
+          <Index>30</Index>
+          <Name>Layer_30</Name>
+          <VisibleES>false</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+      <Hmi.Screen.ScreenLayer ID="1A8" CompositionName="Layers">
+        <AttributeList>
+          <Index>31</Index>
+          <Name>Layer_31</Name>
+          <VisibleES>false</VisibleES>
+        </AttributeList>
+      </Hmi.Screen.ScreenLayer>
+    </ObjectList>
+  </Hmi.Screen.Screen>
+</Document>

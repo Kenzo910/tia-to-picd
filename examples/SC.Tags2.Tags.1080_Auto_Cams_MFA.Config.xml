@@ -1,0 +1,92 @@
+<!-- SC.Tags2 OPCUA tags for PictureDesigner page: 1080_Auto_Cams_MFA -->
+<!-- Auto-generated from the page's PicDTagBinding paths. -->
+<!-- nodeids are BEST-EFFORT (ns=3). Verify against the PLC, or resolve via Openness. -->
+<OPCUATags>
+<OPCUADevices>
+<OPCUADevice Id="X1_PLC"/>
+</OPCUADevices>
+<Tags>
+<Tag Id="hmi.DD.Die.DieFct[1].active" PlcType="Boolean"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[1]."active"]]></Tag>
+<Tag Id="DieFct.DieFcts[1].CamOn" PlcType="Boolean"><![CDATA[ns=3;s="DieFct"."DieFcts"[1]."CamOn"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[1].startPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[1]."startPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[1].endPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[1]."endPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[1].description" PlcType="String"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[1]."description"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[2].active" PlcType="Boolean"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[2]."active"]]></Tag>
+<Tag Id="DieFct.DieFcts[2].CamOn" PlcType="Boolean"><![CDATA[ns=3;s="DieFct"."DieFcts"[2]."CamOn"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[2].startPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[2]."startPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[2].endPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[2]."endPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[2].description" PlcType="String"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[2]."description"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[3].active" PlcType="Boolean"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[3]."active"]]></Tag>
+<Tag Id="DieFct.DieFcts[3].CamOn" PlcType="Boolean"><![CDATA[ns=3;s="DieFct"."DieFcts"[3]."CamOn"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[3].startPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[3]."startPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[3].endPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[3]."endPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[3].description" PlcType="String"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[3]."description"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[4].active" PlcType="Boolean"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[4]."active"]]></Tag>
+<Tag Id="DieFct.DieFcts[4].CamOn" PlcType="Boolean"><![CDATA[ns=3;s="DieFct"."DieFcts"[4]."CamOn"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[4].startPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[4]."startPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[4].endPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[4]."endPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[4].description" PlcType="String"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[4]."description"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[5].active" PlcType="Boolean"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[5]."active"]]></Tag>
+<Tag Id="DieFct.DieFcts[5].CamOn" PlcType="Boolean"><![CDATA[ns=3;s="DieFct"."DieFcts"[5]."CamOn"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[5].startPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[5]."startPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[5].endPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[5]."endPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[5].description" PlcType="String"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[5]."description"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[6].active" PlcType="Boolean"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[6]."active"]]></Tag>
+<Tag Id="DieFct.DieFcts[6].CamOn" PlcType="Boolean"><![CDATA[ns=3;s="DieFct"."DieFcts"[6]."CamOn"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[6].startPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[6]."startPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[6].endPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[6]."endPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[6].description" PlcType="String"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[6]."description"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[7].active" PlcType="Boolean"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[7]."active"]]></Tag>
+<Tag Id="DieFct.DieFcts[7].CamOn" PlcType="Boolean"><![CDATA[ns=3;s="DieFct"."DieFcts"[7]."CamOn"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[7].startPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[7]."startPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[7].endPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[7]."endPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[7].description" PlcType="String"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[7]."description"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[8].active" PlcType="Boolean"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[8]."active"]]></Tag>
+<Tag Id="DieFct.DieFcts[8].CamOn" PlcType="Boolean"><![CDATA[ns=3;s="DieFct"."DieFcts"[8]."CamOn"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[8].startPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[8]."startPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[8].endPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[8]."endPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[8].description" PlcType="String"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[8]."description"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[9].active" PlcType="Boolean"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[9]."active"]]></Tag>
+<Tag Id="DieFct.DieFcts[9].CamOn" PlcType="Boolean"><![CDATA[ns=3;s="DieFct"."DieFcts"[9]."CamOn"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[9].startPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[9]."startPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[9].endPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[9]."endPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[9].description" PlcType="String"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[9]."description"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[10].active" PlcType="Boolean"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[10]."active"]]></Tag>
+<Tag Id="DieFct.DieFcts[10].CamOn" PlcType="Boolean"><![CDATA[ns=3;s="DieFct"."DieFcts"[10]."CamOn"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[10].startPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[10]."startPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[10].endPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[10]."endPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[10].description" PlcType="String"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[10]."description"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[11].active" PlcType="Boolean"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[11]."active"]]></Tag>
+<Tag Id="DieFct.DieFcts[11].CamOn" PlcType="Boolean"><![CDATA[ns=3;s="DieFct"."DieFcts"[11]."CamOn"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[11].startPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[11]."startPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[11].endPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[11]."endPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[11].description" PlcType="String"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[11]."description"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[12].active" PlcType="Boolean"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[12]."active"]]></Tag>
+<Tag Id="DieFct.DieFcts[12].CamOn" PlcType="Boolean"><![CDATA[ns=3;s="DieFct"."DieFcts"[12]."CamOn"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[12].startPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[12]."startPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[12].endPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[12]."endPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[12].description" PlcType="String"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[12]."description"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[13].active" PlcType="Boolean"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[13]."active"]]></Tag>
+<Tag Id="DieFct.DieFcts[13].CamOn" PlcType="Boolean"><![CDATA[ns=3;s="DieFct"."DieFcts"[13]."CamOn"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[13].startPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[13]."startPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[13].endPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[13]."endPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[13].description" PlcType="String"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[13]."description"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[14].active" PlcType="Boolean"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[14]."active"]]></Tag>
+<Tag Id="DieFct.DieFcts[14].CamOn" PlcType="Boolean"><![CDATA[ns=3;s="DieFct"."DieFcts"[14]."CamOn"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[14].startPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[14]."startPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[14].endPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[14]."endPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[14].description" PlcType="String"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[14]."description"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[15].active" PlcType="Boolean"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[15]."active"]]></Tag>
+<Tag Id="DieFct.DieFcts[15].CamOn" PlcType="Boolean"><![CDATA[ns=3;s="DieFct"."DieFcts"[15]."CamOn"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[15].startPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[15]."startPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[15].endPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[15]."endPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[15].description" PlcType="String"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[15]."description"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[16].active" PlcType="Boolean"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[16]."active"]]></Tag>
+<Tag Id="DieFct.DieFcts[16].CamOn" PlcType="Boolean"><![CDATA[ns=3;s="DieFct"."DieFcts"[16]."CamOn"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[16].startPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[16]."startPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[16].endPos"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[16]."endPos"]]></Tag>
+<Tag Id="hmi.DD.Die.DieFct[16].description" PlcType="String"><![CDATA[ns=3;s="hmi"."DD"."Die"."DieFct"[16]."description"]]></Tag>
+<Tag Id="hmi.Operate.ProdData.ButtonOnline" PlcType="Boolean"><![CDATA[ns=3;s="hmi"."Operate"."ProdData"."ButtonOnline"]]></Tag>
+<Tag Id="hmi.Operate.ProdData.ButtonOffline" PlcType="Boolean"><![CDATA[ns=3;s="hmi"."Operate"."ProdData"."ButtonOffline"]]></Tag>
+</Tags>
+</OPCUATags>

@@ -1,0 +1,2500 @@
+{
+  "source": "1040_BCu.xml",
+  "screen": {
+    "name": "1040_BCu",
+    "type": "Screen",
+    "number": 1040,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 1
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 12
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 55
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 16
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 2
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 3
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 2
+    },
+    {
+      "name": "Schaltflächen Bild",
+      "index": 30,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 4
+    },
+    {
+      "name": "Schaltflächen Global",
+      "index": 31,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 3
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Bit_Vorwahl_6",
+      "x": 104,
+      "y": 112,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Bit_Vorwahl V 0.0.7",
+        "interface": {
+          "BitVariable": "hmi.DD.BCu.modeOff",
+          "DataChange": "HMI_BB_DataChange",
+          "Focus_Aktiv": "FocusAktiv_8"
+        }
+      },
+      "events": [
+        {
+          "on": "Aktivieren",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "FocusAktiv_8"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "FocusAktiv_8"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Klicken",
+          "calls": [
+            {
+              "fn": "vbs_Pd_ParameterChanged",
+              "type": "VBScript"
+            },
+            {
+              "fn": "vbs_BCu_Off",
+              "type": "VBScript"
+            },
+            {
+              "fn": "vbs_BCu",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Bit_Vorwahl_7",
+      "x": 104,
+      "y": 160,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Bit_Vorwahl V 0.0.7",
+        "interface": {
+          "BitVariable": "hmi.DD.BCu.modeDisplace",
+          "DataChange": "HMI_BB_DataChange",
+          "Focus_Aktiv": "FocusAktiv_9"
+        }
+      },
+      "events": [
+        {
+          "on": "Aktivieren",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "FocusAktiv_9"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "FocusAktiv_9"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Klicken",
+          "calls": [
+            {
+              "fn": "vbs_Pd_ParameterChanged",
+              "type": "VBScript"
+            },
+            {
+              "fn": "vbs_BCu_Displace",
+              "type": "VBScript"
+            },
+            {
+              "fn": "vbs_BCu",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Bit_Vorwahl_13",
+      "x": 104,
+      "y": 320,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Bit_Vorwahl V 0.0.7",
+        "interface": {
+          "BitVariable": "hmi.DD.BCu.selSyncEject",
+          "DataChange": "HMI_BB_DataChange",
+          "Focus_Aktiv": "FocusAktiv_15"
+        }
+      },
+      "events": [
+        {
+          "on": "Aktivieren",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "FocusAktiv_15"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "FocusAktiv_15"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Klicken",
+          "calls": [
+            {
+              "fn": "vbs_Pd_ParameterChanged",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_1",
+      "x": 1144,
+      "y": 184,
+      "w": 10,
+      "h": 20,
+      "mode": "Output",
+      "pictureList": "Signal",
+      "tags": {
+        "ProcessValue": "BCu.Cams.posEject"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_2",
+      "x": 1144,
+      "y": 224,
+      "w": 10,
+      "h": 20,
+      "mode": "Output",
+      "pictureList": "Signal",
+      "tags": {
+        "ProcessValue": "BCu.Cams.posRetract"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_3",
+      "x": 1144,
+      "y": 120,
+      "w": 10,
+      "h": 20,
+      "mode": "Output",
+      "pictureList": "Signal",
+      "tags": {
+        "ProcessValue": "BCu.Cams.posStartBySlide"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_2",
+      "x": 544,
+      "y": 416,
+      "w": 341,
+      "h": 32,
+      "text": {
+        "de": "Tischkissenkraftkurve",
+        "en": "Bed cush curve",
+        "es": "Curva de cojín de embutición"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Lib_HMI_Buttom3DMitGrafik_1",
+      "x": 1592,
+      "y": 800,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Online",
+        "en": "Online",
+        "es": "Online"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DMitGrafik V 0.0.7",
+        "interface": {
+          "TextNichtGedrückt": "Online",
+          "TextGedrückt": "Online",
+          "TagPLC": "hmi.Operate.ProdData.ButtonOnline"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "vbs_Pd_OnOffline",
+              "type": "VBScript",
+              "params": {
+                "Mode": "online"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.ProdData.ButtonOnline.Status.LED",
+                "Value": "HMI_ButtonOnlineOfflineOnlineGreen"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.ProdData.ButtonOffline.Status.LED",
+                "Value": "HMI_ButtonColourOfflineOnlineGrey"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Lib_HMI_Buttom3DMitGrafik_2",
+      "x": 1728,
+      "y": 800,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Offline",
+        "en": "Offline",
+        "es": "Offline"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DMitGrafik V 0.0.7",
+        "interface": {
+          "TextNichtGedrückt": "Offline",
+          "TextGedrückt": "Offline",
+          "TagPLC": "hmi.Operate.ProdData.ButtonOffline"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "vbs_Pd_OnOffline",
+              "type": "VBScript",
+              "params": {
+                "Mode": "offline"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.ProdData.ButtonOnline.Status.LED",
+                "Value": "HMI_ButtonColourOfflineOnlineGrey"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.ProdData.ButtonOffline.Status.LED",
+                "Value": "HMI_ButtonOnlineOfflineOnlineGreen"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Bit_Vorwahl_1",
+      "x": 104,
+      "y": 208,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Bit_Vorwahl V 0.0.7",
+        "interface": {
+          "BitVariable": "hmi.DD.BCu.modeEject",
+          "DataChange": "HMI_BB_DataChange",
+          "Focus_Aktiv": "FocusAktiv_10"
+        }
+      },
+      "events": [
+        {
+          "on": "Aktivieren",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "FocusAktiv_10"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "FocusAktiv_10"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Klicken",
+          "calls": [
+            {
+              "fn": "vbs_Pd_ParameterChanged",
+              "type": "VBScript"
+            },
+            {
+              "fn": "vbs_BCu_Eject",
+              "type": "VBScript"
+            },
+            {
+              "fn": "vbs_BCu",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Bar",
+      "name": "Balken_1",
+      "x": 536,
+      "y": 776,
+      "w": 1016,
+      "h": 72,
+      "format": {
+        "precision": 0
+      },
+      "min": 0,
+      "max": 2800,
+      "tags": {
+        "ProcessValue": "BCu.Act.Force",
+        "MaximumValue": "BCu_MD_BeamDisplayMax",
+        "MinimumValue": "BCu_MD_BeamDisplayMin"
+      },
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Bar",
+      "name": "Balken_2",
+      "x": 536,
+      "y": 696,
+      "w": 1008,
+      "h": 56,
+      "format": {
+        "precision": 0
+      },
+      "min": -16,
+      "max": 16,
+      "tags": {
+        "ProcessValue": "PARAM.BCu.ForceRatingZyl_1"
+      },
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_5",
+      "x": 136,
+      "y": 112,
+      "w": 312,
+      "h": 30,
+      "text": {
+        "de": "Aus",
+        "en": "Off",
+        "es": "Apag."
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_7",
+      "x": 136,
+      "y": 160,
+      "w": 312,
+      "h": 30,
+      "text": {
+        "de": "Polster",
+        "en": "Cushion",
+        "es": "Cojín"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_13",
+      "x": 136,
+      "y": 320,
+      "w": 328,
+      "h": 32,
+      "text": {
+        "de": "Auswerfen Synchron zum Stößel",
+        "en": "Ejecting synchronous to slide",
+        "es": "Expulsar sincrónicamente al corredera"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "OBJECT_1173",
+      "x": 96,
+      "y": 72,
+      "w": 400,
+      "h": 32,
+      "text": {
+        "de": "Vorwahlen Betriebsart Tischkissen",
+        "en": "Presel bed cushion operating mode",
+        "es": "Preseleccionar modo de operación cojín de mesa"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "OBJECT_1",
+      "x": 96,
+      "y": 280,
+      "w": 360,
+      "h": 32,
+      "text": {
+        "de": "Vorwahlen Tischkissen allgemein",
+        "en": "Presel bed cushion general",
+        "es": "Preseleccionar cojín de mesa general"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_3",
+      "x": 536,
+      "y": 176,
+      "w": 264,
+      "h": 32,
+      "text": {
+        "de": "Position Ausgefahren",
+        "en": "Position moved out",
+        "es": "Paro arriba"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_2",
+      "x": 1080,
+      "y": 176,
+      "w": 56,
+      "h": 32,
+      "text": {
+        "de": "mm",
+        "en": "mm",
+        "es": "mm"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA_ST_8",
+      "x": 976,
+      "y": 176,
+      "w": 96,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 8,
+        "pattern": "999999.9"
+      },
+      "tags": {
+        "ProcessValue": "hmi.DD.BCu.posEject"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "20"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "vbs_Pd_ParameterChanged",
+              "type": "VBScript"
+            },
+            {
+              "fn": "vbs_BCu_DrawDepth",
+              "type": "VBScript"
+            },
+            {
+              "fn": "vbs_CurveReset",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_17",
+      "x": 1544,
+      "y": 136,
+      "w": 24,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_18",
+      "x": 1568,
+      "y": 136,
+      "w": 32,
+      "h": 24
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_19",
+      "x": 1600,
+      "y": 160,
+      "w": 40,
+      "h": 88
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_20",
+      "x": 1664,
+      "y": 264,
+      "w": 40,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_21",
+      "x": 1752,
+      "y": 136,
+      "w": 24,
+      "h": 24
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_23",
+      "x": 1704,
+      "y": 160,
+      "w": 48,
+      "h": 104
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_1",
+      "x": 536,
+      "y": 216,
+      "w": 264,
+      "h": 32,
+      "text": {
+        "de": "Position Eingefahren",
+        "en": "Position moved in",
+        "es": "Paro abajo"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_1",
+      "x": 1080,
+      "y": 216,
+      "w": 56,
+      "h": 32,
+      "text": {
+        "de": "mm",
+        "en": "mm",
+        "es": "mm"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA_ST_1",
+      "x": 976,
+      "y": 216,
+      "w": 96,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 8,
+        "pattern": "999999.9"
+      },
+      "tags": {
+        "ProcessValue": "hmi.DD.BCu.posRetract"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "30"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "vbs_Pd_ParameterChanged",
+              "type": "VBScript"
+            },
+            {
+              "fn": "vbs_BCu_DrawDepth",
+              "type": "VBScript"
+            },
+            {
+              "fn": "vbs_CurveReset",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_2",
+      "x": 536,
+      "y": 112,
+      "w": 383,
+      "h": 48,
+      "text": {
+        "de": "Position Start zur Grundstellungin Abhängigkeit von Stößelposition",
+        "en": "Position start to home position depending on slide pos",
+        "es": "Arranque en posición inicialen función de la posición del Corredera"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_3",
+      "x": 1080,
+      "y": 112,
+      "w": 56,
+      "h": 32,
+      "text": {
+        "de": "mm",
+        "en": "mm",
+        "es": "mm"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA_ST_2",
+      "x": 976,
+      "y": 112,
+      "w": 96,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 8,
+        "pattern": "999999.9"
+      },
+      "tags": {
+        "ProcessValue": "hmi.DD.BCu.posStartBySlide"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "10"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "vbs_Pd_ParameterChanged",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_5",
+      "x": 536,
+      "y": 296,
+      "w": 264,
+      "h": 32,
+      "text": {
+        "de": "Geschwindigkeit Ausfahren",
+        "en": "Move out speed",
+        "es": "Velocidad de despliegue"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_5",
+      "x": 912,
+      "y": 296,
+      "w": 56,
+      "h": 32,
+      "text": {
+        "de": "mm/s",
+        "en": "mm/s",
+        "es": "mm/s"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA_ST_5",
+      "x": 808,
+      "y": 296,
+      "w": 96,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "hmi.DD.BCu.velEject"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "50"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "vbs_Pd_ParameterChanged",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_6",
+      "x": 536,
+      "y": 336,
+      "w": 264,
+      "h": 32,
+      "text": {
+        "de": "Geschwindigkeit Einfahren",
+        "en": "Move in speed",
+        "es": "Velocidad de retracción"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_6",
+      "x": 912,
+      "y": 336,
+      "w": 56,
+      "h": 32,
+      "text": {
+        "de": "mm/s",
+        "en": "mm/s",
+        "es": "mm/s"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA_ST_6",
+      "x": 808,
+      "y": 336,
+      "w": 96,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "hmi.DD.BCu.velRetract"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "60"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "vbs_Pd_ParameterChanged",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_7",
+      "x": 536,
+      "y": 464,
+      "w": 264,
+      "h": 32,
+      "text": {
+        "de": "Auswerferzeit",
+        "en": "Ejector time",
+        "es": "Tiempo del expulsor"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_7",
+      "x": 1080,
+      "y": 464,
+      "w": 56,
+      "h": 32,
+      "text": {
+        "de": "sek",
+        "en": "sec",
+        "es": "sec"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA_ST_7",
+      "x": 976,
+      "y": 464,
+      "w": 96,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 8,
+        "pattern": "999999.9"
+      },
+      "tags": {
+        "ProcessValue": "hmi.DD.BCu.waitTime"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "70"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "vbs_Pd_ParameterChanged",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_22",
+      "x": 1640,
+      "y": 248,
+      "w": 24,
+      "h": 16
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_24",
+      "x": 1776,
+      "y": 136,
+      "w": 24,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_25",
+      "x": 1488,
+      "y": 264,
+      "w": 24,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_26",
+      "x": 1256,
+      "y": 264,
+      "w": 24,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_27",
+      "x": 1280,
+      "y": 160,
+      "w": 48,
+      "h": 104
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_28",
+      "x": 1328,
+      "y": 136,
+      "w": 24,
+      "h": 24
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_29",
+      "x": 1352,
+      "y": 136,
+      "w": 40,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_30",
+      "x": 1392,
+      "y": 136,
+      "w": 72,
+      "h": 112
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_31",
+      "x": 1464,
+      "y": 248,
+      "w": 24,
+      "h": 16
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_8",
+      "x": 1320,
+      "y": 248,
+      "w": 104,
+      "h": 24,
+      "text": {
+        "de": "Auswerfer",
+        "en": "Ejector",
+        "es": "Expulsor"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_9",
+      "x": 1624,
+      "y": 128,
+      "w": 104,
+      "h": 40,
+      "text": {
+        "de": "Polster",
+        "en": "Cush.",
+        "es": "Cojín"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_9",
+      "x": 536,
+      "y": 376,
+      "w": 392,
+      "h": 32,
+      "text": {
+        "de": "Tischkissenkraft Auswerfen",
+        "en": "Bed cush force eject",
+        "es": "Fuerza de expulsión del cojín de embutición"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_11",
+      "x": 1080,
+      "y": 376,
+      "w": 56,
+      "h": 32,
+      "text": {
+        "de": "kN",
+        "en": "kN",
+        "es": "kN"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA_ST_9",
+      "x": 976,
+      "y": 376,
+      "w": 96,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "hmi.DD.BCu.forceEject"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "62"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "vbs_Pd_ParameterChanged",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Rectangle",
+      "name": "Rechteck_5",
+      "x": 1696,
+      "y": 544,
+      "w": 40,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_8",
+      "x": 1584,
+      "y": 794,
+      "w": 276,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_7",
+      "x": 1584,
+      "y": 769,
+      "w": 276,
+      "h": 25,
+      "text": {
+        "de": "Online - Offline",
+        "en": "Online - Offline",
+        "es": "Online - Offline"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_1",
+      "x": 136,
+      "y": 208,
+      "w": 312,
+      "h": 30,
+      "text": {
+        "de": "Auswerfen",
+        "en": "Ejecting",
+        "es": "Expulsor"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_1020_1",
+      "x": 1344,
+      "y": 9,
+      "w": 368,
+      "h": 42
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_15",
+      "x": 536,
+      "y": 752,
+      "w": 656,
+      "h": 24,
+      "text": {
+        "de": "Tischkissenkraft [kN]",
+        "en": "cushion force [kN]",
+        "es": "Fuerza de cojín de embutición [kN]"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_8",
+      "x": 536,
+      "y": 672,
+      "w": 656,
+      "h": 24,
+      "text": {
+        "de": "Tischkissenkraftbewertung [%]",
+        "en": "cushion selction [%]",
+        "es": "Ajuste de Fuerza de cojín de embutición [%]"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "OBJECT_1_1100",
+      "x": 808,
+      "y": 72,
+      "w": 88,
+      "h": 32,
+      "text": {
+        "de": "Geschw.:",
+        "en": "Speed:",
+        "es": "Veloc."
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "OBJECT_3_1100",
+      "x": 536,
+      "y": 72,
+      "w": 256,
+      "h": 32,
+      "text": {
+        "de": "Bezeichnung:",
+        "en": "Description",
+        "es": "Denominación"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "OBJECT_4_1100",
+      "x": 1072,
+      "y": 72,
+      "w": 64,
+      "h": 32,
+      "text": {
+        "de": "Einheit:",
+        "en": "Unit",
+        "es": "Unidad"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "OBJECT_1_1",
+      "x": 968,
+      "y": 72,
+      "w": 88,
+      "h": 32,
+      "text": {
+        "de": "Position:",
+        "en": "Position:",
+        "es": "Posición"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "OBJECT_4_1",
+      "x": 904,
+      "y": 72,
+      "w": 64,
+      "h": 32,
+      "text": {
+        "de": "Einheit:",
+        "en": "Unit",
+        "es": "Unidad"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Line",
+      "name": "Linie_12",
+      "x": 96,
+      "y": 307,
+      "w": 360,
+      "h": 0
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Line",
+      "name": "Linie_1",
+      "x": 96,
+      "y": 99,
+      "w": 360,
+      "h": 0
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Circle",
+      "name": "Kreis_1",
+      "x": 1560,
+      "y": 128,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Circle",
+      "name": "Kreis_7",
+      "x": 1730,
+      "y": 184,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Circle",
+      "name": "Kreis_9",
+      "x": 1768,
+      "y": 128,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Circle",
+      "name": "Kreis_3",
+      "x": 1656,
+      "y": 256,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_2",
+      "x": 528,
+      "y": 512,
+      "w": 600,
+      "h": 40
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Circle",
+      "name": "Kreis_2",
+      "x": 1344,
+      "y": 128,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Circle",
+      "name": "Kreis_4",
+      "x": 1480,
+      "y": 256,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Circle",
+      "name": "Kreis_5",
+      "x": 1272,
+      "y": 256,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_10",
+      "x": 1320,
+      "y": 248,
+      "w": 104,
+      "h": 24,
+      "text": {
+        "de": "Gegenziehen",
+        "en": "Tighten",
+        "es": "Contratracción"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Line",
+      "name": "Linie_4",
+      "x": 536,
+      "y": 100,
+      "w": 256,
+      "h": 0
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Line",
+      "name": "Linie_6",
+      "x": 816,
+      "y": 100,
+      "w": 80,
+      "h": 0
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Line",
+      "name": "Linie_9",
+      "x": 1072,
+      "y": 100,
+      "w": 64,
+      "h": 0
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Line",
+      "name": "Linie_2",
+      "x": 976,
+      "y": 100,
+      "w": 80,
+      "h": 0
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Line",
+      "name": "Linie_3",
+      "x": 912,
+      "y": 100,
+      "w": 56,
+      "h": 0
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Rectangle",
+      "name": "Rechteck_3",
+      "x": 1248,
+      "y": 112,
+      "w": 264,
+      "h": 168
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Rectangle",
+      "name": "Rechteck_4",
+      "x": 1536,
+      "y": 112,
+      "w": 264,
+      "h": 168
+    },
+    {
+      "layer": "Layer_15",
+      "kind": "FaceplateInstance",
+      "name": "Buttom3DNurGrafikFarbe_1",
+      "x": 1440,
+      "y": 12,
+      "w": 82,
+      "h": 35,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Buttom3DNurGrafikFarbe V 1.0.5",
+        "interface": {
+          "TagPLC": "hmi.Operate.ProdData.ButtonTakeOver"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "vbs_Pd_TakeOver",
+              "type": "VBScript"
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_15",
+      "kind": "FaceplateInstance",
+      "name": "Buttom3DNurGrafikFarbe_2",
+      "x": 1544,
+      "y": 12,
+      "w": 82,
+      "h": 35,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Buttom3DNurGrafikFarbe V 1.0.5",
+        "interface": {
+          "TagPLC": "hmi.Operate.ProdData.ButtonUndo"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "vbs_Pd_Undo",
+              "type": "VBScript"
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_15",
+      "kind": "IOField",
+      "name": "EA-Feld_4",
+      "x": 68,
+      "y": 28,
+      "w": 807,
+      "h": 20,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 98,
+        "pattern": "??????????????????????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "hmiProdDataOfflineRecordTextline"
+      },
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_16",
+      "kind": "Rectangle",
+      "name": "HideButtons_1020_1",
+      "x": 1427,
+      "y": 10,
+      "w": 210,
+      "h": 42
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "Rectangle",
+      "name": "Rechteck_6",
+      "x": 1736,
+      "y": 584,
+      "w": 112,
+      "h": 56
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_4",
+      "x": 544,
+      "y": 416,
+      "w": 339,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "1041"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Vorlage_Schaltfläche_1020_5",
+      "x": 1584,
+      "y": 768,
+      "w": 280,
+      "h": 80,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "1910_Record_MessageBoxNote",
+                "X coordinate": "533",
+                "Y coordinate": "284",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_10",
+      "x": 536,
+      "y": 680,
+      "w": 512,
+      "h": 80,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "DecreaseTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PARAM.BCu.ForceRatingZyl_1",
+                "Value": "1"
+              }
+            },
+            {
+              "fn": "vbs_ForceRating",
+              "type": "VBScript",
+              "params": {
+                "Axis": "BCu",
+                "Numbers": "8"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Press",
+          "calls": [
+            {
+              "fn": "SetBitWhileKeyPressed",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.fctFromVisu.Kraftbewertung",
+                "Bit": "0"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_9",
+      "x": 1048,
+      "y": 680,
+      "w": 504,
+      "h": 80,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "IncreaseTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PARAM.BCu.ForceRatingZyl_1",
+                "Value": "1"
+              }
+            },
+            {
+              "fn": "vbs_ForceRating",
+              "type": "VBScript",
+              "params": {
+                "Axis": "BCu",
+                "Numbers": "8"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Press",
+          "calls": [
+            {
+              "fn": "SetBitWhileKeyPressed",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.fctFromVisu.Kraftbewertung",
+                "Bit": "0"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Schaltflächen Global",
+      "kind": "Button",
+      "name": "Schaltfläche_1",
+      "x": 80,
+      "y": 456,
+      "w": 1768,
+      "h": 191,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "UA_LevelRequired",
+                "Value": "3"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Userlevel",
+                "X coordinate": "652",
+                "Y coordinate": "264",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Schaltflächen Global",
+      "kind": "Button",
+      "name": "Vorlage_Schaltfläche_5_1040",
+      "x": 507,
+      "y": 408,
+      "w": 303,
+      "h": 48,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "1910_Record_MessageBoxNote",
+                "X coordinate": "533",
+                "Y coordinate": "284",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Schaltflächen Global",
+      "kind": "Button",
+      "name": "Schaltfläche_2",
+      "x": 80,
+      "y": 64,
+      "w": 1768,
+      "h": 343,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "UA_LevelRequired",
+                "Value": "3"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Userlevel",
+                "X coordinate": "652",
+                "Y coordinate": "264",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "source": "2332 Synoptik DieClamp Man.xml",
+  "screen": {
+    "name": "2332 Synoptik DieClamp Man",
+    "type": "Screen",
+    "number": 2332,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 1
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 4
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 10
+    },
+    {
+      "name": "Layer_29",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_3",
+      "x": 112,
+      "y": 80,
+      "w": 0,
+      "h": 48
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_14",
+      "x": 112,
+      "y": 109,
+      "w": 0,
+      "h": 675
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_52",
+      "x": 112,
+      "y": 603,
+      "w": 319,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_1",
+      "x": 431,
+      "y": 603,
+      "w": 0,
+      "h": 175
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_Endpunkt_2",
+      "x": 80,
+      "y": 760,
+      "w": 284,
+      "h": 39,
+      "text": {
+        "de": "spanner lösen",
+        "en": "clamps unclamp",
+        "es": "Liberando"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig_Endpunkt V 0.0.7",
+        "interface": {
+          "Zustand_NIO_IO": "Clamp.En.UpperDieUnclampMan",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Freigabe Stößel-",
+          "Text_Zeile_2": "spanner lösen",
+          "WithLink": "HMI_True",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": [
+            {
+              "fn": "ActivatePreviousScreen",
+              "type": "SystemFunction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_1",
+      "x": 80,
+      "y": 160,
+      "w": 294,
+      "h": 39,
+      "text": {
+        "de": "Pumpe",
+        "en": "pump",
+        "es": "ok"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Clamp.En.PumpOnGen",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Freigabe von",
+          "Text_Zeile_2": "Pumpe",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_3",
+      "x": 80,
+      "y": 64,
+      "w": 294,
+      "h": 39,
+      "text": {
+        "de": "Einrichten / WKZW",
+        "en": "setup or die change",
+        "es": "Ajuste"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Gen.OpMode.ManOrDieChange",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Betriebart",
+          "Text_Zeile_2": "Einrichten / WKZW",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_4",
+      "x": 80,
+      "y": 208,
+      "w": 294,
+      "h": 39,
+      "text": {
+        "de": "ok",
+        "en": "ok",
+        "es": "ok"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "SPlc.EStop.allOk",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Not-Halt",
+          "Text_Zeile_2": "ok",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_12",
+      "x": 80,
+      "y": 256,
+      "w": 294,
+      "h": 39,
+      "text": {
+        "de": "ist angefahren",
+        "en": "reached",
+        "es": "de herramienta"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Slide.Cams.posDieChange",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Werkzeugwechselposition",
+          "Text_Zeile_2": "ist angefahren",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_2",
+      "x": 80,
+      "y": 304,
+      "w": 294,
+      "h": 39,
+      "text": {
+        "de": "betriebsbereit",
+        "en": "ready",
+        "es": "Listo para operacion"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Dsa.readyForOp",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Einbauraumverstellung",
+          "Text_Zeile_2": "betriebsbereit",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_Endpunkt_1",
+      "x": 400,
+      "y": 760,
+      "w": 284,
+      "h": 39,
+      "text": {
+        "de": "spanner spannen",
+        "en": "clamps clamp",
+        "es": "Sujetando"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig_Endpunkt V 0.0.7",
+        "interface": {
+          "Zustand_NIO_IO": "Clamp.En.UpperDieClampMan",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Freigabe Stößel-",
+          "Text_Zeile_2": "spanner spannen",
+          "WithLink": "HMI_True",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": [
+            {
+              "fn": "ActivatePreviousScreen",
+              "type": "SystemFunction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_7",
+      "x": 80,
+      "y": 352,
+      "w": 374,
+      "h": 39,
+      "text": {
+        "de": "entsichert",
+        "en": "unlocked",
+        "es": "liberar"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Lock.readyForOp",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Stössel",
+          "Text_Zeile_2": "entsichert",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_5",
+      "x": 80,
+      "y": 400,
+      "w": 374,
+      "h": 39,
+      "text": {
+        "de": "auf Werkzeug auf",
+        "en": "on the die",
+        "es": "on the die"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Slide.Cams.ringDecomp",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Stössel sitzt",
+          "Text_Zeile_2": "auf Werkzeug auf",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_6",
+      "x": 80,
+      "y": 112,
+      "w": 294,
+      "h": 39,
+      "text": {
+        "de": "ok",
+        "en": "ok",
+        "es": "ok"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "DieFct.Syn.DieCodeOk",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Werkzeugkodierung",
+          "Text_Zeile_2": "ok",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_29",
+      "kind": "FaceplateInstance",
+      "name": "FadeOut1280x800_1",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 629,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOut1280x800 V 0.0.7",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    }
+  ]
+}

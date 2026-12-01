@@ -1,0 +1,1760 @@
+{
+  "source": "3190 Diag State Common.xml",
+  "screen": {
+    "name": "3190 Diag State Common",
+    "type": "Screen",
+    "number": 3190,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 1
+  },
+  "layers": [
+    {
+      "name": "Hintergrund",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 21
+    },
+    {
+      "name": "Text",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 71
+    },
+    {
+      "name": "Grafikanzeigen",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 10
+    },
+    {
+      "name": "Antrieb_Grau",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Antrieb_Grün",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Antrieb_Rot_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 2
+    },
+    {
+      "name": "Antreib_Rot_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Antreib Rot_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    }
+  ],
+  "items": [
+    {
+      "layer": "Hintergrund",
+      "kind": "Rectangle",
+      "name": "Rechteck_44",
+      "x": 1512,
+      "y": 80,
+      "w": 280,
+      "h": 201
+    },
+    {
+      "layer": "Hintergrund",
+      "kind": "Rectangle",
+      "name": "Rechteck_56",
+      "x": 1511,
+      "y": 296,
+      "w": 280,
+      "h": 193
+    },
+    {
+      "layer": "Hintergrund",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 363,
+      "y": 80,
+      "w": 270,
+      "h": 140
+    },
+    {
+      "layer": "Hintergrund",
+      "kind": "Rectangle",
+      "name": "Rechteck_2",
+      "x": 631,
+      "y": 80,
+      "w": 270,
+      "h": 140
+    },
+    {
+      "layer": "Hintergrund",
+      "kind": "Rectangle",
+      "name": "Rechteck_5",
+      "x": 96,
+      "y": 352,
+      "w": 506,
+      "h": 264
+    },
+    {
+      "layer": "Hintergrund",
+      "kind": "Rectangle",
+      "name": "Rechteck_3",
+      "x": 424,
+      "y": 408,
+      "w": 160,
+      "h": 160
+    },
+    {
+      "layer": "Hintergrund",
+      "kind": "Rectangle",
+      "name": "Rechteck_20",
+      "x": 489,
+      "y": 520,
+      "w": 30,
+      "h": 48
+    },
+    {
+      "layer": "Hintergrund",
+      "kind": "Line",
+      "name": "Linie_1",
+      "x": 504,
+      "y": 408,
+      "w": 0,
+      "h": 160
+    },
+    {
+      "layer": "Hintergrund",
+      "kind": "Polygon",
+      "name": "Polygon_5",
+      "x": 431,
+      "y": 448,
+      "w": 24,
+      "h": 72
+    },
+    {
+      "layer": "Hintergrund",
+      "kind": "Polygon",
+      "name": "Polygon_6",
+      "x": 553,
+      "y": 448,
+      "w": 24,
+      "h": 72
+    },
+    {
+      "layer": "Hintergrund",
+      "kind": "Rectangle",
+      "name": "Rechteck_14",
+      "x": 424,
+      "y": 447,
+      "w": 8,
+      "h": 74
+    },
+    {
+      "layer": "Hintergrund",
+      "kind": "Rectangle",
+      "name": "Rechteck_15",
+      "x": 575,
+      "y": 447,
+      "w": 8,
+      "h": 74
+    },
+    {
+      "layer": "Hintergrund",
+      "kind": "Rectangle",
+      "name": "Rechteck_16",
+      "x": 424,
+      "y": 408,
+      "w": 15,
+      "h": 48
+    },
+    {
+      "layer": "Hintergrund",
+      "kind": "Rectangle",
+      "name": "Rechteck_17",
+      "x": 569,
+      "y": 408,
+      "w": 15,
+      "h": 48
+    },
+    {
+      "layer": "Hintergrund",
+      "kind": "Rectangle",
+      "name": "Rechteck_18",
+      "x": 424,
+      "y": 520,
+      "w": 31,
+      "h": 48
+    },
+    {
+      "layer": "Hintergrund",
+      "kind": "Rectangle",
+      "name": "Rechteck_19",
+      "x": 553,
+      "y": 520,
+      "w": 31,
+      "h": 48
+    },
+    {
+      "layer": "Hintergrund",
+      "kind": "Rectangle",
+      "name": "Rechteck_39",
+      "x": 856,
+      "y": 352,
+      "w": 430,
+      "h": 264
+    },
+    {
+      "layer": "Hintergrund",
+      "kind": "Rectangle",
+      "name": "Rechteck_40",
+      "x": 600,
+      "y": 352,
+      "w": 258,
+      "h": 264
+    },
+    {
+      "layer": "Hintergrund",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_41",
+      "x": 352,
+      "y": 568,
+      "w": 42,
+      "h": 27,
+      "mode": "Output",
+      "pictureList": "Status_Ventil",
+      "tags": {
+        "ProcessValue": "hmi.State.LockSitema.Valve_1"
+      }
+    },
+    {
+      "layer": "Hintergrund",
+      "kind": "Rectangle",
+      "name": "Rechteck_6",
+      "x": 899,
+      "y": 80,
+      "w": 270,
+      "h": 140
+    },
+    {
+      "layer": "Hintergrund",
+      "kind": "Rectangle",
+      "name": "Rechteck_7",
+      "x": 96,
+      "y": 80,
+      "w": 270,
+      "h": 140
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_77",
+      "x": 1544,
+      "y": 120,
+      "w": 214,
+      "h": 24,
+      "text": {
+        "de": "Ölstand zu hoch",
+        "en": "Oillevel too high",
+        "es": "Nivel aceite alto"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_79",
+      "x": 1520,
+      "y": 88,
+      "w": 224,
+      "h": 24,
+      "text": {
+        "de": "Ölstand",
+        "en": "Oil niveau",
+        "es": "Nivel de aceite"
+      },
+      "font": {
+        "size": 21,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_80",
+      "x": 1544,
+      "y": 224,
+      "w": 218,
+      "h": 24,
+      "text": {
+        "de": "Ölstand zu niedrig",
+        "en": "Oillevel too low",
+        "es": "Nivel aceite bajo"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_82",
+      "x": 1544,
+      "y": 138,
+      "w": 118,
+      "h": 24,
+      "text": {
+        "de": "=00-B12",
+        "en": "=00-B12",
+        "es": "=00-B12"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_83",
+      "x": 1544,
+      "y": 186,
+      "w": 118,
+      "h": 24,
+      "text": {
+        "de": "=00-B13",
+        "en": "=00-B13",
+        "es": "=00-B13"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_84",
+      "x": 1544,
+      "y": 242,
+      "w": 118,
+      "h": 24,
+      "text": {
+        "de": "=00-B14",
+        "en": "=00-B14",
+        "es": "=00-B14"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_85",
+      "x": 1544,
+      "y": 168,
+      "w": 210,
+      "h": 24,
+      "text": {
+        "de": "Öl nachfüllen",
+        "en": "Refill Oil",
+        "es": "Rellenar con aceite"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_144",
+      "x": 1519,
+      "y": 304,
+      "w": 244,
+      "h": 24,
+      "text": {
+        "de": "Rückölstand",
+        "en": "Level leakage oil",
+        "es": "Nivel aceite de retorno"
+      },
+      "font": {
+        "size": 21,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_146",
+      "x": 1543,
+      "y": 336,
+      "w": 215,
+      "h": 24,
+      "text": {
+        "de": "Zu hoch",
+        "en": "too high",
+        "es": "demasiado alto"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_147",
+      "x": 1543,
+      "y": 384,
+      "w": 226,
+      "h": 24,
+      "text": {
+        "de": "Pumpe Ein / Filterung",
+        "en": "Pumps on / filterering",
+        "es": "Bomba en / filtración"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_148",
+      "x": 1543,
+      "y": 440,
+      "w": 214,
+      "h": 24,
+      "text": {
+        "de": "Pumpe Aus",
+        "en": "Pumps off",
+        "es": "Bomba de"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_5",
+      "x": 370,
+      "y": 128,
+      "w": 206,
+      "h": 24,
+      "text": {
+        "de": "Motor Ein",
+        "en": "Motor on",
+        "es": "Encender el motor"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_9",
+      "x": 417,
+      "y": 168,
+      "w": 157,
+      "h": 24,
+      "text": {
+        "de": "Motor läuft",
+        "en": "Motor running",
+        "es": "Motor en marcha"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_5",
+      "x": 587,
+      "y": 128,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "hmi.State.MotorPump[1].PumpsStart"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_8",
+      "x": 587,
+      "y": 168,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "hmi.State.MotorPump[1].MotorRunning"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_10",
+      "x": 373,
+      "y": 88,
+      "w": 200,
+      "h": 24,
+      "text": {
+        "de": "Hauptantrieb 1",
+        "en": "Main drive 1",
+        "es": "Motor principal 1"
+      },
+      "font": {
+        "size": 21,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_12",
+      "x": 640,
+      "y": 128,
+      "w": 206,
+      "h": 24,
+      "text": {
+        "de": "Motor Ein",
+        "en": "Motor on",
+        "es": "Encender el motor"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_15",
+      "x": 664,
+      "y": 168,
+      "w": 178,
+      "h": 24,
+      "text": {
+        "de": "Motor läuft",
+        "en": "Motor running",
+        "es": "Motor en marcha"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_10",
+      "x": 855,
+      "y": 128,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "hmi.State.MotorPump[2].PumpsStart"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_13",
+      "x": 855,
+      "y": 168,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "hmi.State.MotorPump[2].MotorRunning"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_16",
+      "x": 640,
+      "y": 88,
+      "w": 200,
+      "h": 24,
+      "text": {
+        "de": "Hauptantrieb 2",
+        "en": "Main drive 2",
+        "es": "Motor principal 2"
+      },
+      "font": {
+        "size": 21,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_17",
+      "x": 555,
+      "y": 88,
+      "w": 74,
+      "h": 24,
+      "text": {
+        "de": "=01-M1/1",
+        "en": "=01-M1/1",
+        "es": "=01-M1/1"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_23",
+      "x": 822,
+      "y": 90,
+      "w": 75,
+      "h": 24,
+      "text": {
+        "de": "=01-M1/2",
+        "en": "=01-M1/2",
+        "es": "=01-M1/2"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_32",
+      "x": 104,
+      "y": 360,
+      "w": 200,
+      "h": 24,
+      "text": {
+        "de": "Stößel Verriegelung",
+        "en": "Slide secure",
+        "es": "Corredera Bloqueado"
+      },
+      "font": {
+        "size": 21,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_30",
+      "x": 136,
+      "y": 472,
+      "w": 192,
+      "h": 24,
+      "text": {
+        "de": "Druck entriegelt",
+        "en": "Pressure unsecured",
+        "es": "Presión desbloqueada"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_18",
+      "x": 112,
+      "y": 472,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "hmi.State.LockSitema.Head_1.Pressure"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_31",
+      "x": 136,
+      "y": 504,
+      "w": 192,
+      "h": 24,
+      "text": {
+        "de": "Gesichert",
+        "en": "Secured",
+        "es": "asegurado"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_19",
+      "x": 112,
+      "y": 504,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "hmi.State.LockSitema.Head_1.posLock"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_33",
+      "x": 136,
+      "y": 536,
+      "w": 192,
+      "h": 24,
+      "text": {
+        "de": "Entsichert",
+        "en": "Unsecured",
+        "es": "Unsecured"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_20",
+      "x": 112,
+      "y": 536,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "hmi.State.LockSitema.Head_1.posUnlock"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_34",
+      "x": 264,
+      "y": 472,
+      "w": 128,
+      "h": 24,
+      "text": {
+        "de": "=10-F72",
+        "en": "=10-F72",
+        "es": "=10-F72"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_35",
+      "x": 264,
+      "y": 504,
+      "w": 128,
+      "h": 24,
+      "text": {
+        "de": "=10+-B263",
+        "en": "=10+-B263",
+        "es": "=10+-B263"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_36",
+      "x": 264,
+      "y": 536,
+      "w": 128,
+      "h": 24,
+      "text": {
+        "de": "=10+-B262",
+        "en": "=10+-B262",
+        "es": "=10+-B262"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_37",
+      "x": 184,
+      "y": 408,
+      "w": 168,
+      "h": 24,
+      "text": {
+        "de": "Befehl Sichern",
+        "en": "Request to lock",
+        "es": "Aseguar"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_21",
+      "x": 360,
+      "y": 408,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "hmi.State.LockSitema.CommandLock"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_38",
+      "x": 184,
+      "y": 440,
+      "w": 168,
+      "h": 24,
+      "text": {
+        "de": "Befehl Entsichern",
+        "en": "Request to unlock",
+        "es": "Liberar"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_22",
+      "x": 360,
+      "y": 440,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "hmi.State.LockSitema.CommandUnlock"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "Rectangle",
+      "name": "Rechteck_12",
+      "x": 460,
+      "y": 504,
+      "w": 24,
+      "h": 40
+    },
+    {
+      "layer": "Text",
+      "kind": "Rectangle",
+      "name": "Rechteck_13",
+      "x": 524,
+      "y": 504,
+      "w": 24,
+      "h": 40
+    },
+    {
+      "layer": "Text",
+      "kind": "Polygon",
+      "name": "Polygon_2",
+      "x": 439,
+      "y": 432,
+      "w": 56,
+      "h": 72
+    },
+    {
+      "layer": "Text",
+      "kind": "Polygon",
+      "name": "Polygon_3",
+      "x": 513,
+      "y": 432,
+      "w": 56,
+      "h": 72
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_73",
+      "x": 896,
+      "y": 422,
+      "w": 382,
+      "h": 31,
+      "text": {
+        "de": "Verteiler Stößelführung",
+        "en": "Distributor slide",
+        "es": "Distribuidor de corredera"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_39",
+      "x": 872,
+      "y": 424,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "hmi.State.Lub.SwitchSlide"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_74",
+      "x": 872,
+      "y": 360,
+      "w": 200,
+      "h": 24,
+      "text": {
+        "de": "Schmierung",
+        "en": "Lubrication",
+        "es": "Lubricación"
+      },
+      "font": {
+        "size": 21,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_67",
+      "x": 896,
+      "y": 443,
+      "w": 128,
+      "h": 29,
+      "text": {
+        "de": "=26-B251",
+        "en": "=26-B251",
+        "es": "=26-B251"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_35",
+      "x": 872,
+      "y": 488,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "hmi.State.Lub.SwitchDsa"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_70",
+      "x": 896,
+      "y": 509,
+      "w": 128,
+      "h": 27,
+      "text": {
+        "de": "=26-B253",
+        "en": "=26-B253",
+        "es": "=26-B253"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_71",
+      "x": 896,
+      "y": 486,
+      "w": 384,
+      "h": 32,
+      "text": {
+        "de": "Verteiler Stößelhubbegrenzung",
+        "en": "Distributor stroke limitation",
+        "es": "Distribuidor limitador de carrera de corredera"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 608,
+      "y": 360,
+      "w": 230,
+      "h": 24,
+      "text": {
+        "de": "Stößelhubbegrenzung",
+        "en": "Stroke limitation",
+        "es": "Limitador de carrera"
+      },
+      "font": {
+        "size": 21,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_3",
+      "x": 608,
+      "y": 382,
+      "w": 235,
+      "h": 24,
+      "text": {
+        "de": "Wellenbruchsicherung",
+        "en": "die shaft monitoring",
+        "es": "Rotura de árbol"
+      },
+      "font": {
+        "size": 21,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_36",
+      "x": 616,
+      "y": 424,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "Dsa.InOut.IX_ShaftBreak[1]"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_75",
+      "x": 648,
+      "y": 424,
+      "w": 128,
+      "h": 24,
+      "text": {
+        "de": "=16-B271/1",
+        "en": "=16-B271/1",
+        "es": "=16-B271/1"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_37",
+      "x": 616,
+      "y": 456,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "Dsa.InOut.IX_ShaftBreak[2]"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_72",
+      "x": 648,
+      "y": 456,
+      "w": 128,
+      "h": 24,
+      "text": {
+        "de": "=16-B271/2",
+        "en": "=16-B271/2",
+        "es": "=16-B271/2"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_78",
+      "x": 272,
+      "y": 592,
+      "w": 128,
+      "h": 24,
+      "text": {
+        "de": "=10-Y11",
+        "en": "=10-Y11",
+        "es": "=10-Y11"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_81",
+      "x": 113,
+      "y": 568,
+      "w": 231,
+      "h": 24,
+      "text": {
+        "de": "Ventil Entsichern",
+        "en": "Valve to unsecure",
+        "es": "Válvula para desbloquear"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_2",
+      "x": 908,
+      "y": 128,
+      "w": 206,
+      "h": 24,
+      "text": {
+        "de": "Motor Ein",
+        "en": "Motor on",
+        "es": "Encender el motor"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_4",
+      "x": 932,
+      "y": 168,
+      "w": 178,
+      "h": 24,
+      "text": {
+        "de": "Motor läuft",
+        "en": "Motor running",
+        "es": "Motor en marcha"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_1",
+      "x": 1123,
+      "y": 128,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "hmi.State.MotorPump[3].PumpsStart"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_2",
+      "x": 1123,
+      "y": 168,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "hmi.State.MotorPump[3].MotorRunning"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_6",
+      "x": 908,
+      "y": 88,
+      "w": 200,
+      "h": 24,
+      "text": {
+        "de": "Hauptantrieb 3",
+        "en": "Main drive 3",
+        "es": "Motor principal 3"
+      },
+      "font": {
+        "size": 21,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_7",
+      "x": 1082,
+      "y": 90,
+      "w": 83,
+      "h": 24,
+      "text": {
+        "de": "=01-M1/3",
+        "en": "=01-M1/3",
+        "es": "=01-M1/3"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_8",
+      "x": 1544,
+      "y": 354,
+      "w": 118,
+      "h": 24,
+      "text": {
+        "de": "=00-B1",
+        "en": "=00-B1",
+        "es": "=00-B1"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_11",
+      "x": 1544,
+      "y": 402,
+      "w": 118,
+      "h": 24,
+      "text": {
+        "de": "=00-B2",
+        "en": "=00-B2",
+        "es": "=00-B2"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_13",
+      "x": 1544,
+      "y": 458,
+      "w": 118,
+      "h": 24,
+      "text": {
+        "de": "=00-B3",
+        "en": "=00-B3",
+        "es": "=00-B3"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_14",
+      "x": 103,
+      "y": 128,
+      "w": 206,
+      "h": 24,
+      "text": {
+        "de": "Motor Ein",
+        "en": "Motor on",
+        "es": "Encender el motor"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_18",
+      "x": 150,
+      "y": 168,
+      "w": 157,
+      "h": 24,
+      "text": {
+        "de": "Motor läuft",
+        "en": "Motor running",
+        "es": "Motor en marcha"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_3",
+      "x": 320,
+      "y": 128,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "hmi.State.Motor.CtrlPressure.PumpsStart"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_4",
+      "x": 320,
+      "y": 168,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "hmi.State.Motor.CtrlPressure.MotorRunning"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_19",
+      "x": 105,
+      "y": 88,
+      "w": 209,
+      "h": 24,
+      "text": {
+        "de": "Steuerdruckantrieb",
+        "en": "Control pressure pump",
+        "es": "Bomba control presion"
+      },
+      "font": {
+        "size": 21,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Text",
+      "kind": "TextField",
+      "name": "Textfeld_20",
+      "x": 289,
+      "y": 88,
+      "w": 73,
+      "h": 24,
+      "text": {
+        "de": "=00-M11",
+        "en": "=00-M11",
+        "es": "=00-M11"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Grafikanzeigen",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_43",
+      "x": 1520,
+      "y": 120,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusGreenRed",
+      "tags": {
+        "ProcessValue": "hmi.State.Hyd.OilLevelMax"
+      }
+    },
+    {
+      "layer": "Grafikanzeigen",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_45",
+      "x": 1520,
+      "y": 168,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "hmi.State.Hyd.OilLevelWarningMin"
+      }
+    },
+    {
+      "layer": "Grafikanzeigen",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_46",
+      "x": 1520,
+      "y": 224,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusGreenRed",
+      "tags": {
+        "ProcessValue": "hmi.State.Hyd.OilLevelMin"
+      }
+    },
+    {
+      "layer": "Grafikanzeigen",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_73",
+      "x": 1519,
+      "y": 336,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusRedGreen",
+      "tags": {
+        "ProcessValue": "hmi.State.Hyd.LeakOilLevelMax"
+      }
+    },
+    {
+      "layer": "Grafikanzeigen",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_74",
+      "x": 1519,
+      "y": 384,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "hmi.State.Hyd.LeakPumpOn"
+      }
+    },
+    {
+      "layer": "Grafikanzeigen",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_75",
+      "x": 1519,
+      "y": 440,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "hmi.State.Hyd.LeakOilPumpOff"
+      }
+    },
+    {
+      "layer": "Grafikanzeigen",
+      "kind": "Polygon",
+      "name": "Polygon_1_3190",
+      "x": 440,
+      "y": 448,
+      "w": 56,
+      "h": 72
+    },
+    {
+      "layer": "Grafikanzeigen",
+      "kind": "Polygon",
+      "name": "Polygon_4",
+      "x": 512,
+      "y": 448,
+      "w": 56,
+      "h": 72
+    },
+    {
+      "layer": "Grafikanzeigen",
+      "kind": "Rectangle",
+      "name": "Rechteck_11",
+      "x": 460,
+      "y": 520,
+      "w": 24,
+      "h": 24
+    },
+    {
+      "layer": "Grafikanzeigen",
+      "kind": "Rectangle",
+      "name": "Rechteck_9",
+      "x": 524,
+      "y": 520,
+      "w": 24,
+      "h": 24
+    },
+    {
+      "layer": "Antrieb_Rot_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_4",
+      "x": 456,
+      "y": 526,
+      "w": 32,
+      "h": 40
+    },
+    {
+      "layer": "Antrieb_Rot_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_10",
+      "x": 520,
+      "y": 526,
+      "w": 32,
+      "h": 40
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    }
+  ]
+}

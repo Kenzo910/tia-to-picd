@@ -1,0 +1,2020 @@
+{
+  "source": "PLC_Bus_Diagnostic.xml",
+  "screen": {
+    "name": "PLC_Bus_Diagnostic",
+    "type": "ScreenPopup",
+    "number": null,
+    "width": 1176,
+    "height": 600,
+    "activeLayer": 0
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 66
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 2
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 3
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 2
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 1
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_1",
+      "x": 24,
+      "y": 112,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "0",
+        "en": "0",
+        "es": "0"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[0]",
+          "Steckplatz": "0"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_2",
+      "x": 88,
+      "y": 112,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "1",
+        "en": "1",
+        "es": "1"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[1]",
+          "Steckplatz": "1"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_3",
+      "x": 136,
+      "y": 112,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "2",
+        "en": "2",
+        "es": "2"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[2]",
+          "Steckplatz": "2"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_4",
+      "x": 184,
+      "y": 112,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "3",
+        "en": "3",
+        "es": "3"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[3]",
+          "Steckplatz": "3"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_5",
+      "x": 232,
+      "y": 112,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "4",
+        "en": "4",
+        "es": "4"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[4]",
+          "Steckplatz": "4"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_6",
+      "x": 280,
+      "y": 112,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "5",
+        "en": "5",
+        "es": "5"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[5]",
+          "Steckplatz": "5"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_7",
+      "x": 328,
+      "y": 112,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "6",
+        "en": "6",
+        "es": "6"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[6]",
+          "Steckplatz": "6"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_8",
+      "x": 376,
+      "y": 112,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "7",
+        "en": "7",
+        "es": "7"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[7]",
+          "Steckplatz": "7"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_9",
+      "x": 424,
+      "y": 112,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "8",
+        "en": "8",
+        "es": "8"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[8]",
+          "Steckplatz": "8"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_10",
+      "x": 472,
+      "y": 112,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "9",
+        "en": "9",
+        "es": "9"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[9]",
+          "Steckplatz": "9"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_11",
+      "x": 568,
+      "y": 112,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "11",
+        "en": "11",
+        "es": "11"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[11]",
+          "Steckplatz": "11"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_12",
+      "x": 616,
+      "y": 112,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "12",
+        "en": "12",
+        "es": "12"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[12]",
+          "Steckplatz": "12"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_13",
+      "x": 664,
+      "y": 112,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "13",
+        "en": "13",
+        "es": "13"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[13]",
+          "Steckplatz": "13"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_14",
+      "x": 712,
+      "y": 112,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "14",
+        "en": "14",
+        "es": "14"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[14]",
+          "Steckplatz": "14"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_15",
+      "x": 760,
+      "y": 112,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "15",
+        "en": "15",
+        "es": "15"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[15]",
+          "Steckplatz": "15"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_16",
+      "x": 808,
+      "y": 112,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "16",
+        "en": "16",
+        "es": "16"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[16]",
+          "Steckplatz": "16"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_17",
+      "x": 856,
+      "y": 112,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "17",
+        "en": "17",
+        "es": "17"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[17]",
+          "Steckplatz": "17"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_18",
+      "x": 904,
+      "y": 112,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "18",
+        "en": "18",
+        "es": "18"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[18]",
+          "Steckplatz": "18"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_19",
+      "x": 952,
+      "y": 112,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "19",
+        "en": "19",
+        "es": "19"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[19]",
+          "Steckplatz": "19"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_20",
+      "x": 1000,
+      "y": 112,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "20",
+        "en": "20",
+        "es": "20"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[20]",
+          "Steckplatz": "20"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_21",
+      "x": 1048,
+      "y": 112,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "21",
+        "en": "21",
+        "es": "21"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[21]",
+          "Steckplatz": "21"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_22",
+      "x": 1096,
+      "y": 112,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "22",
+        "en": "22",
+        "es": "22"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[22]",
+          "Steckplatz": "22"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_23",
+      "x": 88,
+      "y": 256,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "23",
+        "en": "23",
+        "es": "23"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[23]",
+          "Steckplatz": "23"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_24",
+      "x": 136,
+      "y": 256,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "24",
+        "en": "24",
+        "es": "24"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[24]",
+          "Steckplatz": "24"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_25",
+      "x": 184,
+      "y": 256,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "25",
+        "en": "25",
+        "es": "25"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[25]",
+          "Steckplatz": "25"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_26",
+      "x": 232,
+      "y": 256,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "26",
+        "en": "26",
+        "es": "26"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[26]",
+          "Steckplatz": "26"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_27",
+      "x": 280,
+      "y": 256,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "27",
+        "en": "27",
+        "es": "27"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[27]",
+          "Steckplatz": "27"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_28",
+      "x": 328,
+      "y": 256,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "28",
+        "en": "28",
+        "es": "28"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[28]",
+          "Steckplatz": "28"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_29",
+      "x": 376,
+      "y": 256,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "29",
+        "en": "29",
+        "es": "29"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[29]",
+          "Steckplatz": "29"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_30",
+      "x": 424,
+      "y": 256,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "30",
+        "en": "30",
+        "es": "30"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[30]",
+          "Steckplatz": "30"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_31",
+      "x": 472,
+      "y": 256,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "31",
+        "en": "31",
+        "es": "31"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[31]",
+          "Steckplatz": "31"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_32",
+      "x": 520,
+      "y": 256,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "32",
+        "en": "32",
+        "es": "32"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[32]",
+          "Steckplatz": "32"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_33",
+      "x": 568,
+      "y": 256,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "33",
+        "en": "33",
+        "es": "33"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[33]",
+          "Steckplatz": "33"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_34",
+      "x": 616,
+      "y": 256,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "34",
+        "en": "34",
+        "es": "34"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[34]",
+          "Steckplatz": "34"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_35",
+      "x": 664,
+      "y": 256,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "35",
+        "en": "35",
+        "es": "35"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[35]",
+          "Steckplatz": "35"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_36",
+      "x": 712,
+      "y": 256,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "36",
+        "en": "36",
+        "es": "36"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[36]",
+          "Steckplatz": "36"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_37",
+      "x": 760,
+      "y": 256,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "37",
+        "en": "37",
+        "es": "37"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[34]",
+          "Steckplatz": "37"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_38",
+      "x": 808,
+      "y": 256,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "38",
+        "en": "38",
+        "es": "38"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[38]",
+          "Steckplatz": "38"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_39",
+      "x": 856,
+      "y": 256,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "39",
+        "en": "39",
+        "es": "39"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[39]",
+          "Steckplatz": "39"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_40",
+      "x": 904,
+      "y": 256,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "40",
+        "en": "40",
+        "es": "40"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[40]",
+          "Steckplatz": "40"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_41",
+      "x": 952,
+      "y": 256,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "41",
+        "en": "41",
+        "es": "41"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[41]",
+          "Steckplatz": "41"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_42",
+      "x": 1000,
+      "y": 256,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "42",
+        "en": "42",
+        "es": "42"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[42]",
+          "Steckplatz": "42"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_43",
+      "x": 1048,
+      "y": 256,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "43",
+        "en": "43",
+        "es": "43"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[43]",
+          "Steckplatz": "43"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_44",
+      "x": 1096,
+      "y": 256,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "44",
+        "en": "44",
+        "es": "44"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[44]",
+          "Steckplatz": "44"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_45",
+      "x": 88,
+      "y": 400,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "45",
+        "en": "45",
+        "es": "45"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[45]",
+          "Steckplatz": "45"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_46",
+      "x": 136,
+      "y": 400,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "46",
+        "en": "46",
+        "es": "46"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[46]",
+          "Steckplatz": "46"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_47",
+      "x": 184,
+      "y": 400,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "47",
+        "en": "47",
+        "es": "47"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[47]",
+          "Steckplatz": "47"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_48",
+      "x": 232,
+      "y": 400,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "48",
+        "en": "48",
+        "es": "48"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[48]",
+          "Steckplatz": "48"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_49",
+      "x": 280,
+      "y": 400,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "49",
+        "en": "49",
+        "es": "49"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[49]",
+          "Steckplatz": "49"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_50",
+      "x": 328,
+      "y": 400,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "50",
+        "en": "50",
+        "es": "50"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[50]",
+          "Steckplatz": "50"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_51",
+      "x": 376,
+      "y": 400,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "51",
+        "en": "51",
+        "es": "51"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[51]",
+          "Steckplatz": "51"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_52",
+      "x": 424,
+      "y": 400,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "52",
+        "en": "52",
+        "es": "52"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[52]",
+          "Steckplatz": "52"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_53",
+      "x": 472,
+      "y": 400,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "53",
+        "en": "53",
+        "es": "53"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[53]",
+          "Steckplatz": "53"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_54",
+      "x": 520,
+      "y": 400,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "54",
+        "en": "54",
+        "es": "54"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[54]",
+          "Steckplatz": "54"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_55",
+      "x": 568,
+      "y": 400,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "55",
+        "en": "55",
+        "es": "55"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[53]",
+          "Steckplatz": "55"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_56",
+      "x": 616,
+      "y": 400,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "56",
+        "en": "56",
+        "es": "56"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[56]",
+          "Steckplatz": "56"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_57",
+      "x": 664,
+      "y": 400,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "57",
+        "en": "57",
+        "es": "57"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[57]",
+          "Steckplatz": "57"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_58",
+      "x": 712,
+      "y": 400,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "58",
+        "en": "58",
+        "es": "58"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[58]",
+          "Steckplatz": "58"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_59",
+      "x": 760,
+      "y": 400,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "59",
+        "en": "59",
+        "es": "59"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[59]",
+          "Steckplatz": "59"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_60",
+      "x": 808,
+      "y": 400,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "60",
+        "en": "60",
+        "es": "60"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[60]",
+          "Steckplatz": "60"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_61",
+      "x": 856,
+      "y": 400,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "61",
+        "en": "61",
+        "es": "61"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[61]",
+          "Steckplatz": "61"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_62",
+      "x": 904,
+      "y": 400,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "62",
+        "en": "62",
+        "es": "62"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[62]",
+          "Steckplatz": "62"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_63",
+      "x": 952,
+      "y": 400,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "63",
+        "en": "63",
+        "es": "63"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[63]",
+          "Steckplatz": "63"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_64",
+      "x": 1048,
+      "y": 400,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "65",
+        "en": "65",
+        "es": "65"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[65]",
+          "Steckplatz": "65"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_126",
+      "x": 520,
+      "y": 112,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "10",
+        "en": "10",
+        "es": "10"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[10]",
+          "Steckplatz": "10"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Modul_127",
+      "x": 1000,
+      "y": 400,
+      "w": 48,
+      "h": 136,
+      "text": {
+        "de": "64",
+        "en": "64",
+        "es": "64"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Modul V 0.0.10",
+        "interface": {
+          "Modul": "Gen.hmiSysDiag.PN.Modul[64]",
+          "Steckplatz": "64"
+        }
+      },
+      "events": [
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Rectangle",
+      "name": "RechteckBedienen1",
+      "x": 0,
+      "y": 0,
+      "w": 1176,
+      "h": 600
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "TextField",
+      "name": "Textfeld_10",
+      "x": 0,
+      "y": 0,
+      "w": 1078,
+      "h": 30,
+      "text": {
+        "de": "Detailbusdiagnose Station",
+        "en": "Detailed bus diagnosis of station",
+        "es": "Estación de diagnóstico de bus, detalles"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 1076,
+      "y": 0,
+      "w": 100,
+      "h": 30,
+      "text": {
+        "de": "X",
+        "en": "X",
+        "es": "X"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_7",
+      "x": 9,
+      "y": 46,
+      "w": 126,
+      "h": 30,
+      "text": {
+        "de": "Hardware ID:",
+        "en": "Hardware ID:",
+        "es": "ID de hardware:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_1",
+      "x": 385,
+      "y": 46,
+      "w": 214,
+      "h": 30,
+      "text": {
+        "de": "Stationname:",
+        "en": "Station name:",
+        "es": "Nombre de estación:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_2",
+      "x": 24,
+      "y": 80,
+      "w": 142,
+      "h": 30,
+      "text": {
+        "de": "Steckplatz Nr.:",
+        "en": "Slot no:",
+        "es": "Ranura núm.:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "IOField",
+      "name": "A_ST_Geschw_5",
+      "x": 133,
+      "y": 46,
+      "w": 54,
+      "h": 30,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.hmiSysDiag.PN.selectedDevice.ID"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "IOField",
+      "name": "A_ST_Geschw_1",
+      "x": 613,
+      "y": 46,
+      "w": 454,
+      "h": 30,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Gen.hmiSysDiag.PN.selectedDevice.Name"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_28",
+      "x": 1076,
+      "y": 0,
+      "w": 100,
+      "h": 30,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    }
+  ]
+}

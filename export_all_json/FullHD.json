@@ -1,0 +1,1267 @@
+{
+  "source": "FullHD.xml",
+  "screen": {
+    "name": "FullHD",
+    "type": "ScreenTemplate",
+    "number": null,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 1
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 2
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 16
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 8
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 2
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 2
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 13
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 3
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicView",
+      "name": "Vorlage_Grafikanzeige_1",
+      "x": 0,
+      "y": 854,
+      "w": 1920,
+      "h": 66
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Polygon",
+      "name": "Polygon_1",
+      "x": 200,
+      "y": 0,
+      "w": 1520,
+      "h": 8
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Vorlage_Textfeld_2",
+      "x": 0,
+      "y": 135,
+      "w": 48,
+      "h": 288,
+      "text": {
+        "de": "Diagnose",
+        "en": "Diagnosis",
+        "es": "Diagnóstico"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Vorlage_Textfeld_3",
+      "x": 0,
+      "y": 439,
+      "w": 48,
+      "h": 288,
+      "text": {
+        "de": "Service",
+        "en": "Service",
+        "es": "Servicio"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Rectangle",
+      "name": "Vorlage_Rechteck_4",
+      "x": 0,
+      "y": 743,
+      "w": 48,
+      "h": 104
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Vorlage_Textfeld_6",
+      "x": 1872,
+      "y": 135,
+      "w": 48,
+      "h": 288,
+      "text": {
+        "de": "Produktdaten",
+        "en": "Product data",
+        "es": "Datos de producto"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Vorlage_Textfeld_7",
+      "x": 1872,
+      "y": 439,
+      "w": 48,
+      "h": 288,
+      "text": {
+        "de": "Maschinenbedienung",
+        "en": "Machine operation",
+        "es": "Operacion de Maquina"
+      },
+      "font": {
+        "size": 22,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Rectangle",
+      "name": "Vorlage_Rechteck_1",
+      "x": 1872,
+      "y": 743,
+      "w": 48,
+      "h": 104
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicView",
+      "name": "Template_Grafikanzeige_16",
+      "x": 7,
+      "y": 767,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicView",
+      "name": "Template_Grafikanzeige_18",
+      "x": 1879,
+      "y": 767,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicView",
+      "name": "Vorlage_Grafikanzeige_2",
+      "x": 8,
+      "y": 860,
+      "w": 52,
+      "h": 52
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicView",
+      "name": "picSchulerLogo",
+      "x": 1653,
+      "y": 868,
+      "w": 250,
+      "h": 40
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicView",
+      "name": "Vorlage_Grafikanzeige_5",
+      "x": 76,
+      "y": 860,
+      "w": 52,
+      "h": 52
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicView",
+      "name": "Vorlage_Grafikanzeige_3",
+      "x": 824,
+      "y": 869,
+      "w": 40,
+      "h": 40
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Vorlage_Textfeld_4",
+      "x": 872,
+      "y": 860,
+      "w": 131,
+      "h": 56,
+      "text": {
+        "de": "Fehlerquittieren",
+        "en": "Faultreset",
+        "es": "Confirmarerrores"
+      },
+      "font": {
+        "size": 21,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Vorlage_Textfeld_8",
+      "x": 178,
+      "y": 857,
+      "w": 200,
+      "h": 59,
+      "text": {
+        "de": "Achtung Gesamthub(Tippen) aktiv",
+        "en": "Unlimited stroke(inching) active",
+        "es": "Atencióncarrera total"
+      },
+      "font": {
+        "size": 21,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Vorlage_Grafisches EA-Feld_1",
+      "x": 410,
+      "y": 865,
+      "w": 77,
+      "h": 47,
+      "mode": "Output",
+      "pictureList": "Language",
+      "tags": {
+        "ProcessValue": "HMI_Language"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicView",
+      "name": "Vorlage_Grafikanzeige_10",
+      "x": 1033,
+      "y": 865,
+      "w": 96,
+      "h": 48
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "GraphicView",
+      "name": "Template_Grafikanzeige_17",
+      "x": 7,
+      "y": 767,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "GraphicView",
+      "name": "Template_Grafikanzeige_19",
+      "x": 1879,
+      "y": 767,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "GraphicView",
+      "name": "Vorlage_Grafikanzeige_4",
+      "x": 1320,
+      "y": 866,
+      "w": 40,
+      "h": 40
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "GraphicView",
+      "name": "Vorlage_Grafikanzeige_6",
+      "x": 1376,
+      "y": 866,
+      "w": 40,
+      "h": 40
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "GraphicView",
+      "name": "Vorlage_Grafikanzeige_7",
+      "x": 1208,
+      "y": 866,
+      "w": 40,
+      "h": 40
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "GraphicView",
+      "name": "Vorlage_Grafikanzeige_8",
+      "x": 1432,
+      "y": 866,
+      "w": 40,
+      "h": 40
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "GraphicView",
+      "name": "Vorlage_Grafikanzeige_9",
+      "x": 1488,
+      "y": 866,
+      "w": 40,
+      "h": 40
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "GraphicView",
+      "name": "Vorlage_Grafikanzeige_11",
+      "x": 1264,
+      "y": 866,
+      "w": 40,
+      "h": 40
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "TextField",
+      "name": "Template_Vorlage_Textfeld_10",
+      "x": 0,
+      "y": 799,
+      "w": 47,
+      "h": 26,
+      "text": {
+        "de": "Zurück",
+        "en": "Back",
+        "es": "Atrás"
+      },
+      "font": {
+        "size": 11,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "TextField",
+      "name": "Template_Vorlage_Textfeld_21",
+      "x": 1872,
+      "y": 799,
+      "w": 47,
+      "h": 26,
+      "text": {
+        "de": "Vor",
+        "en": "Forth",
+        "es": "Siguiente"
+      },
+      "font": {
+        "size": 11,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "Button",
+      "name": "Vorlage_Schaltfläche_16",
+      "x": 814,
+      "y": 859,
+      "w": 162,
+      "h": 56,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Press",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.fctFromVisu.General.VisuFaultReset"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Release",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.fctFromVisu.General.VisuFaultReset"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "Button",
+      "name": "Vorlage_Schaltfläche_15",
+      "x": 1854,
+      "y": 859,
+      "w": 50,
+      "h": 56,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Press",
+          "calls": [
+            {
+              "fn": "InvertBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "View_State"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "SchaltflaecheProduktdaten",
+      "x": 1872,
+      "y": 137,
+      "w": 48,
+      "h": 286,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "2_Pop-up-Slide-MaBedienen",
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "3_Pop-up-Slide-Diagnose",
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "4_Pop-up-Slide-Service",
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "1_Pop-up-Slide-Produktdaten",
+                "X coordinate": "737",
+                "Y coordinate": "176",
+                "Display mode": "1",
+                "Animation": "-1",
+                "Animation speed": "2"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "SchaltflaecheMaschinenbedienung",
+      "x": 1872,
+      "y": 442,
+      "w": 48,
+      "h": 284,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "1_Pop-up-Slide-Produktdaten",
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "3_Pop-up-Slide-Diagnose",
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "4_Pop-up-Slide-Service",
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "2_Pop-up-Slide-MaBedienen",
+                "X coordinate": "737",
+                "Y coordinate": "592",
+                "Display mode": "1",
+                "Animation": "-1",
+                "Animation speed": "2"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "SchaltflaecheDiagnose",
+      "x": 0,
+      "y": 139,
+      "w": 48,
+      "h": 285,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "1_Pop-up-Slide-Produktdaten",
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "2_Pop-up-Slide-MaBedienen",
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "4_Pop-up-Slide-Service",
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "3_Pop-up-Slide-Diagnose",
+                "X coordinate": "53",
+                "Y coordinate": "176",
+                "Display mode": "1",
+                "Animation": "-1",
+                "Animation speed": "2"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "SchaltflaecheService",
+      "x": 0,
+      "y": 439,
+      "w": 48,
+      "h": 287,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "1_Pop-up-Slide-Produktdaten",
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "2_Pop-up-Slide-MaBedienen",
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "3_Pop-up-Slide-Diagnose",
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "4_Pop-up-Slide-Service",
+                "X coordinate": "53",
+                "Y coordinate": "592",
+                "Display mode": "1",
+                "Animation": "-1",
+                "Animation speed": "2"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Template_Vorlage_Schaltfläche_5",
+      "x": 1873,
+      "y": 744,
+      "w": 47,
+      "h": 103,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "+",
+        "textoff_en": "+",
+        "textoff_es": "+",
+        "texton_de": "Text",
+        "texton_en": "text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "FB_Forward"
+              }
+            },
+            {
+              "fn": "vbs_Change",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 13,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Template_Vorlage_Schaltfläche_10",
+      "x": 0,
+      "y": 744,
+      "w": 47,
+      "h": 102,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "+",
+        "textoff_en": "+",
+        "textoff_es": "+",
+        "texton_de": "Text",
+        "texton_en": "text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "FB_Back"
+              }
+            },
+            {
+              "fn": "vbs_Change",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 13,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Vorlage_Schaltfläche_2",
+      "x": 8,
+      "y": 860,
+      "w": 52,
+      "h": 52,
+      "mode": "Invisible",
+      "text": {
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumberInfo"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Vorlage_Schaltfläche_7",
+      "x": 1872,
+      "y": 680,
+      "w": 48,
+      "h": 48,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "O",
+        "textoff_en": "Text",
+        "textoff_es": "O",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "vbs_Fastchange",
+              "type": "VBScript",
+              "params": {
+                "typ": "O",
+                "Direction": "b"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Vorlage_Schaltfläche_18",
+      "x": 389,
+      "y": 854,
+      "w": 115,
+      "h": 65,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Press",
+          "calls": [
+            {
+              "fn": "SetLanguage",
+              "type": "SystemFunction",
+              "params": {
+                "Language": "en-US"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Language",
+                "Value": "2"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Vorlage_Schaltfläche_20",
+      "x": 389,
+      "y": 854,
+      "w": 115,
+      "h": 65,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Press",
+          "calls": [
+            {
+              "fn": "SetLanguage",
+              "type": "SystemFunction",
+              "params": {
+                "Language": "es-MX"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Language",
+                "Value": "3"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Vorlage_Schaltfläche_14",
+      "x": 76,
+      "y": 860,
+      "w": 52,
+      "h": 52,
+      "mode": "Invisible",
+      "text": {
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "vbs_Hardcopy",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Vorlage_Schaltfläche_3",
+      "x": 1012,
+      "y": 857,
+      "w": 146,
+      "h": 60,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Press",
+          "calls": [
+            {
+              "fn": "OpenScreenKeyboard",
+              "type": "SystemFunction",
+              "params": {
+                "Display mode": "1"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Vorlage_Schaltfläche_6",
+      "x": 389,
+      "y": 854,
+      "w": 115,
+      "h": 65,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Press",
+          "calls": [
+            {
+              "fn": "SetLanguage",
+              "type": "SystemFunction",
+              "params": {
+                "Language": "de-DE"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Language",
+                "Value": "1"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_31",
+      "kind": "Button",
+      "name": "Vorlage_Schaltfläche_4",
+      "x": 1864,
+      "y": 16,
+      "w": 56,
+      "h": 840,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "1910_Record_MessageBoxNote",
+                "X coordinate": "533",
+                "Y coordinate": "284",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_31",
+      "kind": "Button",
+      "name": "Vorlage_Schaltfläche_5",
+      "x": 0,
+      "y": 80,
+      "w": 56,
+      "h": 840,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "1910_Record_MessageBoxNote",
+                "X coordinate": "533",
+                "Y coordinate": "284",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_31",
+      "kind": "Button",
+      "name": "Vorlage_Schaltfläche_1",
+      "x": 196,
+      "y": 856,
+      "w": 164,
+      "h": 64,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "1910_Record_MessageBoxNote",
+                "X coordinate": "533",
+                "Y coordinate": "284",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    }
+  ]
+}

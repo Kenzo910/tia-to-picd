@@ -1,0 +1,204 @@
+{
+  "source": "1900_Record_MessageBoxDelete_1.xml",
+  "screen": {
+    "name": "1900_Record_MessageBoxDelete_1",
+    "type": "ScreenPopup",
+    "number": null,
+    "width": 300,
+    "height": 200,
+    "activeLayer": 0
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 7
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 0,
+      "y": 0,
+      "w": 300,
+      "h": 200
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_10",
+      "x": 0,
+      "y": 0,
+      "w": 300,
+      "h": 25,
+      "text": {
+        "de": "Datensatz Löschen",
+        "en": "Delete data set",
+        "es": "Borrar registro de datos"
+      },
+      "font": {
+        "size": 18,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 0,
+      "y": 35,
+      "w": 300,
+      "h": 30,
+      "text": {
+        "de": "Wollen Sie den Datensatz mit der ID",
+        "en": "Do you want to delete data set with ID",
+        "es": "¿Desea que el reg. datos con ID sea?"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMIButtom3DMitText_1",
+      "x": 163,
+      "y": 155,
+      "w": 122,
+      "h": 35,
+      "text": {
+        "de": "Abbrechen",
+        "en": "Cancel",
+        "es": "Cancelar"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@HMIButtom3DMitText V 0.0.3",
+        "interface": {
+          "TextNichtGedrückt": "Abbrechen",
+          "TextGedrückt": "Abbrechen"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMIButtom3DMitText_2",
+      "x": 15,
+      "y": 155,
+      "w": 122,
+      "h": 35,
+      "text": {
+        "de": "O.K.",
+        "en": "OK",
+        "es": "O.K."
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@HMIButtom3DMitText V 0.0.3",
+        "interface": {
+          "TextNichtGedrückt": "O.K.",
+          "TextGedrückt": "O.K."
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            },
+            {
+              "fn": "vbs_Pd_FctDelete",
+              "type": "VBScript"
+            }
+          ]
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_81",
+      "x": 0,
+      "y": 65,
+      "w": 300,
+      "h": 30,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 3,
+        "pattern": "999"
+      },
+      "tags": {
+        "ProcessValue": "Pd_IdSelectList"
+      },
+      "font": {
+        "size": 18,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_2",
+      "x": 0,
+      "y": 95,
+      "w": 300,
+      "h": 30,
+      "text": {
+        "de": "wirklich löschen?",
+        "en": "really delete?",
+        "es": "borrado?"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    }
+  ]
+}

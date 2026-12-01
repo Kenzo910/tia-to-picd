@@ -1,0 +1,545 @@
+{
+  "source": "3100_Diag_Pressure_Hyd.xml",
+  "screen": {
+    "name": "3100_Diag_Pressure_Hyd",
+    "type": "Screen",
+    "number": 3100,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 5
+  },
+  "layers": [
+    {
+      "name": "Menüleiste",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Manometer",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Variable u. Einheit",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 9
+    },
+    {
+      "name": "Beschriftung",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 3
+    },
+    {
+      "name": "BMK",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 5
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    }
+  ],
+  "items": [
+    {
+      "layer": "Variable u. Einheit",
+      "kind": "IOField",
+      "name": "EA-Feld_Zeiger_1",
+      "x": 149,
+      "y": 341,
+      "w": 94,
+      "h": 48,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Hyd.act.CtrlPressure"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Variable u. Einheit",
+      "kind": "Line",
+      "name": "Linie_1",
+      "x": 80,
+      "y": 129,
+      "w": 280,
+      "h": 0
+    },
+    {
+      "layer": "Variable u. Einheit",
+      "kind": "TextField",
+      "name": "Textfeld_2",
+      "x": 239,
+      "y": 353,
+      "w": 47,
+      "h": 25,
+      "text": {
+        "de": "bar",
+        "en": "bar",
+        "es": "bar"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Variable u. Einheit",
+      "kind": "Line",
+      "name": "Linie_2",
+      "x": 77,
+      "y": 425,
+      "w": 280,
+      "h": 0
+    },
+    {
+      "layer": "Variable u. Einheit",
+      "kind": "IOField",
+      "name": "EA-Feld_Zeiger_2",
+      "x": 167,
+      "y": 648,
+      "w": 67,
+      "h": 25,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Slide.Act.PBlock"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Variable u. Einheit",
+      "kind": "TextField",
+      "name": "Textfeld_5",
+      "x": 236,
+      "y": 648,
+      "w": 47,
+      "h": 25,
+      "text": {
+        "de": "bar",
+        "en": "bar",
+        "es": "bar"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Variable u. Einheit",
+      "kind": "Line",
+      "name": "Linie_9",
+      "x": 397,
+      "y": 129,
+      "w": 280,
+      "h": 0
+    },
+    {
+      "layer": "Variable u. Einheit",
+      "kind": "IOField",
+      "name": "EA-Feld_Zeiger_13",
+      "x": 487,
+      "y": 352,
+      "w": 67,
+      "h": 25,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Slide.Act.PPiston"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Variable u. Einheit",
+      "kind": "TextField",
+      "name": "Textfeld_32",
+      "x": 556,
+      "y": 352,
+      "w": 47,
+      "h": 25,
+      "text": {
+        "de": "bar",
+        "en": "bar",
+        "es": "bar"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Beschriftung",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 78,
+      "y": 103,
+      "w": 198,
+      "h": 25,
+      "text": {
+        "de": "Steuerdruck Öl",
+        "en": "Control pressure oil",
+        "es": "Contr. presión aceite"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Beschriftung",
+      "kind": "TextField",
+      "name": "Textfeld_6",
+      "x": 77,
+      "y": 395,
+      "w": 198,
+      "h": 29,
+      "text": {
+        "de": "Pumpendruck",
+        "en": "Pump pressure",
+        "es": "presión del bomba"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Beschriftung",
+      "kind": "TextField",
+      "name": "Textfeld_29",
+      "x": 397,
+      "y": 95,
+      "w": 208,
+      "h": 33,
+      "text": {
+        "de": "Druck Stößel",
+        "en": "Pressure Slide",
+        "es": "Presión de corredera"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "BMK",
+      "kind": "TextField",
+      "name": "Textfeld_3",
+      "x": 200,
+      "y": 104,
+      "w": 158,
+      "h": 25,
+      "text": {
+        "de": "=0-B80",
+        "en": "=0-B80",
+        "es": "=0-B80"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "BMK",
+      "kind": "TextField",
+      "name": "Textfeld_34",
+      "x": 205,
+      "y": 400,
+      "w": 158,
+      "h": 25,
+      "text": {
+        "de": "=01-B72",
+        "en": "=01-B72",
+        "es": "=01-B72"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "BMK",
+      "kind": "TextField",
+      "name": "Textfeld_33",
+      "x": 557,
+      "y": 104,
+      "w": 126,
+      "h": 25,
+      "text": {
+        "de": "=01-B70",
+        "en": "=01-B70",
+        "es": "=01-B70"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "BMK",
+      "kind": "IOField",
+      "name": "EA-Feld_Zeiger_24",
+      "x": 487,
+      "y": 368,
+      "w": 67,
+      "h": 25,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Slide.Act.dP.pressPist"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "BMK",
+      "kind": "TextField",
+      "name": "Textfeld_46",
+      "x": 556,
+      "y": 368,
+      "w": 47,
+      "h": 25,
+      "text": {
+        "de": "bar",
+        "en": "bar",
+        "es": "bar"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    }
+  ]
+}

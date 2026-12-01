@@ -1,0 +1,45 @@
+<!-- SC.Tags2 OPCUA tags for PictureDesigner page: 4040_Parameter_Common_MFA -->
+<!-- Auto-generated from the page's PicDTagBinding paths. -->
+<!-- nodeids are BEST-EFFORT (ns=3). Verify against the PLC, or resolve via Openness. -->
+<OPCUATags>
+<OPCUADevices>
+<OPCUADevice Id="X1_PLC"/>
+</OPCUADevices>
+<Tags>
+<Tag Id="Hyd_MD_CtrPrManoDisplayMax"><![CDATA[ns=3;s="Hyd_MD_CtrPrManoDisplayMax"]]></Tag>
+<Tag Id="Hyd_MD_CtrPrManoDisplayMin"><![CDATA[ns=3;s="Hyd_MD_CtrPrManoDisplayMin"]]></Tag>
+<Tag Id="Hyd_MD_PuManoDisplayMax"><![CDATA[ns=3;s="Hyd_MD_PuManoDisplayMax"]]></Tag>
+<Tag Id="Hyd_MD_PuManoDisplayMin"><![CDATA[ns=3;s="Hyd_MD_PuManoDisplayMin"]]></Tag>
+<Tag Id="Sl_MD_OilManoDisplayMax"><![CDATA[ns=3;s="Sl_MD_OilManoDisplayMax"]]></Tag>
+<Tag Id="Sl_MD_OilManoDisplayMin"><![CDATA[ns=3;s="Sl_MD_OilManoDisplayMin"]]></Tag>
+<Tag Id="Sl_MD_GasManoDisplayMax"><![CDATA[ns=3;s="Sl_MD_GasManoDisplayMax"]]></Tag>
+<Tag Id="Sl_MD_GasManoDisplayMin"><![CDATA[ns=3;s="Sl_MD_GasManoDisplayMin"]]></Tag>
+<Tag Id="BCu_MD_StoreManoDisplayMax"><![CDATA[ns=3;s="BCu_MD_StoreManoDisplayMax"]]></Tag>
+<Tag Id="BCu_MD_StoreManoDisplayMin"><![CDATA[ns=3;s="BCu_MD_StoreManoDisplayMin"]]></Tag>
+<Tag Id="BCu_MD_LiftZylBeamDisplayMax"><![CDATA[ns=3;s="BCu_MD_LiftZylBeamDisplayMax"]]></Tag>
+<Tag Id="BCu_MD_LiftZylBeamDisplayMin"><![CDATA[ns=3;s="BCu_MD_LiftZylBeamDisplayMin"]]></Tag>
+<Tag Id="BCu_MD_PlungerManoDisplayMax"><![CDATA[ns=3;s="BCu_MD_PlungerManoDisplayMax"]]></Tag>
+<Tag Id="BCu_MD_PlungerManoDisplayMin"><![CDATA[ns=3;s="BCu_MD_PlungerManoDisplayMin"]]></Tag>
+<Tag Id="SCu_MD_ManoDisplayMax"><![CDATA[ns=3;s="SCu_MD_ManoDisplayMax"]]></Tag>
+<Tag Id="SCu_MD_ManoDisplayMin"><![CDATA[ns=3;s="SCu_MD_ManoDisplayMin"]]></Tag>
+<Tag Id="Sl_MD_BeamDisplayMax"><![CDATA[ns=3;s="Sl_MD_BeamDisplayMax"]]></Tag>
+<Tag Id="Sl_MD_BeamDisplayMin"><![CDATA[ns=3;s="Sl_MD_BeamDisplayMin"]]></Tag>
+<Tag Id="Sl_MD_ZylBeamDisplayMax"><![CDATA[ns=3;s="Sl_MD_ZylBeamDisplayMax"]]></Tag>
+<Tag Id="Sl_MD_ZylBeamDisplayMin"><![CDATA[ns=3;s="Sl_MD_ZylBeamDisplayMin"]]></Tag>
+<Tag Id="BCu_MD_BeamDisplayMax"><![CDATA[ns=3;s="BCu_MD_BeamDisplayMax"]]></Tag>
+<Tag Id="BCu_MD_BeamDisplayMin"><![CDATA[ns=3;s="BCu_MD_BeamDisplayMin"]]></Tag>
+<Tag Id="BCu_MD_BeamZylDisplayMax"><![CDATA[ns=3;s="BCu_MD_BeamZylDisplayMax"]]></Tag>
+<Tag Id="BCu_MD_BeamZylDisplayMin"><![CDATA[ns=3;s="BCu_MD_BeamZylDisplayMin"]]></Tag>
+<Tag Id="SCu_MD_BeamDisplayMax"><![CDATA[ns=3;s="SCu_MD_BeamDisplayMax"]]></Tag>
+<Tag Id="SCu_MD_BeamDisplayMin"><![CDATA[ns=3;s="SCu_MD_BeamDisplayMin"]]></Tag>
+<Tag Id="MD_HydTempDispMax"><![CDATA[ns=3;s="MD_HydTempDispMax"]]></Tag>
+<Tag Id="MD_HydTempDispMin"><![CDATA[ns=3;s="MD_HydTempDispMin"]]></Tag>
+<Tag Id="Sl_MD_Force_Inner"><![CDATA[ns=3;s="Sl_MD_Force_Inner"]]></Tag>
+<Tag Id="Sl_MD_Force_Outer"><![CDATA[ns=3;s="Sl_MD_Force_Outer"]]></Tag>
+<Tag Id="NamePartCounter_1" PlcType="String"><![CDATA[ns=3;s="NamePartCounter_1"]]></Tag>
+<Tag Id="NamePartCounter_2" PlcType="String"><![CDATA[ns=3;s="NamePartCounter_2"]]></Tag>
+<Tag Id="NamePartCounter_3" PlcType="String"><![CDATA[ns=3;s="NamePartCounter_3"]]></Tag>
+<Tag Id="hmi_Operate_Settings_ButtonLoad" PlcType="Boolean"><![CDATA[ns=3;s="hmi_Operate_Settings_ButtonLoad"]]></Tag>
+<Tag Id="hmi_Operate_Settings_ButtonSave" PlcType="Boolean"><![CDATA[ns=3;s="hmi_Operate_Settings_ButtonSave"]]></Tag>
+</Tags>
+</OPCUATags>

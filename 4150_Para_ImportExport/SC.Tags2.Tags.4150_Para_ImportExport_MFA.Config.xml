@@ -1,0 +1,119 @@
+﻿<!-- SC.Tags2 OPCUA tags for PictureDesigner page: 4150_Para_ImportExport_MFA -->
+<!-- Auto-generated from the page's PicDTagBinding paths. -->
+<!-- nodeids are BEST-EFFORT (ns=3). Verify against the PLC, or resolve via Openness. -->
+<OPCUATags>
+<OPCUADevices>
+<OPCUADevice Id="X1_PLC"/>
+</OPCUADevices>
+<Tags>
+<Tag Id="RecipeCreate.DataSet.Counter"><![CDATA[ns=3;s="RecipeCreate"."DataSet"."Counter"]]></Tag>
+<Tag Id="Receipes.Display.if.info.receipeCountFiltered"><![CDATA[ns=3;s="Receipes"."Display"."if"."info"."receipeCountFiltered"]]></Tag>
+<Tag Id="Receipes.Display.if.info.pageNbr"><![CDATA[ns=3;s="Receipes"."Display"."if"."info"."pageNbr"]]></Tag>
+<Tag Id="Receipes.Display.if.info.pageCount"><![CDATA[ns=3;s="Receipes"."Display"."if"."info"."pageCount"]]></Tag>
+<Tag Id="rcps_hmiProdDataStorageHDDPath"><![CDATA[ns=3;s="rcps_hmiProdDataStorageHDDPath"]]></Tag>
+<Tag Id="rcps_hmiProdDataStorageUSBPath"><![CDATA[ns=3;s="rcps_hmiProdDataStorageUSBPath"]]></Tag>
+<Tag Id="Pd_IdSelectList"><![CDATA[ns=3;s="Pd_IdSelectList"]]></Tag>
+<Tag Id="Receipes.Display.if.filterName" PlcType="String"><![CDATA[ns=3;s="Receipes"."Display"."if"."filterName"]]></Tag>
+<Tag Id="Receipes.Display.if.filterDesc" PlcType="String"><![CDATA[ns=3;s="Receipes"."Display"."if"."filterDesc"]]></Tag>
+<Tag Id="Pd_SearchName" PlcType="Boolean"><![CDATA[ns=3;s="Pd_SearchName"]]></Tag>
+<Tag Id="Pd_SearchDescription" PlcType="Boolean"><![CDATA[ns=3;s="Pd_SearchDescription"]]></Tag>
+<Tag Id="Receipes.Display.if.sortBy.idDesc" PlcType="Boolean"><![CDATA[ns=3;s="Receipes"."Display"."if"."sortBy"."idDesc"]]></Tag>
+<Tag Id="Receipes.Display.if.sortBy.idAsc" PlcType="Boolean"><![CDATA[ns=3;s="Receipes"."Display"."if"."sortBy"."idAsc"]]></Tag>
+<Tag Id="Receipes.Display.if.sortBy.nameDesc" PlcType="Boolean"><![CDATA[ns=3;s="Receipes"."Display"."if"."sortBy"."nameDesc"]]></Tag>
+<Tag Id="Receipes.Display.if.sortBy.nameAsc" PlcType="Boolean"><![CDATA[ns=3;s="Receipes"."Display"."if"."sortBy"."nameAsc"]]></Tag>
+<Tag Id="Receipes.Display.if.sortBy.descrDesc" PlcType="Boolean"><![CDATA[ns=3;s="Receipes"."Display"."if"."sortBy"."descrDesc"]]></Tag>
+<Tag Id="Receipes.Display.if.sortBy.descrAsc" PlcType="Boolean"><![CDATA[ns=3;s="Receipes"."Display"."if"."sortBy"."descrAsc"]]></Tag>
+<Tag Id="Receipes.Display.if.sortBy.rcpNbrDesc" PlcType="Boolean"><![CDATA[ns=3;s="Receipes"."Display"."if"."sortBy"."rcpNbrDesc"]]></Tag>
+<Tag Id="Receipes.Display.if.sortBy.rcpNbrAsc" PlcType="Boolean"><![CDATA[ns=3;s="Receipes"."Display"."if"."sortBy"."rcpNbrAsc"]]></Tag>
+<Tag Id="Receipes.Display.if.firstPage" PlcType="Boolean"><![CDATA[ns=3;s="Receipes"."Display"."if"."firstPage"]]></Tag>
+<Tag Id="Receipes.Display.if.prevPage" PlcType="Boolean"><![CDATA[ns=3;s="Receipes"."Display"."if"."prevPage"]]></Tag>
+<Tag Id="Receipes.Display.if.nextPage" PlcType="Boolean"><![CDATA[ns=3;s="Receipes"."Display"."if"."nextPage"]]></Tag>
+<Tag Id="Receipes.Display.if.lastPage" PlcType="Boolean"><![CDATA[ns=3;s="Receipes"."Display"."if"."lastPage"]]></Tag>
+<Tag Id="hmi.Operate.ProdData.ButtonExportSingle" PlcType="Boolean"><![CDATA[ns=3;s="hmi"."Operate"."ProdData"."ButtonExportSingle"]]></Tag>
+<Tag Id="hmi.Operate.ProdData.ButtonImportSingle" PlcType="Boolean"><![CDATA[ns=3;s="hmi"."Operate"."ProdData"."ButtonImportSingle"]]></Tag>
+<Tag Id="hmi.Operate.ProdData.ButtonExport" PlcType="Boolean"><![CDATA[ns=3;s="hmi"."Operate"."ProdData"."ButtonExport"]]></Tag>
+<Tag Id="hmi.Operate.ProdData.ButtonImport" PlcType="Boolean"><![CDATA[ns=3;s="hmi"."Operate"."ProdData"."ButtonImport"]]></Tag>
+<Tag Id="hmiProdDataStorageSelection" PlcType="Boolean"><![CDATA[ns=3;s="hmiProdDataStorageSelection"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[1].ID"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[1]."ID"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[1].NAME"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[1]."NAME"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[1].DESC"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[1]."DESC"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[1].CHANGED_DATE"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[1]."CHANGED_DATE"]]></Tag>
+<Tag Id="Pd_CursorPosList" PlcType="Boolean"><![CDATA[ns=3;s="Pd_CursorPosList"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[2].ID"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[2]."ID"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[2].NAME"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[2]."NAME"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[2].DESC"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[2]."DESC"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[2].CHANGED_DATE"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[2]."CHANGED_DATE"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[3].ID"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[3]."ID"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[3].NAME"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[3]."NAME"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[3].DESC"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[3]."DESC"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[3].CHANGED_DATE"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[3]."CHANGED_DATE"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[4].ID"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[4]."ID"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[4].NAME"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[4]."NAME"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[4].DESC"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[4]."DESC"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[4].CHANGED_DATE"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[4]."CHANGED_DATE"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[5].ID"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[5]."ID"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[5].NAME"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[5]."NAME"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[5].DESC"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[5]."DESC"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[5].CHANGED_DATE"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[5]."CHANGED_DATE"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[6].ID"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[6]."ID"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[6].NAME"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[6]."NAME"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[6].DESC"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[6]."DESC"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[6].CHANGED_DATE"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[6]."CHANGED_DATE"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[7].ID"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[7]."ID"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[7].NAME"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[7]."NAME"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[7].DESC"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[7]."DESC"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[7].CHANGED_DATE"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[7]."CHANGED_DATE"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[8].ID"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[8]."ID"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[8].NAME"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[8]."NAME"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[8].DESC"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[8]."DESC"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[8].CHANGED_DATE"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[8]."CHANGED_DATE"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[9].ID"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[9]."ID"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[9].NAME"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[9]."NAME"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[9].DESC"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[9]."DESC"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[9].CHANGED_DATE"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[9]."CHANGED_DATE"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[10].ID"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[10]."ID"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[10].NAME"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[10]."NAME"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[10].DESC"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[10]."DESC"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[10].CHANGED_DATE"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[10]."CHANGED_DATE"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[11].ID"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[11]."ID"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[11].NAME"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[11]."NAME"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[11].DESC"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[11]."DESC"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[11].CHANGED_DATE"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[11]."CHANGED_DATE"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[12].ID"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[12]."ID"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[12].NAME"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[12]."NAME"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[12].DESC"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[12]."DESC"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[12].CHANGED_DATE"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[12]."CHANGED_DATE"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[13].ID"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[13]."ID"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[13].NAME"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[13]."NAME"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[13].DESC"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[13]."DESC"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[13].CHANGED_DATE"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[13]."CHANGED_DATE"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[14].ID"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[14]."ID"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[14].NAME"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[14]."NAME"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[14].DESC"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[14]."DESC"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[14].CHANGED_DATE"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[14]."CHANGED_DATE"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[15].ID"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[15]."ID"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[15].NAME"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[15]."NAME"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[15].DESC"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[15]."DESC"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[15].CHANGED_DATE"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[15]."CHANGED_DATE"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[16].ID"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[16]."ID"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[16].NAME"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[16]."NAME"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[16].DESC"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[16]."DESC"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[16].CHANGED_DATE"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[16]."CHANGED_DATE"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[17].ID"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[17]."ID"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[17].NAME"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[17]."NAME"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[17].DESC"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[17]."DESC"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[17].CHANGED_DATE"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[17]."CHANGED_DATE"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[18].ID"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[18]."ID"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[18].NAME"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[18]."NAME"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[18].DESC"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[18]."DESC"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[18].CHANGED_DATE"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[18]."CHANGED_DATE"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[19].ID"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[19]."ID"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[19].NAME"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[19]."NAME"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[19].DESC"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[19]."DESC"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[19].CHANGED_DATE"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[19]."CHANGED_DATE"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[20].ID"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[20]."ID"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[20].NAME"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[20]."NAME"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[20].DESC"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[20]."DESC"]]></Tag>
+<Tag Id="Receipes.Display.Receipes[20].CHANGED_DATE"><![CDATA[ns=3;s="Receipes"."Display"."Receipes"[20]."CHANGED_DATE"]]></Tag>
+</Tags>
+</OPCUATags>

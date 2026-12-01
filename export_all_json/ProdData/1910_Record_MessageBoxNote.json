@@ -1,0 +1,114 @@
+{
+  "source": "1910_Record_MessageBoxNote.xml",
+  "screen": {
+    "name": "1910_Record_MessageBoxNote",
+    "type": "ScreenPopup",
+    "number": null,
+    "width": 300,
+    "height": 200,
+    "activeLayer": 0
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 4
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 0,
+      "y": 0,
+      "w": 300,
+      "h": 200
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_10",
+      "x": 0,
+      "y": 0,
+      "w": 300,
+      "h": 25,
+      "text": {
+        "de": "Produktdaten",
+        "en": "Product data",
+        "es": "Datos de producto"
+      },
+      "font": {
+        "size": 18,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMIButtom3DMitText_2",
+      "x": 89,
+      "y": 155,
+      "w": 122,
+      "h": 35,
+      "text": {
+        "de": "O.K.",
+        "en": "OK",
+        "es": "O.K."
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@HMIButtom3DMitText V 0.0.4",
+        "interface": {
+          "TextNichtGedrückt": "O.K.",
+          "TextGedrückt": "O.K."
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 0,
+      "y": 35,
+      "w": 300,
+      "h": 102,
+      "text": {
+        "de": "Vor dem Wechsel der Bildschirm-seiten bitte Daten übernehmenoder verwerfen !",
+        "en": "Please accept or discard data before changing the screen pages!",
+        "es": "¡Antes de cambiar la página de pantalla, acepte orechace los datos!"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    }
+  ]
+}

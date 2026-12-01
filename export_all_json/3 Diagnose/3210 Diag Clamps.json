@@ -1,0 +1,4384 @@
+{
+  "source": "3210 Diag Clamps.xml",
+  "screen": {
+    "name": "3210 Diag Clamps",
+    "type": "Screen",
+    "number": 3210,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 0
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 282
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 76
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 2
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 3
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_23",
+      "x": 190,
+      "y": 665,
+      "w": 32,
+      "h": 32,
+      "text": {
+        "de": "6",
+        "en": "6",
+        "es": "6"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_36",
+      "x": 295,
+      "y": 665,
+      "w": 32,
+      "h": 32,
+      "text": {
+        "de": "5",
+        "en": "5",
+        "es": "5"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_13",
+      "x": 710,
+      "y": 665,
+      "w": 32,
+      "h": 32,
+      "text": {
+        "de": "1",
+        "en": "1",
+        "es": "1"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_14",
+      "x": 606,
+      "y": 665,
+      "w": 32,
+      "h": 32,
+      "text": {
+        "de": "2",
+        "en": "2",
+        "es": "2"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_15",
+      "x": 502,
+      "y": 665,
+      "w": 32,
+      "h": 32,
+      "text": {
+        "de": "3",
+        "en": "3",
+        "es": "3"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_16",
+      "x": 398,
+      "y": 665,
+      "w": 32,
+      "h": 32,
+      "text": {
+        "de": "4",
+        "en": "4",
+        "es": "4"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_77",
+      "x": 1241,
+      "y": 200,
+      "w": 42,
+      "h": 27,
+      "mode": "Output",
+      "pictureList": "Status_Ventil",
+      "tags": {
+        "ProcessValue": "Clamp.InOut.UpperDie.QX_Unclamp_5"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_169",
+      "x": 1019,
+      "y": 320,
+      "w": 288,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_170",
+      "x": 1255,
+      "y": 320,
+      "w": 0,
+      "h": 14
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_171",
+      "x": 1307,
+      "y": 320,
+      "w": 0,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Circle",
+      "name": "Kreis_22",
+      "x": 1014,
+      "y": 428,
+      "w": 10,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_44",
+      "x": 1143,
+      "y": 742,
+      "w": 40,
+      "h": 40,
+      "text": {
+        "de": "5",
+        "en": "5",
+        "es": "5"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_45",
+      "x": 1079,
+      "y": 742,
+      "w": 40,
+      "h": 40,
+      "text": {
+        "de": "6",
+        "en": "6",
+        "es": "6"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_50",
+      "x": 1079,
+      "y": 566,
+      "w": 40,
+      "h": 40,
+      "text": {
+        "de": "7",
+        "en": "7",
+        "es": "7"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_51",
+      "x": 1143,
+      "y": 566,
+      "w": 40,
+      "h": 40,
+      "text": {
+        "de": "8",
+        "en": "8",
+        "es": "8"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_52",
+      "x": 1207,
+      "y": 742,
+      "w": 40,
+      "h": 40,
+      "text": {
+        "de": "4",
+        "en": "4",
+        "es": "4"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_53",
+      "x": 1271,
+      "y": 742,
+      "w": 40,
+      "h": 40,
+      "text": {
+        "de": "3",
+        "en": "3",
+        "es": "3"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_54",
+      "x": 1335,
+      "y": 742,
+      "w": 40,
+      "h": 40,
+      "text": {
+        "de": "2",
+        "en": "2",
+        "es": "2"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_55",
+      "x": 1399,
+      "y": 742,
+      "w": 40,
+      "h": 40,
+      "text": {
+        "de": "1",
+        "en": "1",
+        "es": "1"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_1",
+      "x": 1227,
+      "y": 614,
+      "w": 64,
+      "h": 120
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_3",
+      "x": 1227,
+      "y": 614,
+      "w": 64,
+      "h": 120
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_69",
+      "x": 1399,
+      "y": 566,
+      "w": 40,
+      "h": 40,
+      "text": {
+        "de": "12",
+        "en": "12",
+        "es": "12"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_70",
+      "x": 1335,
+      "y": 566,
+      "w": 40,
+      "h": 40,
+      "text": {
+        "de": "11",
+        "en": "11",
+        "es": "11"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_71",
+      "x": 1271,
+      "y": 566,
+      "w": 40,
+      "h": 40,
+      "text": {
+        "de": "10",
+        "en": "10",
+        "es": "10"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_72",
+      "x": 1207,
+      "y": 566,
+      "w": 40,
+      "h": 40,
+      "text": {
+        "de": "9",
+        "en": "9",
+        "es": "9"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_2",
+      "x": 1099,
+      "y": 615,
+      "w": 0,
+      "h": 118
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_4",
+      "x": 1163,
+      "y": 615,
+      "w": 0,
+      "h": 118
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_5",
+      "x": 1355,
+      "y": 615,
+      "w": 0,
+      "h": 118
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_6",
+      "x": 1419,
+      "y": 615,
+      "w": 0,
+      "h": 118
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_7",
+      "x": 248,
+      "y": 609,
+      "w": 0,
+      "h": 216
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_8",
+      "x": 191,
+      "y": 609,
+      "w": 56,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_9",
+      "x": 232,
+      "y": 649,
+      "w": 0,
+      "h": 184
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_10",
+      "x": 191,
+      "y": 649,
+      "w": 40,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_11",
+      "x": 352,
+      "y": 609,
+      "w": 0,
+      "h": 184
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_12",
+      "x": 295,
+      "y": 609,
+      "w": 56,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_13",
+      "x": 336,
+      "y": 649,
+      "w": 0,
+      "h": 151
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_14",
+      "x": 295,
+      "y": 649,
+      "w": 40,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_15",
+      "x": 456,
+      "y": 609,
+      "w": 0,
+      "h": 152
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_17",
+      "x": 399,
+      "y": 609,
+      "w": 56,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_18",
+      "x": 440,
+      "y": 649,
+      "w": 0,
+      "h": 119
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_19",
+      "x": 399,
+      "y": 649,
+      "w": 40,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_20",
+      "x": 560,
+      "y": 609,
+      "w": 0,
+      "h": 120
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_26",
+      "x": 503,
+      "y": 609,
+      "w": 56,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_27",
+      "x": 544,
+      "y": 649,
+      "w": 0,
+      "h": 88
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_28",
+      "x": 503,
+      "y": 649,
+      "w": 40,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_33",
+      "x": 664,
+      "y": 609,
+      "w": 0,
+      "h": 94
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_38",
+      "x": 607,
+      "y": 609,
+      "w": 56,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_43",
+      "x": 648,
+      "y": 649,
+      "w": 0,
+      "h": 63
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_44",
+      "x": 607,
+      "y": 649,
+      "w": 40,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_45",
+      "x": 776,
+      "y": 609,
+      "w": 0,
+      "h": 54
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_46",
+      "x": 711,
+      "y": 609,
+      "w": 66,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_47",
+      "x": 760,
+      "y": 649,
+      "w": 0,
+      "h": 24
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_48",
+      "x": 711,
+      "y": 649,
+      "w": 48,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_49",
+      "x": 232,
+      "y": 833,
+      "w": 785,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_52",
+      "x": 248,
+      "y": 825,
+      "w": 760,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_53",
+      "x": 336,
+      "y": 801,
+      "w": 641,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_54",
+      "x": 440,
+      "y": 769,
+      "w": 496,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_55",
+      "x": 456,
+      "y": 761,
+      "w": 473,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_56",
+      "x": 544,
+      "y": 737,
+      "w": 353,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_57",
+      "x": 560,
+      "y": 729,
+      "w": 329,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_58",
+      "x": 648,
+      "y": 713,
+      "w": 208,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_59",
+      "x": 760,
+      "y": 673,
+      "w": 56,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_60",
+      "x": 352,
+      "y": 793,
+      "w": 616,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_61",
+      "x": 664,
+      "y": 705,
+      "w": 184,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_62",
+      "x": 776,
+      "y": 665,
+      "w": 33,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 190,
+      "y": 265,
+      "w": 32,
+      "h": 32,
+      "text": {
+        "de": "7",
+        "en": "7",
+        "es": "7"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_2",
+      "x": 295,
+      "y": 265,
+      "w": 32,
+      "h": 32,
+      "text": {
+        "de": "8",
+        "en": "8",
+        "es": "8"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_3",
+      "x": 710,
+      "y": 265,
+      "w": 32,
+      "h": 32,
+      "text": {
+        "de": "12",
+        "en": "12",
+        "es": "12"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_6",
+      "x": 606,
+      "y": 265,
+      "w": 32,
+      "h": 32,
+      "text": {
+        "de": "11",
+        "en": "11",
+        "es": "11"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_7",
+      "x": 502,
+      "y": 265,
+      "w": 32,
+      "h": 32,
+      "text": {
+        "de": "10",
+        "en": "10",
+        "es": "10"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_8",
+      "x": 398,
+      "y": 265,
+      "w": 32,
+      "h": 32,
+      "text": {
+        "de": "9",
+        "en": "9",
+        "es": "9"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_80",
+      "x": 809,
+      "y": 185,
+      "w": 0,
+      "h": 478
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_81",
+      "x": 817,
+      "y": 241,
+      "w": 0,
+      "h": 430
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_82",
+      "x": 848,
+      "y": 314,
+      "w": 0,
+      "h": 389
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_83",
+      "x": 856,
+      "y": 306,
+      "w": 0,
+      "h": 407
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_84",
+      "x": 889,
+      "y": 145,
+      "w": 0,
+      "h": 582
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_85",
+      "x": 897,
+      "y": 138,
+      "w": 0,
+      "h": 597
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_86",
+      "x": 929,
+      "y": 114,
+      "w": 0,
+      "h": 647
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_87",
+      "x": 937,
+      "y": 107,
+      "w": 0,
+      "h": 662
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_88",
+      "x": 969,
+      "y": 83,
+      "w": 0,
+      "h": 708
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_89",
+      "x": 977,
+      "y": 73,
+      "w": 0,
+      "h": 728
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_90",
+      "x": 1009,
+      "y": 376,
+      "w": 0,
+      "h": 449
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_91",
+      "x": 1017,
+      "y": 321,
+      "w": 0,
+      "h": 512
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_2",
+      "x": 162,
+      "y": 200,
+      "w": 30,
+      "h": 58
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_3",
+      "x": 168,
+      "y": 200,
+      "w": 18,
+      "h": 79
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_4",
+      "x": 162,
+      "y": 213,
+      "w": 30,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_5",
+      "x": 164,
+      "y": 277,
+      "w": 27,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_92",
+      "x": 177,
+      "y": 107,
+      "w": 0,
+      "h": 107
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_93",
+      "x": 177,
+      "y": 106,
+      "w": 21,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_94",
+      "x": 198,
+      "y": 107,
+      "w": 0,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_95",
+      "x": 177,
+      "y": 139,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_96",
+      "x": 177,
+      "y": 148,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_6",
+      "x": 266,
+      "y": 200,
+      "w": 30,
+      "h": 58
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_7",
+      "x": 272,
+      "y": 200,
+      "w": 18,
+      "h": 79
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_8",
+      "x": 266,
+      "y": 213,
+      "w": 30,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_9",
+      "x": 268,
+      "y": 277,
+      "w": 27,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_97",
+      "x": 281,
+      "y": 107,
+      "w": 0,
+      "h": 107
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_98",
+      "x": 281,
+      "y": 106,
+      "w": 21,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_99",
+      "x": 302,
+      "y": 107,
+      "w": 0,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_100",
+      "x": 281,
+      "y": 139,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_101",
+      "x": 281,
+      "y": 148,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_10",
+      "x": 370,
+      "y": 200,
+      "w": 30,
+      "h": 58
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_11",
+      "x": 376,
+      "y": 200,
+      "w": 18,
+      "h": 79
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_12",
+      "x": 370,
+      "y": 213,
+      "w": 30,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_13",
+      "x": 372,
+      "y": 277,
+      "w": 27,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_102",
+      "x": 385,
+      "y": 107,
+      "w": 0,
+      "h": 107
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_103",
+      "x": 385,
+      "y": 106,
+      "w": 21,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_104",
+      "x": 406,
+      "y": 107,
+      "w": 0,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_105",
+      "x": 385,
+      "y": 139,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_106",
+      "x": 385,
+      "y": 148,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_14",
+      "x": 474,
+      "y": 200,
+      "w": 30,
+      "h": 58
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_15",
+      "x": 480,
+      "y": 200,
+      "w": 18,
+      "h": 79
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_16",
+      "x": 474,
+      "y": 213,
+      "w": 30,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_17",
+      "x": 476,
+      "y": 277,
+      "w": 27,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_107",
+      "x": 489,
+      "y": 107,
+      "w": 0,
+      "h": 107
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_108",
+      "x": 489,
+      "y": 106,
+      "w": 21,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_109",
+      "x": 510,
+      "y": 107,
+      "w": 0,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_110",
+      "x": 489,
+      "y": 139,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_111",
+      "x": 489,
+      "y": 148,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_41",
+      "x": 578,
+      "y": 200,
+      "w": 30,
+      "h": 58
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_42",
+      "x": 584,
+      "y": 200,
+      "w": 18,
+      "h": 79
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_43",
+      "x": 578,
+      "y": 213,
+      "w": 30,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_44",
+      "x": 580,
+      "y": 277,
+      "w": 27,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_112",
+      "x": 593,
+      "y": 107,
+      "w": 0,
+      "h": 107
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_113",
+      "x": 593,
+      "y": 106,
+      "w": 21,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_114",
+      "x": 614,
+      "y": 107,
+      "w": 0,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_115",
+      "x": 593,
+      "y": 139,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_116",
+      "x": 593,
+      "y": 148,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_45",
+      "x": 682,
+      "y": 200,
+      "w": 30,
+      "h": 58
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_46",
+      "x": 688,
+      "y": 200,
+      "w": 18,
+      "h": 79
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_47",
+      "x": 682,
+      "y": 213,
+      "w": 30,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_48",
+      "x": 684,
+      "y": 277,
+      "w": 27,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_117",
+      "x": 697,
+      "y": 107,
+      "w": 0,
+      "h": 107
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_118",
+      "x": 697,
+      "y": 106,
+      "w": 21,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_119",
+      "x": 718,
+      "y": 107,
+      "w": 0,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_120",
+      "x": 697,
+      "y": 139,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_121",
+      "x": 697,
+      "y": 148,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 162,
+      "y": 600,
+      "w": 30,
+      "h": 58
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_18",
+      "x": 168,
+      "y": 600,
+      "w": 18,
+      "h": 79
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_19",
+      "x": 162,
+      "y": 613,
+      "w": 30,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_20",
+      "x": 164,
+      "y": 677,
+      "w": 27,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_122",
+      "x": 177,
+      "y": 507,
+      "w": 0,
+      "h": 107
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_123",
+      "x": 177,
+      "y": 506,
+      "w": 21,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_124",
+      "x": 198,
+      "y": 507,
+      "w": 0,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_125",
+      "x": 177,
+      "y": 539,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_126",
+      "x": 177,
+      "y": 548,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_21",
+      "x": 266,
+      "y": 600,
+      "w": 30,
+      "h": 58
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_22",
+      "x": 272,
+      "y": 600,
+      "w": 18,
+      "h": 79
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_23",
+      "x": 266,
+      "y": 613,
+      "w": 30,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_24",
+      "x": 268,
+      "y": 677,
+      "w": 27,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_127",
+      "x": 281,
+      "y": 507,
+      "w": 0,
+      "h": 107
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_128",
+      "x": 281,
+      "y": 506,
+      "w": 21,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_129",
+      "x": 302,
+      "y": 507,
+      "w": 0,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_130",
+      "x": 281,
+      "y": 539,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_131",
+      "x": 281,
+      "y": 548,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_25",
+      "x": 370,
+      "y": 600,
+      "w": 30,
+      "h": 58
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_26",
+      "x": 376,
+      "y": 600,
+      "w": 18,
+      "h": 79
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_27",
+      "x": 370,
+      "y": 613,
+      "w": 30,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_28",
+      "x": 372,
+      "y": 677,
+      "w": 27,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_132",
+      "x": 385,
+      "y": 507,
+      "w": 0,
+      "h": 107
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_133",
+      "x": 385,
+      "y": 506,
+      "w": 21,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_134",
+      "x": 406,
+      "y": 507,
+      "w": 0,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_135",
+      "x": 385,
+      "y": 539,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_136",
+      "x": 385,
+      "y": 548,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_29",
+      "x": 474,
+      "y": 600,
+      "w": 30,
+      "h": 58
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_30",
+      "x": 480,
+      "y": 600,
+      "w": 18,
+      "h": 79
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_31",
+      "x": 474,
+      "y": 613,
+      "w": 30,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_32",
+      "x": 476,
+      "y": 677,
+      "w": 27,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_138",
+      "x": 489,
+      "y": 507,
+      "w": 0,
+      "h": 107
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_139",
+      "x": 489,
+      "y": 506,
+      "w": 21,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_140",
+      "x": 510,
+      "y": 507,
+      "w": 0,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_141",
+      "x": 489,
+      "y": 539,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_144",
+      "x": 489,
+      "y": 548,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_33",
+      "x": 578,
+      "y": 600,
+      "w": 30,
+      "h": 58
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_34",
+      "x": 584,
+      "y": 600,
+      "w": 18,
+      "h": 79
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_35",
+      "x": 578,
+      "y": 613,
+      "w": 30,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_36",
+      "x": 580,
+      "y": 677,
+      "w": 27,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_145",
+      "x": 593,
+      "y": 507,
+      "w": 0,
+      "h": 107
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_146",
+      "x": 593,
+      "y": 506,
+      "w": 21,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_147",
+      "x": 614,
+      "y": 507,
+      "w": 0,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_148",
+      "x": 593,
+      "y": 539,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_149",
+      "x": 593,
+      "y": 548,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_37",
+      "x": 682,
+      "y": 600,
+      "w": 30,
+      "h": 58
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_38",
+      "x": 688,
+      "y": 600,
+      "w": 18,
+      "h": 79
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_39",
+      "x": 682,
+      "y": 613,
+      "w": 30,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_40",
+      "x": 684,
+      "y": 677,
+      "w": 27,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_150",
+      "x": 697,
+      "y": 507,
+      "w": 0,
+      "h": 107
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_151",
+      "x": 697,
+      "y": 506,
+      "w": 21,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_152",
+      "x": 718,
+      "y": 507,
+      "w": 0,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_153",
+      "x": 697,
+      "y": 539,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_154",
+      "x": 697,
+      "y": 548,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_16",
+      "x": 191,
+      "y": 209,
+      "w": 56,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_21",
+      "x": 191,
+      "y": 249,
+      "w": 40,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_22",
+      "x": 295,
+      "y": 209,
+      "w": 56,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_23",
+      "x": 295,
+      "y": 249,
+      "w": 40,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_24",
+      "x": 399,
+      "y": 209,
+      "w": 56,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_29",
+      "x": 399,
+      "y": 249,
+      "w": 40,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_30",
+      "x": 503,
+      "y": 209,
+      "w": 56,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_31",
+      "x": 503,
+      "y": 249,
+      "w": 40,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_32",
+      "x": 607,
+      "y": 209,
+      "w": 56,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_34",
+      "x": 607,
+      "y": 249,
+      "w": 40,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_35",
+      "x": 711,
+      "y": 209,
+      "w": 66,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_36",
+      "x": 711,
+      "y": 249,
+      "w": 48,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_37",
+      "x": 248,
+      "y": 209,
+      "w": 0,
+      "h": 216
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_39",
+      "x": 232,
+      "y": 249,
+      "w": 0,
+      "h": 184
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_40",
+      "x": 352,
+      "y": 209,
+      "w": 0,
+      "h": 184
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_41",
+      "x": 336,
+      "y": 249,
+      "w": 0,
+      "h": 151
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_42",
+      "x": 456,
+      "y": 209,
+      "w": 0,
+      "h": 152
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_50",
+      "x": 440,
+      "y": 249,
+      "w": 0,
+      "h": 119
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_51",
+      "x": 560,
+      "y": 209,
+      "w": 0,
+      "h": 120
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_63",
+      "x": 544,
+      "y": 249,
+      "w": 0,
+      "h": 88
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_64",
+      "x": 664,
+      "y": 209,
+      "w": 0,
+      "h": 94
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_65",
+      "x": 648,
+      "y": 249,
+      "w": 0,
+      "h": 63
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_66",
+      "x": 776,
+      "y": 209,
+      "w": 0,
+      "h": 54
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_67",
+      "x": 760,
+      "y": 249,
+      "w": 0,
+      "h": 24
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_68",
+      "x": 760,
+      "y": 273,
+      "w": 48,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_69",
+      "x": 776,
+      "y": 265,
+      "w": 41,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_70",
+      "x": 232,
+      "y": 433,
+      "w": 787,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_71",
+      "x": 248,
+      "y": 425,
+      "w": 761,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_72",
+      "x": 336,
+      "y": 401,
+      "w": 642,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_73",
+      "x": 440,
+      "y": 369,
+      "w": 458,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_74",
+      "x": 456,
+      "y": 361,
+      "w": 433,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_75",
+      "x": 544,
+      "y": 337,
+      "w": 393,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_76",
+      "x": 560,
+      "y": 329,
+      "w": 369,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_77",
+      "x": 648,
+      "y": 313,
+      "w": 199,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_78",
+      "x": 352,
+      "y": 393,
+      "w": 616,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_79",
+      "x": 664,
+      "y": 305,
+      "w": 191,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_36",
+      "x": 1241,
+      "y": 240,
+      "w": 42,
+      "h": 27,
+      "mode": "Output",
+      "pictureList": "Status_Ventil",
+      "tags": {
+        "ProcessValue": "Clamp.InOut.UpperDie.QX_Unclamp_5"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_37",
+      "x": 1241,
+      "y": 336,
+      "w": 42,
+      "h": 27,
+      "mode": "Output",
+      "pictureList": "Status_Ventil",
+      "tags": {
+        "ProcessValue": "Clamp.InOut.UpperDie.QX_Unclamp_4"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_38",
+      "x": 1241,
+      "y": 376,
+      "w": 42,
+      "h": 27,
+      "mode": "Output",
+      "pictureList": "Status_Ventil",
+      "tags": {
+        "ProcessValue": "Clamp.InOut.UpperDie.QX_Unclamp_4"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_39",
+      "x": 1241,
+      "y": 472,
+      "w": 42,
+      "h": 27,
+      "mode": "Output",
+      "pictureList": "Status_Ventil",
+      "tags": {
+        "ProcessValue": "Clamp.InOut.UpperDie.QX_Unclamp_3"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_41",
+      "x": 1241,
+      "y": 512,
+      "w": 42,
+      "h": 27,
+      "mode": "Output",
+      "pictureList": "Status_Ventil",
+      "tags": {
+        "ProcessValue": "Clamp.InOut.UpperDie.QX_Unclamp_3"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_42",
+      "x": 1649,
+      "y": 200,
+      "w": 42,
+      "h": 27,
+      "mode": "Output",
+      "pictureList": "Status_Ventil",
+      "tags": {
+        "ProcessValue": "Clamp.InOut.UpperDie.QX_Unclamp_2"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_43",
+      "x": 1649,
+      "y": 240,
+      "w": 42,
+      "h": 27,
+      "mode": "Output",
+      "pictureList": "Status_Ventil",
+      "tags": {
+        "ProcessValue": "Clamp.InOut.UpperDie.QX_Unclamp_2"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_44",
+      "x": 1649,
+      "y": 336,
+      "w": 42,
+      "h": 27,
+      "mode": "Output",
+      "pictureList": "Status_Ventil",
+      "tags": {
+        "ProcessValue": "Clamp.InOut.UpperDie.QX_Unclamp_1"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_45",
+      "x": 1649,
+      "y": 376,
+      "w": 42,
+      "h": 27,
+      "mode": "Output",
+      "pictureList": "Status_Ventil",
+      "tags": {
+        "ProcessValue": "Clamp.InOut.UpperDie.QX_Unclamp_1"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_46",
+      "x": 1649,
+      "y": 472,
+      "w": 42,
+      "h": 27,
+      "mode": "Output",
+      "pictureList": "Status_Ventil",
+      "tags": {
+        "ProcessValue": "Clamp.InOut.UpperDie.QX_Unclamp_1"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_47",
+      "x": 1649,
+      "y": 512,
+      "w": 42,
+      "h": 27,
+      "mode": "Output",
+      "pictureList": "Status_Ventil",
+      "tags": {
+        "ProcessValue": "Clamp.InOut.UpperDie.QX_Unclamp_1"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_137",
+      "x": 1009,
+      "y": 376,
+      "w": 247,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Circle",
+      "name": "Kreis_1",
+      "x": 1005,
+      "y": 420,
+      "w": 10,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_142",
+      "x": 809,
+      "y": 184,
+      "w": 498,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_143",
+      "x": 1255,
+      "y": 184,
+      "w": 0,
+      "h": 14
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_155",
+      "x": 1307,
+      "y": 184,
+      "w": 0,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_156",
+      "x": 819,
+      "y": 240,
+      "w": 436,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_157",
+      "x": 859,
+      "y": 456,
+      "w": 448,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_158",
+      "x": 1255,
+      "y": 456,
+      "w": 0,
+      "h": 14
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_159",
+      "x": 1307,
+      "y": 456,
+      "w": 0,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_160",
+      "x": 848,
+      "y": 512,
+      "w": 407,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_161",
+      "x": 1523,
+      "y": 184,
+      "w": 191,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_162",
+      "x": 1663,
+      "y": 184,
+      "w": 0,
+      "h": 14
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_163",
+      "x": 1715,
+      "y": 184,
+      "w": 0,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_164",
+      "x": 1515,
+      "y": 240,
+      "w": 146,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Circle",
+      "name": "Kreis_2",
+      "x": 813,
+      "y": 260,
+      "w": 10,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Circle",
+      "name": "Kreis_3",
+      "x": 805,
+      "y": 268,
+      "w": 10,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Circle",
+      "name": "Kreis_4",
+      "x": 843,
+      "y": 507,
+      "w": 10,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Circle",
+      "name": "Kreis_5",
+      "x": 853,
+      "y": 452,
+      "w": 10,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Circle",
+      "name": "Kreis_6",
+      "x": 974,
+      "y": 396,
+      "w": 10,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Circle",
+      "name": "Kreis_7",
+      "x": 964,
+      "y": 388,
+      "w": 10,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Circle",
+      "name": "Kreis_8",
+      "x": 893,
+      "y": 364,
+      "w": 10,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Circle",
+      "name": "Kreis_9",
+      "x": 885,
+      "y": 356,
+      "w": 10,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Circle",
+      "name": "Kreis_10",
+      "x": 933,
+      "y": 332,
+      "w": 10,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Circle",
+      "name": "Kreis_11",
+      "x": 925,
+      "y": 324,
+      "w": 10,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_165",
+      "x": 969,
+      "y": 81,
+      "w": 544,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_166",
+      "x": 977,
+      "y": 73,
+      "w": 543,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_167",
+      "x": 928,
+      "y": 113,
+      "w": 544,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_168",
+      "x": 938,
+      "y": 105,
+      "w": 543,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_172",
+      "x": 891,
+      "y": 145,
+      "w": 542,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_173",
+      "x": 898,
+      "y": 137,
+      "w": 542,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_174",
+      "x": 1433,
+      "y": 146,
+      "w": 0,
+      "h": 366
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_175",
+      "x": 1441,
+      "y": 137,
+      "w": 0,
+      "h": 319
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_176",
+      "x": 1473,
+      "y": 114,
+      "w": 0,
+      "h": 261
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_177",
+      "x": 1481,
+      "y": 106,
+      "w": 0,
+      "h": 214
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_178",
+      "x": 1513,
+      "y": 82,
+      "w": 0,
+      "h": 157
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_179",
+      "x": 1521,
+      "y": 74,
+      "w": 0,
+      "h": 110
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_180",
+      "x": 1483,
+      "y": 320,
+      "w": 231,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_181",
+      "x": 1663,
+      "y": 320,
+      "w": 0,
+      "h": 14
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_182",
+      "x": 1715,
+      "y": 320,
+      "w": 0,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_183",
+      "x": 1475,
+      "y": 376,
+      "w": 186,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_184",
+      "x": 1443,
+      "y": 456,
+      "w": 271,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_185",
+      "x": 1663,
+      "y": 456,
+      "w": 0,
+      "h": 14
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_186",
+      "x": 1715,
+      "y": 456,
+      "w": 0,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_187",
+      "x": 1435,
+      "y": 512,
+      "w": 226,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_1020_1",
+      "x": 1344,
+      "y": 9,
+      "w": 368,
+      "h": 42
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_40",
+      "x": 205,
+      "y": 103,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[7].IX_InReleasePos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_81",
+      "x": 1296,
+      "y": 329,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "Clamp.InOut.UpperDie.IX_Clamped_4"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_41",
+      "x": 1320,
+      "y": 329,
+      "w": 78,
+      "h": 24,
+      "text": {
+        "de": "-F11/5",
+        "en": "-F11/5",
+        "es": "-F11/5"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_9",
+      "x": 52,
+      "y": 168,
+      "w": 112,
+      "h": 24,
+      "text": {
+        "de": "=08-B310 /...",
+        "en": "=08-B310 /...",
+        "es": "=08-B310 /..."
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_10",
+      "x": 52,
+      "y": 136,
+      "w": 112,
+      "h": 24,
+      "text": {
+        "de": "=08-B315 /...",
+        "en": "=08-B315 /...",
+        "es": "=08-B315 /..."
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_11",
+      "x": 52,
+      "y": 104,
+      "w": 112,
+      "h": 24,
+      "text": {
+        "de": "=08-B316 /...",
+        "en": "=08-B316 /...",
+        "es": "=08-B316 /..."
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_1",
+      "x": 205,
+      "y": 135,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[7].IX_InClampPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_2",
+      "x": 205,
+      "y": 167,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[7].IX_InChangeoverPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_3",
+      "x": 309,
+      "y": 103,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[8].IX_InReleasePos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_4",
+      "x": 309,
+      "y": 135,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[8].IX_InClampPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_5",
+      "x": 309,
+      "y": 167,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[8].IX_InChangeoverPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_6",
+      "x": 413,
+      "y": 103,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[9].IX_InReleasePos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_7",
+      "x": 413,
+      "y": 135,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[9].IX_InClampPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_8",
+      "x": 413,
+      "y": 167,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[9].IX_InChangeoverPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_9",
+      "x": 517,
+      "y": 103,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[10].IX_InReleasePos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_10",
+      "x": 517,
+      "y": 135,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[10].IX_InClampPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_11",
+      "x": 517,
+      "y": 167,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[10].IX_InChangeoverPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_12",
+      "x": 621,
+      "y": 103,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[11].IX_InReleasePos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_13",
+      "x": 621,
+      "y": 135,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[11].IX_InClampPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_14",
+      "x": 621,
+      "y": 167,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[11].IX_InChangeoverPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_15",
+      "x": 725,
+      "y": 103,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[12].IX_InReleasePos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_16",
+      "x": 725,
+      "y": 135,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[12].IX_InClampPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_17",
+      "x": 725,
+      "y": 167,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[12].IX_InChangeoverPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_18",
+      "x": 205,
+      "y": 503,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[6].IX_InReleasePos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_19",
+      "x": 205,
+      "y": 535,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[6].IX_InClampPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_20",
+      "x": 205,
+      "y": 567,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[6].IX_InChangeoverPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_12",
+      "x": 52,
+      "y": 568,
+      "w": 112,
+      "h": 24,
+      "text": {
+        "de": "=08-B310 /...",
+        "en": "=08-B310 /...",
+        "es": "=08-B310 /..."
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_17",
+      "x": 52,
+      "y": 536,
+      "w": 112,
+      "h": 24,
+      "text": {
+        "de": "=08-B315 /...",
+        "en": "=08-B315 /...",
+        "es": "=08-B315 /..."
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_18",
+      "x": 52,
+      "y": 504,
+      "w": 112,
+      "h": 24,
+      "text": {
+        "de": "=08-B316 /...",
+        "en": "=08-B316 /...",
+        "es": "=08-B316 /..."
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_21",
+      "x": 309,
+      "y": 503,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[5].IX_InReleasePos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_22",
+      "x": 309,
+      "y": 535,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[5].IX_InClampPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_23",
+      "x": 309,
+      "y": 567,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[5].IX_InChangeoverPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_24",
+      "x": 413,
+      "y": 503,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[4].IX_InReleasePos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_25",
+      "x": 413,
+      "y": 535,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[4].IX_InClampPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_26",
+      "x": 413,
+      "y": 567,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[4].IX_InChangeoverPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_27",
+      "x": 517,
+      "y": 503,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[3].IX_InReleasePos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_28",
+      "x": 517,
+      "y": 535,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[3].IX_InClampPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_29",
+      "x": 517,
+      "y": 567,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[3].IX_InChangeoverPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_30",
+      "x": 621,
+      "y": 503,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[2].IX_InReleasePos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_31",
+      "x": 621,
+      "y": 535,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[2].IX_InClampPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_32",
+      "x": 621,
+      "y": 567,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[2].IX_InChangeoverPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_33",
+      "x": 725,
+      "y": 503,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[1].IX_InReleasePos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_34",
+      "x": 725,
+      "y": 535,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[1].IX_InClampPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_35",
+      "x": 725,
+      "y": 567,
+      "w": 25,
+      "h": 25,
+      "mode": "Output",
+      "pictureList": "DieClamp",
+      "tags": {
+        "ProcessValue": "ClampSwing.InOut._[1].IX_InChangeoverPos"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_4",
+      "x": 1113,
+      "y": 200,
+      "w": 112,
+      "h": 24,
+      "text": {
+        "de": "=08-Y10/61",
+        "en": "=08-Y10/61",
+        "es": "=08-Y10/61"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_5",
+      "x": 1113,
+      "y": 240,
+      "w": 112,
+      "h": 24,
+      "text": {
+        "de": "=08-Y10/60",
+        "en": "=08-Y10/60",
+        "es": "=08-Y10/60"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_19",
+      "x": 1113,
+      "y": 336,
+      "w": 112,
+      "h": 24,
+      "text": {
+        "de": "=08-Y10/51",
+        "en": "=08-Y10/51",
+        "es": "=08-Y10/51"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_20",
+      "x": 1113,
+      "y": 376,
+      "w": 112,
+      "h": 24,
+      "text": {
+        "de": "=08-Y10/50",
+        "en": "=08-Y10/50",
+        "es": "=08-Y10/50"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_21",
+      "x": 1113,
+      "y": 472,
+      "w": 112,
+      "h": 24,
+      "text": {
+        "de": "=08-Y10/41",
+        "en": "=08-Y10/41",
+        "es": "=08-Y10/41"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_22",
+      "x": 1113,
+      "y": 512,
+      "w": 112,
+      "h": 24,
+      "text": {
+        "de": "=08-Y10/40",
+        "en": "=08-Y10/40",
+        "es": "=08-Y10/40"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_24",
+      "x": 1521,
+      "y": 200,
+      "w": 112,
+      "h": 24,
+      "text": {
+        "de": "=08-Y10/31",
+        "en": "=08-Y10/31",
+        "es": "=08-Y10/31"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_25",
+      "x": 1521,
+      "y": 240,
+      "w": 112,
+      "h": 24,
+      "text": {
+        "de": "=08-Y10/30",
+        "en": "=08-Y10/30",
+        "es": "=08-Y10/30"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_27",
+      "x": 1521,
+      "y": 336,
+      "w": 112,
+      "h": 24,
+      "text": {
+        "de": "=08-Y10/21",
+        "en": "=08-Y10/21",
+        "es": "=08-Y10/21"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_28",
+      "x": 1521,
+      "y": 376,
+      "w": 112,
+      "h": 24,
+      "text": {
+        "de": "=08-Y10/20",
+        "en": "=08-Y10/20",
+        "es": "=08-Y10/20"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_29",
+      "x": 1521,
+      "y": 472,
+      "w": 112,
+      "h": 24,
+      "text": {
+        "de": "=08-Y10/11",
+        "en": "=08-Y10/11",
+        "es": "=08-Y10/11"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_30",
+      "x": 1521,
+      "y": 512,
+      "w": 112,
+      "h": 24,
+      "text": {
+        "de": "=08-Y10/10",
+        "en": "=08-Y10/10",
+        "es": "=08-Y10/10"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_48",
+      "x": 1296,
+      "y": 193,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "Clamp.InOut.UpperDie.IX_Clamped_5"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_31",
+      "x": 1320,
+      "y": 193,
+      "w": 78,
+      "h": 24,
+      "text": {
+        "de": "-F11/6",
+        "en": "-F11/6",
+        "es": "-F11/6"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_49",
+      "x": 1296,
+      "y": 465,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "Clamp.InOut.UpperDie.IX_Clamped_3"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_32",
+      "x": 1320,
+      "y": 465,
+      "w": 78,
+      "h": 24,
+      "text": {
+        "de": "-F11/4",
+        "en": "-F11/4",
+        "es": "-F11/4"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_50",
+      "x": 1704,
+      "y": 193,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "Clamp.InOut.UpperDie.IX_Clamped_2"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_33",
+      "x": 1728,
+      "y": 193,
+      "w": 78,
+      "h": 24,
+      "text": {
+        "de": "-F11/3",
+        "en": "-F11/3",
+        "es": "-F11/3"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_34",
+      "x": 1728,
+      "y": 329,
+      "w": 78,
+      "h": 24,
+      "text": {
+        "de": "-F11/2",
+        "en": "-F11/2",
+        "es": "-F11/2"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_35",
+      "x": 1728,
+      "y": 465,
+      "w": 78,
+      "h": 24,
+      "text": {
+        "de": "-F11/1",
+        "en": "-F11/1",
+        "es": "-F11/1"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_51",
+      "x": 1704,
+      "y": 329,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "Clamp.InOut.UpperDie.IX_Clamped_1_2"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_52",
+      "x": 1704,
+      "y": 465,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal",
+      "tags": {
+        "ProcessValue": "Clamp.InOut.UpperDie.IX_Clamped_1_1"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_37",
+      "x": 1606,
+      "y": 619,
+      "w": 107,
+      "h": 24,
+      "text": {
+        "de": "=08-F19",
+        "en": "=08-F19",
+        "es": "=08-F19"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_53",
+      "x": 1550,
+      "y": 601,
+      "w": 23,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "StatusSignal_Not",
+      "tags": {
+        "ProcessValue": "Clamp.InOut.Pump.IX_PressureNotReached"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_38",
+      "x": 1600,
+      "y": 600,
+      "w": 257,
+      "h": 24,
+      "text": {
+        "de": "Druckschalter Pumpe",
+        "en": "Pressure switch pump",
+        "es": "Presóstato bomba"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_39",
+      "x": 1600,
+      "y": 672,
+      "w": 257,
+      "h": 24,
+      "text": {
+        "de": "Istdruck Pumpe",
+        "en": "Actual pressure pump",
+        "es": "Presóstato bomba"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_107",
+      "x": 1224,
+      "y": 801,
+      "w": 73,
+      "h": 33,
+      "text": {
+        "de": "Kreis 1",
+        "en": "Cir. 1",
+        "es": "Cir. 1"
+      },
+      "font": {
+        "size": 21,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_108",
+      "x": 1128,
+      "y": 801,
+      "w": 73,
+      "h": 33,
+      "text": {
+        "de": "Kreis 2",
+        "en": "Cir. 2",
+        "es": "Cir. 2"
+      },
+      "font": {
+        "size": 21,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_109",
+      "x": 1320,
+      "y": 801,
+      "w": 73,
+      "h": 33,
+      "text": {
+        "de": "Kreis 3",
+        "en": "Cir. 3",
+        "es": "Cir. 3"
+      },
+      "font": {
+        "size": 21,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_110",
+      "x": 1062,
+      "y": 801,
+      "w": 73,
+      "h": 33,
+      "text": {
+        "de": "Kreis 4",
+        "en": "Cir. 4",
+        "es": "Cir. 4"
+      },
+      "font": {
+        "size": 21,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_111",
+      "x": 1385,
+      "y": 801,
+      "w": 73,
+      "h": 33,
+      "text": {
+        "de": "Kreis 5",
+        "en": "Cir. 5",
+        "es": "Cir. 5"
+      },
+      "font": {
+        "size": 21,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "IOField",
+      "name": "EA-Feld_Zeiger_13",
+      "x": 1586,
+      "y": 696,
+      "w": 67,
+      "h": 25,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Clamp.Act.pumpPressure"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_40",
+      "x": 1663,
+      "y": 696,
+      "w": 47,
+      "h": 25,
+      "text": {
+        "de": "bar",
+        "en": "bar",
+        "es": "bar"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_15",
+      "kind": "FaceplateInstance",
+      "name": "Buttom3DNurGrafikFarbe_1",
+      "x": 1440,
+      "y": 12,
+      "w": 82,
+      "h": 35,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Buttom3DNurGrafikFarbe V 1.0.5",
+        "interface": {
+          "TagPLC": "hmi.Operate.ProdData.ButtonTakeOver"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "vbs_Pd_TakeOver",
+              "type": "VBScript"
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_15",
+      "kind": "FaceplateInstance",
+      "name": "Buttom3DNurGrafikFarbe_2",
+      "x": 1544,
+      "y": 12,
+      "w": 82,
+      "h": 35,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Buttom3DNurGrafikFarbe V 1.0.5",
+        "interface": {
+          "TagPLC": "hmi.Operate.ProdData.ButtonUndo"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "vbs_Pd_Undo",
+              "type": "VBScript"
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_15",
+      "kind": "IOField",
+      "name": "EA-Feld_4",
+      "x": 204,
+      "y": 24,
+      "w": 1147,
+      "h": 20,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "hmiProdDataOfflineRecordTextline"
+      },
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_16",
+      "kind": "Rectangle",
+      "name": "HideButtons_1020_1",
+      "x": 1427,
+      "y": 10,
+      "w": 210,
+      "h": 42
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    }
+  ]
+}

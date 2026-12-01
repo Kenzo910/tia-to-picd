@@ -1,0 +1,590 @@
+{
+  "source": "Help_AutoCam.xml",
+  "screen": {
+    "name": "Help_AutoCam",
+    "type": "ScreenPopup",
+    "number": null,
+    "width": 1200,
+    "height": 600,
+    "activeLayer": 0
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 2
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 2
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 12
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 11
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 8
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 0,
+      "y": 0,
+      "w": 1200,
+      "h": 600
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_1",
+      "x": 240,
+      "y": 304,
+      "w": 60,
+      "h": 30
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_2",
+      "x": 3,
+      "y": 0,
+      "w": 1072,
+      "h": 30,
+      "text": {
+        "de": "Hilfe Automationsnocken",
+        "en": "Automation cam help",
+        "es": "Socorro leva de automatización"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 1072,
+      "y": 0,
+      "w": 128,
+      "h": 30,
+      "text": {
+        "de": "X",
+        "en": "X",
+        "es": "X"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_3",
+      "x": 32,
+      "y": 80,
+      "w": 72,
+      "h": 32,
+      "text": {
+        "de": "Typ 0:",
+        "en": "Type 0:",
+        "es": "Tipo 0:"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_4",
+      "x": 32,
+      "y": 232,
+      "w": 72,
+      "h": 32,
+      "text": {
+        "de": "Typ 1:",
+        "en": "Type 1:",
+        "es": "Tipo 1:"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_1",
+      "x": 112,
+      "y": 88,
+      "w": 200,
+      "h": 133
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_2",
+      "x": 112,
+      "y": 240,
+      "w": 200,
+      "h": 133
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_3",
+      "x": 112,
+      "y": 392,
+      "w": 200,
+      "h": 133
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_5",
+      "x": 32,
+      "y": 384,
+      "w": 72,
+      "h": 32,
+      "text": {
+        "de": "Typ 2:",
+        "en": "Type 2:",
+        "es": "Tipo 2:"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_6",
+      "x": 424,
+      "y": 80,
+      "w": 624,
+      "h": 33,
+      "text": {
+        "de": "Typ 0: Wegabhängig Ein- und Ausschalten",
+        "en": "Type 0: Stroke-dep. switching on and off",
+        "es": "Tipo 0: conectar y desconectar en función de la ruta"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_7",
+      "x": 424,
+      "y": 232,
+      "w": 624,
+      "h": 33,
+      "text": {
+        "de": "Typ 1: Wegabhängig und Richtungsabhängig Ein- und Ausschalten",
+        "en": "Type 1: Stroke-dep. and dir.-dep. switching on and off",
+        "es": "Tipo 1: conectar y desconectar en función de la dirección y la ruta"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_8",
+      "x": 424,
+      "y": 384,
+      "w": 624,
+      "h": 33,
+      "text": {
+        "de": "Typ 2: Wegabhängig Einschalten und Zeitabhängig Ausschalten",
+        "en": "Type 2: Stroke-dep. switch-on and time-dep. switch-off",
+        "es": "Tipo 0: conectar y desconectar en función de la ruta"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_9",
+      "x": 424,
+      "y": 112,
+      "w": 664,
+      "h": 124,
+      "text": {
+        "de": "Beim überfahren des programmierten Wegpunktes Ein, wird der Nockeneingeschaltet, und beim Überfahren des Wegpunktes Aus wird der Nocken wiederausgeschaltet. Der Nocken schaltet Richtungsunabhängig!Ist der Einschaltwert kleiner als der Ausschaltwert, funktioniert der Nocken invertiert.",
+        "en": "The cam is switched on when passing over the programmed waypoint On, and the cam is switched off again when passing over the programmed waypointOff. The cam switches regardless of the direction!If the switch-on val. is smaller than the switch-off val., the cam func. inverted.",
+        "es": "Al pasar por el punto de ruta programado Encendido, las levas se conectan,y al pasar por el punto de ruta Apagado, las levas se vuelven a desconectar.¡Las levas se activan independientemente de la dirección!Si el valor de conexión es menor que el valor de desconexión, las levan funcionan a la inversa."
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_10",
+      "x": 424,
+      "y": 264,
+      "w": 624,
+      "h": 89,
+      "text": {
+        "de": "Beim überfahren des programmierten Wegpunktes Ein und der programmiertenRichtung wird der Nocken eingeschaltet, und beim Überfahren des Wegpunktes Ausund der programmierten Richtung wird der Nocken wieder ausgeschaltet.",
+        "en": "The cam is switched on when passing over the programmed waypoint On and the programmed direction, and the cam is switched off again when passing over the waypoint Off and the programmed direction.",
+        "es": "Al pasar por el punto de ruta programado Encendido y la direcciónprogramada, se conectan las levas, y al pasar por el punto de ruta Apagado y la dirección programada, las levas se vuelven a desconectar."
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_11",
+      "x": 424,
+      "y": 408,
+      "w": 624,
+      "h": 89,
+      "text": {
+        "de": "Beim überfahren des programmierten Wegpunktes Ein und der programmiertenRichtung wird der Nocken eingeschaltet, der Nocken wird dann nach derprogrammierten Zeit wieder ausgeschaltet.",
+        "en": "The cam is switched on when passing over the programmed waypoint On and the programmed direction, the cam is then switched off again after the programmed time.",
+        "es": "Al pasar por el punto de ruta programado Encendido y la dirección programada, se conectan las levas; las levas se desconectan de nuevo una vez que haya transcurrido el tiempo programado."
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Line",
+      "name": "Linie_2",
+      "x": 152,
+      "y": 516,
+      "w": 150,
+      "h": 0
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Line",
+      "name": "Linie_3",
+      "x": 151,
+      "y": 434,
+      "w": 0,
+      "h": 72
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Line",
+      "name": "Linie_4",
+      "x": 136,
+      "y": 429,
+      "w": 0,
+      "h": 16
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Line",
+      "name": "Linie_5",
+      "x": 151,
+      "y": 282,
+      "w": 0,
+      "h": 72
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Line",
+      "name": "Linie_6",
+      "x": 136,
+      "y": 277,
+      "w": 0,
+      "h": 16
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Line",
+      "name": "Linie_7",
+      "x": 138,
+      "y": 108,
+      "w": 0,
+      "h": 95
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Line",
+      "name": "Linie_8",
+      "x": 152,
+      "y": 131,
+      "w": 0,
+      "h": 72
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Line",
+      "name": "Linie_9",
+      "x": 280,
+      "y": 106,
+      "w": 0,
+      "h": 96
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Line",
+      "name": "Linie_10",
+      "x": 266,
+      "y": 126,
+      "w": 0,
+      "h": 76
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Line",
+      "name": "Linie_11",
+      "x": 266,
+      "y": 277,
+      "w": 0,
+      "h": 76
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Line",
+      "name": "Linie_12",
+      "x": 272,
+      "y": 277,
+      "w": 0,
+      "h": 16
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_12",
+      "x": 216,
+      "y": 509,
+      "w": 14,
+      "h": 15,
+      "text": {
+        "de": "t",
+        "en": "t",
+        "es": "t"
+      },
+      "font": {
+        "size": 12,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_13",
+      "x": 48,
+      "y": 429,
+      "w": 86,
+      "h": 15,
+      "text": {
+        "de": "Ein",
+        "en": "On",
+        "es": "Encendido"
+      },
+      "font": {
+        "size": 13,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_14",
+      "x": 48,
+      "y": 277,
+      "w": 86,
+      "h": 15,
+      "text": {
+        "de": "Ein",
+        "en": "On",
+        "es": "Encendido"
+      },
+      "font": {
+        "size": 13,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_15",
+      "x": 51,
+      "y": 101,
+      "w": 86,
+      "h": 15,
+      "text": {
+        "de": "Ein",
+        "en": "On",
+        "es": "Encendido"
+      },
+      "font": {
+        "size": 13,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_16",
+      "x": 35,
+      "y": 125,
+      "w": 102,
+      "h": 15,
+      "text": {
+        "de": "Aus",
+        "en": "Off",
+        "es": "Desactivado"
+      },
+      "font": {
+        "size": 13,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_17",
+      "x": 283,
+      "y": 101,
+      "w": 78,
+      "h": 15,
+      "text": {
+        "de": "Ein",
+        "en": "On",
+        "es": "Encendido"
+      },
+      "font": {
+        "size": 13,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_18",
+      "x": 283,
+      "y": 125,
+      "w": 102,
+      "h": 15,
+      "text": {
+        "de": "Aus",
+        "en": "Off",
+        "es": "Desactivado"
+      },
+      "font": {
+        "size": 13,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_19",
+      "x": 280,
+      "y": 277,
+      "w": 102,
+      "h": 15,
+      "text": {
+        "de": "Aus",
+        "en": "Off",
+        "es": "Desactivado"
+      },
+      "font": {
+        "size": 13,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_1",
+      "x": 0,
+      "y": 0,
+      "w": 1000,
+      "h": 600,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    }
+  ]
+}

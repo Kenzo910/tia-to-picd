@@ -1,0 +1,5477 @@
+{
+  "source": "1010_PDat_ProdDataList.xml",
+  "screen": {
+    "name": "1010_PDat_ProdDataList",
+    "type": "Screen",
+    "number": 1010,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 15
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 51
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 8
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 6
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 20
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 84
+    },
+    {
+      "name": "Layer_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 5
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Schaltflächen Bild",
+      "index": 30,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 27
+    },
+    {
+      "name": "Schaltflächen Global",
+      "index": 31,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 1
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 232,
+      "y": 64,
+      "w": 100,
+      "h": 25,
+      "text": {
+        "de": "Name:",
+        "en": "Name:",
+        "es": "Nombre:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_2",
+      "x": 752,
+      "y": 64,
+      "w": 400,
+      "h": 25,
+      "text": {
+        "de": "Kommentar:",
+        "en": "Comment:",
+        "es": "Comentario:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_3",
+      "x": 1292,
+      "y": 64,
+      "w": 180,
+      "h": 25,
+      "text": {
+        "de": "Datum:",
+        "en": "Date:",
+        "es": "Fecha:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_1",
+      "x": 240,
+      "y": 89,
+      "w": 506,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_2",
+      "x": 755,
+      "y": 89,
+      "w": 533,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_3",
+      "x": 1292,
+      "y": 89,
+      "w": 204,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_6",
+      "x": 124,
+      "y": 64,
+      "w": 60,
+      "h": 25,
+      "text": {
+        "de": "ID:",
+        "en": "ID:",
+        "es": "ID:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_5",
+      "x": 128,
+      "y": 89,
+      "w": 102,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_6",
+      "x": 128,
+      "y": 822,
+      "w": 300,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_5",
+      "x": 128,
+      "y": 797,
+      "w": 152,
+      "h": 25,
+      "text": {
+        "de": "Status",
+        "en": "Status",
+        "es": "Estatus"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_80",
+      "x": 232,
+      "y": 99,
+      "w": 440,
+      "h": 30,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 40,
+        "pattern": "????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.if.filterName"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_SearchName"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_82",
+      "x": 752,
+      "y": 99,
+      "w": 470,
+      "h": 30,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 45,
+        "pattern": "?????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.if.filterDesc"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_SearchDescription"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_79",
+      "x": 128,
+      "y": 824,
+      "w": 56,
+      "h": 24,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "RecipeCreate.DataSet.Counter"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_4",
+      "x": 552,
+      "y": 808,
+      "w": 200,
+      "h": 41,
+      "text": {
+        "de": "... bin beschäftigt ...",
+        "en": "... I'm busy ...",
+        "es": "... estoy ocupado ..."
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_9",
+      "x": 184,
+      "y": 824,
+      "w": 242,
+      "h": 24,
+      "text": {
+        "de": "Datensätze geladen",
+        "en": "Data sets loaded",
+        "es": "Registros de datos cargados"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_13",
+      "x": 764,
+      "y": 824,
+      "w": 167,
+      "h": 25,
+      "text": {
+        "de": "Datensätze gefiltert :",
+        "en": "Filtered data sets:",
+        "es": "Registros filtrados"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_85",
+      "x": 936,
+      "y": 824,
+      "w": 56,
+      "h": 24,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.if.info.receipeCountFiltered"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_14",
+      "x": 764,
+      "y": 799,
+      "w": 62,
+      "h": 25,
+      "text": {
+        "de": "Seite :",
+        "en": "Side:",
+        "es": "página:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_86",
+      "x": 850,
+      "y": 800,
+      "w": 56,
+      "h": 24,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.if.info.pageNbr"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_15",
+      "x": 904,
+      "y": 799,
+      "w": 38,
+      "h": 25,
+      "text": {
+        "de": "von",
+        "en": "Frm",
+        "es": "de"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_87",
+      "x": 936,
+      "y": 800,
+      "w": 56,
+      "h": 24,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.if.info.pageCount"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_7",
+      "x": 1578,
+      "y": 105,
+      "w": 276,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_8",
+      "x": 1578,
+      "y": 80,
+      "w": 276,
+      "h": 25,
+      "text": {
+        "de": "Verwalten:",
+        "en": "Manage:",
+        "es": "Gestionar"
+      },
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_81",
+      "x": 1794,
+      "y": 80,
+      "w": 50,
+      "h": 25,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "Pd_IdSelectList"
+      },
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_10",
+      "x": 1769,
+      "y": 80,
+      "w": 35,
+      "h": 25,
+      "text": {
+        "de": "ID:",
+        "en": "ID:",
+        "es": "ID:"
+      },
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_4",
+      "x": 1578,
+      "y": 369,
+      "w": 276,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_16",
+      "x": 1578,
+      "y": 344,
+      "w": 188,
+      "h": 25,
+      "text": {
+        "de": "Verwalten Fkt. Speichern:",
+        "en": "Manage Fct. Save:",
+        "es": "Gestionar función de guardar"
+      },
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_93",
+      "x": 1794,
+      "y": 344,
+      "w": 50,
+      "h": 25,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "Pd_If_IdStore"
+      },
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_17",
+      "x": 1769,
+      "y": 344,
+      "w": 35,
+      "h": 25,
+      "text": {
+        "de": "ID:",
+        "en": "ID:",
+        "es": "ID:"
+      },
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_2",
+      "x": 164,
+      "y": 64,
+      "w": 20,
+      "h": 20,
+      "mode": "Output",
+      "pictureList": "SortDesc",
+      "tags": {
+        "ProcessValue": "Receipes.Display.if.sortBy.idDesc"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_4",
+      "x": 683,
+      "y": 64,
+      "w": 20,
+      "h": 20,
+      "mode": "Output",
+      "pictureList": "SortDesc",
+      "tags": {
+        "ProcessValue": "Receipes.Display.if.sortBy.nameDesc"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_5",
+      "x": 1217,
+      "y": 64,
+      "w": 20,
+      "h": 20,
+      "mode": "Output",
+      "pictureList": "SortDesc",
+      "tags": {
+        "ProcessValue": "Receipes.Display.if.sortBy.descrDesc"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_6",
+      "x": 1427,
+      "y": 64,
+      "w": 20,
+      "h": 20,
+      "mode": "Output",
+      "pictureList": "SortDesc",
+      "tags": {
+        "ProcessValue": "Receipes.Display.if.sortBy.rcpNbrDesc"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_7",
+      "x": 196,
+      "y": 64,
+      "w": 20,
+      "h": 20,
+      "mode": "Output",
+      "pictureList": "SortUndesc",
+      "tags": {
+        "ProcessValue": "Receipes.Display.if.sortBy.idAsc"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_8",
+      "x": 707,
+      "y": 64,
+      "w": 20,
+      "h": 20,
+      "mode": "Output",
+      "pictureList": "SortUndesc",
+      "tags": {
+        "ProcessValue": "Receipes.Display.if.sortBy.nameAsc"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_9",
+      "x": 1241,
+      "y": 64,
+      "w": 20,
+      "h": 20,
+      "mode": "Output",
+      "pictureList": "SortUndesc",
+      "tags": {
+        "ProcessValue": "Receipes.Display.if.sortBy.descrAsc"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_10",
+      "x": 1451,
+      "y": 64,
+      "w": 20,
+      "h": 20,
+      "mode": "Output",
+      "pictureList": "SortUndesc",
+      "tags": {
+        "ProcessValue": "Receipes.Display.if.sortBy.rcpNbrAsc"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Button",
+      "name": "Schaltfläche_1",
+      "x": 154,
+      "y": 56,
+      "w": 40,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.descrAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.descrDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.idAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.idDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.nameAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.nameDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.rcpNbrAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.rcpNbrDesc"
+              }
+            },
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.idDesc"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "0"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Button",
+      "name": "Schaltfläche_17",
+      "x": 194,
+      "y": 56,
+      "w": 40,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.descrAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.descrDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.idAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.idDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.nameAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.nameDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.rcpNbrAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.rcpNbrDesc"
+              }
+            },
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.idAsc"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "0"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Button",
+      "name": "Schaltfläche_21",
+      "x": 665,
+      "y": 56,
+      "w": 40,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.descrAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.descrDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.idAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.idDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.nameAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.nameDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.rcpNbrAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.rcpNbrDesc"
+              }
+            },
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.nameDesc"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "0"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Button",
+      "name": "Schaltfläche_27",
+      "x": 1199,
+      "y": 56,
+      "w": 40,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.descrAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.descrDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.idAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.idDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.nameAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.nameDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.rcpNbrAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.rcpNbrDesc"
+              }
+            },
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.descrDesc"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "0"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Button",
+      "name": "Schaltfläche_28",
+      "x": 1409,
+      "y": 56,
+      "w": 40,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.descrAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.descrDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.idAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.idDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.nameAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.nameDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.rcpNbrAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.rcpNbrDesc"
+              }
+            },
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.rcpNbrDesc"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "0"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Button",
+      "name": "Schaltfläche_29",
+      "x": 705,
+      "y": 56,
+      "w": 40,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.descrAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.descrDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.idAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.idDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.nameAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.nameDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.rcpNbrAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.rcpNbrDesc"
+              }
+            },
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.nameAsc"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "0"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Button",
+      "name": "Schaltfläche_30",
+      "x": 1239,
+      "y": 56,
+      "w": 40,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.descrAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.descrDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.idAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.idDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.nameAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.nameDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.rcpNbrAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.rcpNbrDesc"
+              }
+            },
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.descrAsc"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "0"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Button",
+      "name": "Schaltfläche_32",
+      "x": 1449,
+      "y": 56,
+      "w": 40,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.descrAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.descrDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.idAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.idDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.nameAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.nameDesc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.rcpNbrAsc"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.rcpNbrDesc"
+              }
+            },
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.sortBy.rcpNbrAsc"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "0"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Lib_HMI_Buttom3DMitGrafik_1",
+      "x": 1592,
+      "y": 800,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Online",
+        "en": "Online",
+        "es": "Online"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DMitGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Online",
+          "TextGedrückt": "Online",
+          "TagPLC": "hmi.Operate.ProdData.ButtonOnline"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "vbs_Pd_OnOffline",
+              "type": "VBScript",
+              "params": {
+                "Mode": "online"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.ProdData.ButtonOnline.Status.LED",
+                "Value": "HMI_ButtonOnlineOfflineOnlineGreen"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.ProdData.ButtonOffline.Status.LED",
+                "Value": "HMI_ButtonColourOfflineOnlineGrey"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Lib_HMI_Buttom3DMitGrafik_2",
+      "x": 1728,
+      "y": 800,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Offline",
+        "en": "Offline",
+        "es": "Offline"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DMitGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Offline",
+          "TextGedrückt": "Offline",
+          "TagPLC": "hmi.Operate.ProdData.ButtonOffline"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "vbs_Pd_OnOffline",
+              "type": "VBScript",
+              "params": {
+                "Mode": "offline"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.ProdData.ButtonOnline.Status.LED",
+                "Value": "HMI_ButtonColourOfflineOnlineGrey"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.ProdData.ButtonOffline.Status.LED",
+                "Value": "HMI_ButtonOnlineOfflineOnlineGreen"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_12",
+      "x": 1532,
+      "y": 49,
+      "w": 91,
+      "h": 25,
+      "text": {
+        "de": "ID-Store:",
+        "en": "ID-Store:",
+        "es": "ID-Store:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_18",
+      "x": 1532,
+      "y": 16,
+      "w": 95,
+      "h": 25,
+      "text": {
+        "de": "ID-Online:",
+        "en": "ID-Online:",
+        "es": "ID-Online:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_11",
+      "x": 891,
+      "y": 27,
+      "w": 110,
+      "h": 25,
+      "text": {
+        "de": "Angemeldet",
+        "en": "Registered",
+        "es": "Registrar"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_19",
+      "x": 1700,
+      "y": 16,
+      "w": 95,
+      "h": 25,
+      "text": {
+        "de": "ID-Angem.:",
+        "en": "ID-Regist.:",
+        "es": "ID-Regist.:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_1",
+      "x": 723,
+      "y": 104,
+      "w": 20,
+      "h": 20,
+      "mode": "Output",
+      "pictureList": "ProdDataSearch",
+      "tags": {
+        "ProcessValue": "Pd_SearchName"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_3",
+      "x": 1255,
+      "y": 104,
+      "w": 20,
+      "h": 20,
+      "mode": "Output",
+      "pictureList": "ProdDataSearch",
+      "tags": {
+        "ProcessValue": "Pd_SearchDescription"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicView",
+      "name": "ListDown",
+      "x": 1504,
+      "y": 682,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicView",
+      "name": "ListLast",
+      "x": 1504,
+      "y": 737,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicView",
+      "name": "ListUp",
+      "x": 1504,
+      "y": 212,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicView",
+      "name": "ListFirst",
+      "x": 1504,
+      "y": 160,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_8",
+      "x": 1584,
+      "y": 794,
+      "w": 276,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_7",
+      "x": 1584,
+      "y": 769,
+      "w": 276,
+      "h": 25,
+      "text": {
+        "de": "Online - Offline",
+        "en": "Online - Offline",
+        "es": "Online - Offline"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "ButtonOffline_2",
+      "x": 1584,
+      "y": 376,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Speichern",
+        "en": "Save",
+        "es": "Guardar"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DMitGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Speichern",
+          "TextGedrückt": "Speichern",
+          "TagPLC": "hmi.Operate.ProdData.ButtonSave"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "vbs_Pd_FctStore",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "ButtonOffline_3",
+      "x": 1584,
+      "y": 248,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Löschen",
+        "en": "Delete",
+        "es": "Borrar"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DMitGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Löschen",
+          "TextGedrückt": "Löschen",
+          "TagPLC": "hmi.Operate.ProdData.ButtonDelete"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "1900_Record_MessageBoxDelete",
+                "X coordinate": "533",
+                "Y coordinate": "284",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "ButtonOffline_4",
+      "x": 1584,
+      "y": 112,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Laden",
+        "en": "Load",
+        "es": "Cargar"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DMitGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Laden",
+          "TextGedrückt": "Laden",
+          "TagPLC": "hmi.Operate.ProdData.ButtonLoad"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "vbs_Pd_FctLoadByList",
+              "type": "VBScript"
+            },
+            {
+              "fn": "vbs_ForceRatingReset",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "ButtonOffline_5",
+      "x": 1728,
+      "y": 112,
+      "w": 133,
+      "h": 46,
+      "text": {
+        "de": "Neuer Name",
+        "en": "New name",
+        "es": "Nuevo nombre"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DMitGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Neuer Name",
+          "TextGedrückt": "Neuer Name",
+          "TagPLC": "hmi.Operate.ProdData.ButtonRename"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "1905_Record_MessageBoxRename",
+                "X coordinate": "533",
+                "Y coordinate": "50",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "ButtonOffline_6",
+      "x": 1728,
+      "y": 168,
+      "w": 133,
+      "h": 46,
+      "text": {
+        "de": "Speichern als",
+        "en": "Save as",
+        "es": "Guardar como"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DMitGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Speichern als",
+          "TextGedrückt": "Speichern als",
+          "TagPLC": "hmi.Operate.ProdData.ButtonSaveAs"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "1902_Record_MessageBoxSaveAs",
+                "X coordinate": "533",
+                "Y coordinate": "50",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "ButtonOffline_1",
+      "x": 1584,
+      "y": 168,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Anmelden",
+        "en": "Register",
+        "es": "Registrar"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DMitGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Anmelden",
+          "TextGedrückt": "Anmelden",
+          "TagPLC": "hmi.Operate.ProdData.ButtonRegister"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "vbs_Pd_FctRegister",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 132,
+      "y": 145,
+      "w": 1356,
+      "h": 32
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Rectangle",
+      "name": "Rechteck_2",
+      "x": 132,
+      "y": 177,
+      "w": 1356,
+      "h": 32
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Rectangle",
+      "name": "Rechteck_3",
+      "x": 132,
+      "y": 209,
+      "w": 1356,
+      "h": 32
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Rectangle",
+      "name": "Rechteck_4",
+      "x": 132,
+      "y": 241,
+      "w": 1356,
+      "h": 32
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Rectangle",
+      "name": "Rechteck_5",
+      "x": 132,
+      "y": 273,
+      "w": 1356,
+      "h": 32
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Rectangle",
+      "name": "Rechteck_6",
+      "x": 132,
+      "y": 305,
+      "w": 1356,
+      "h": 32
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Rectangle",
+      "name": "Rechteck_7",
+      "x": 132,
+      "y": 337,
+      "w": 1356,
+      "h": 32
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Rectangle",
+      "name": "Rechteck_8",
+      "x": 132,
+      "y": 369,
+      "w": 1356,
+      "h": 32
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Rectangle",
+      "name": "Rechteck_9",
+      "x": 132,
+      "y": 401,
+      "w": 1356,
+      "h": 32
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Rectangle",
+      "name": "Rechteck_10",
+      "x": 132,
+      "y": 433,
+      "w": 1356,
+      "h": 32
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Rectangle",
+      "name": "Rechteck_11",
+      "x": 132,
+      "y": 465,
+      "w": 1356,
+      "h": 32
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Rectangle",
+      "name": "Rechteck_12",
+      "x": 132,
+      "y": 497,
+      "w": 1356,
+      "h": 32
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Rectangle",
+      "name": "Rechteck_13",
+      "x": 132,
+      "y": 529,
+      "w": 1356,
+      "h": 32
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Rectangle",
+      "name": "Rechteck_15",
+      "x": 132,
+      "y": 561,
+      "w": 1356,
+      "h": 32
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Rectangle",
+      "name": "Rechteck_16",
+      "x": 132,
+      "y": 593,
+      "w": 1356,
+      "h": 32
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Rectangle",
+      "name": "Rechteck_17",
+      "x": 132,
+      "y": 625,
+      "w": 1356,
+      "h": 32
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Rectangle",
+      "name": "Rechteck_18",
+      "x": 132,
+      "y": 657,
+      "w": 1356,
+      "h": 32
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Rectangle",
+      "name": "Rechteck_19",
+      "x": 132,
+      "y": 689,
+      "w": 1356,
+      "h": 32
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Rectangle",
+      "name": "Rechteck_20",
+      "x": 132,
+      "y": 721,
+      "w": 1356,
+      "h": 32
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Rectangle",
+      "name": "Rechteck_21",
+      "x": 132,
+      "y": 753,
+      "w": 1356,
+      "h": 32
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld",
+      "x": 752,
+      "y": 144,
+      "w": 540,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[1].DESC"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_1",
+      "x": 224,
+      "y": 144,
+      "w": 530,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[1].NAME"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_0",
+      "x": 1292,
+      "y": 144,
+      "w": 200,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 20,
+        "pattern": "????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[1].CHANGED_DATE"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_47",
+      "x": 136,
+      "y": 144,
+      "w": 88,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[1].ID"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_2",
+      "x": 752,
+      "y": 177,
+      "w": 540,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[2].DESC"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_3",
+      "x": 224,
+      "y": 177,
+      "w": 530,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[2].NAME"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_5",
+      "x": 1292,
+      "y": 177,
+      "w": 200,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 20,
+        "pattern": "????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[2].CHANGED_DATE"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_6",
+      "x": 136,
+      "y": 177,
+      "w": 88,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[2].ID"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_7",
+      "x": 752,
+      "y": 209,
+      "w": 540,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[3].DESC"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_8",
+      "x": 224,
+      "y": 209,
+      "w": 530,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[3].NAME"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_9",
+      "x": 1292,
+      "y": 209,
+      "w": 200,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 20,
+        "pattern": "????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[3].CHANGED_DATE"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_10",
+      "x": 136,
+      "y": 209,
+      "w": 88,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[3].ID"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_11",
+      "x": 752,
+      "y": 241,
+      "w": 540,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[4].DESC"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_12",
+      "x": 224,
+      "y": 241,
+      "w": 530,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[4].NAME"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_13",
+      "x": 1292,
+      "y": 241,
+      "w": 200,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 20,
+        "pattern": "????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[4].CHANGED_DATE"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_14",
+      "x": 136,
+      "y": 241,
+      "w": 88,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[4].ID"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_15",
+      "x": 752,
+      "y": 273,
+      "w": 540,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[5].DESC"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_16",
+      "x": 224,
+      "y": 273,
+      "w": 530,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[5].NAME"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_17",
+      "x": 1292,
+      "y": 273,
+      "w": 200,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 20,
+        "pattern": "????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[5].CHANGED_DATE"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_18",
+      "x": 136,
+      "y": 273,
+      "w": 88,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[5].ID"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_19",
+      "x": 752,
+      "y": 305,
+      "w": 540,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[6].DESC"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_20",
+      "x": 224,
+      "y": 305,
+      "w": 530,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[6].NAME"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_21",
+      "x": 1292,
+      "y": 305,
+      "w": 200,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 20,
+        "pattern": "????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[6].CHANGED_DATE"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_22",
+      "x": 136,
+      "y": 305,
+      "w": 88,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[6].ID"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_23",
+      "x": 752,
+      "y": 337,
+      "w": 540,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[7].DESC"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_24",
+      "x": 224,
+      "y": 337,
+      "w": 530,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[7].NAME"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_25",
+      "x": 1292,
+      "y": 337,
+      "w": 200,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 20,
+        "pattern": "????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[7].CHANGED_DATE"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_26",
+      "x": 136,
+      "y": 337,
+      "w": 88,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[7].ID"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_27",
+      "x": 752,
+      "y": 369,
+      "w": 540,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[8].DESC"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_28",
+      "x": 224,
+      "y": 369,
+      "w": 530,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[8].NAME"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_29",
+      "x": 1292,
+      "y": 369,
+      "w": 200,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 20,
+        "pattern": "????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[8].CHANGED_DATE"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_30",
+      "x": 136,
+      "y": 369,
+      "w": 88,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[8].ID"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_31",
+      "x": 752,
+      "y": 401,
+      "w": 540,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[9].DESC"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_32",
+      "x": 224,
+      "y": 401,
+      "w": 530,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[9].NAME"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_33",
+      "x": 1292,
+      "y": 401,
+      "w": 200,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 20,
+        "pattern": "????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[9].CHANGED_DATE"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_34",
+      "x": 136,
+      "y": 401,
+      "w": 88,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[9].ID"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_35",
+      "x": 752,
+      "y": 433,
+      "w": 540,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[10].DESC"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_36",
+      "x": 224,
+      "y": 433,
+      "w": 530,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[10].NAME"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_37",
+      "x": 1292,
+      "y": 433,
+      "w": 200,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 20,
+        "pattern": "????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[10].CHANGED_DATE"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_38",
+      "x": 136,
+      "y": 433,
+      "w": 88,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[10].ID"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_39",
+      "x": 752,
+      "y": 465,
+      "w": 540,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[11].DESC"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_40",
+      "x": 224,
+      "y": 465,
+      "w": 530,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[11].NAME"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_41",
+      "x": 1292,
+      "y": 465,
+      "w": 200,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 20,
+        "pattern": "????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[11].CHANGED_DATE"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_42",
+      "x": 136,
+      "y": 465,
+      "w": 88,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[11].ID"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_43",
+      "x": 752,
+      "y": 497,
+      "w": 540,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[12].DESC"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_44",
+      "x": 224,
+      "y": 497,
+      "w": 530,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[12].NAME"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_45",
+      "x": 1292,
+      "y": 497,
+      "w": 200,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 20,
+        "pattern": "????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[12].CHANGED_DATE"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_46",
+      "x": 136,
+      "y": 497,
+      "w": 88,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[12].ID"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_48",
+      "x": 752,
+      "y": 529,
+      "w": 540,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[13].DESC"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_49",
+      "x": 224,
+      "y": 529,
+      "w": 530,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[13].NAME"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_50",
+      "x": 1292,
+      "y": 529,
+      "w": 200,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 20,
+        "pattern": "????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[13].CHANGED_DATE"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_51",
+      "x": 136,
+      "y": 529,
+      "w": 88,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[13].ID"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_52",
+      "x": 752,
+      "y": 561,
+      "w": 540,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[14].DESC"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_53",
+      "x": 224,
+      "y": 561,
+      "w": 530,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[14].NAME"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_54",
+      "x": 1292,
+      "y": 561,
+      "w": 200,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 20,
+        "pattern": "????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[14].CHANGED_DATE"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_55",
+      "x": 136,
+      "y": 561,
+      "w": 88,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[14].ID"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_56",
+      "x": 752,
+      "y": 593,
+      "w": 540,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[15].DESC"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_57",
+      "x": 224,
+      "y": 593,
+      "w": 530,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[15].NAME"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_58",
+      "x": 1292,
+      "y": 593,
+      "w": 200,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 20,
+        "pattern": "????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[15].CHANGED_DATE"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_59",
+      "x": 136,
+      "y": 593,
+      "w": 88,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[15].ID"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_60",
+      "x": 752,
+      "y": 625,
+      "w": 540,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[16].DESC"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_61",
+      "x": 224,
+      "y": 625,
+      "w": 530,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[16].NAME"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_62",
+      "x": 1292,
+      "y": 625,
+      "w": 200,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 20,
+        "pattern": "????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[16].CHANGED_DATE"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_63",
+      "x": 136,
+      "y": 625,
+      "w": 88,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[16].ID"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_64",
+      "x": 752,
+      "y": 657,
+      "w": 540,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[17].DESC"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_65",
+      "x": 224,
+      "y": 657,
+      "w": 530,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[17].NAME"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_66",
+      "x": 1292,
+      "y": 657,
+      "w": 200,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 20,
+        "pattern": "????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[17].CHANGED_DATE"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_67",
+      "x": 136,
+      "y": 657,
+      "w": 88,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[17].ID"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_68",
+      "x": 752,
+      "y": 689,
+      "w": 540,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[18].DESC"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_69",
+      "x": 224,
+      "y": 689,
+      "w": 530,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[18].NAME"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_70",
+      "x": 1292,
+      "y": 689,
+      "w": 200,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 20,
+        "pattern": "????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[18].CHANGED_DATE"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_71",
+      "x": 136,
+      "y": 689,
+      "w": 88,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[18].ID"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_72",
+      "x": 752,
+      "y": 721,
+      "w": 540,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[19].DESC"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_73",
+      "x": 224,
+      "y": 721,
+      "w": 530,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[19].NAME"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_74",
+      "x": 1292,
+      "y": 721,
+      "w": 200,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 20,
+        "pattern": "????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[19].CHANGED_DATE"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_75",
+      "x": 136,
+      "y": 721,
+      "w": 88,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[19].ID"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_76",
+      "x": 752,
+      "y": 753,
+      "w": 540,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[20].DESC"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_77",
+      "x": 224,
+      "y": 753,
+      "w": 530,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 52,
+        "pattern": "????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[20].NAME"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_78",
+      "x": 1292,
+      "y": 753,
+      "w": 200,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 20,
+        "pattern": "????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[20].CHANGED_DATE"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_83",
+      "x": 136,
+      "y": 753,
+      "w": 88,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Receipes.Display.Receipes[20].ID"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_89",
+      "x": 1618,
+      "y": 46,
+      "w": 67,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "s9999"
+      },
+      "tags": {
+        "ProcessValue": "Pd_If_IdStore"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_90",
+      "x": 1618,
+      "y": 13,
+      "w": 68,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "s9999"
+      },
+      "tags": {
+        "ProcessValue": "Pd_If_IdOnline"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_84",
+      "x": 1004,
+      "y": 24,
+      "w": 524,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 50,
+        "pattern": "??????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Die.RegisteredFromHmi.NAME"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "IOField",
+      "name": "EA-Feld_88",
+      "x": 1794,
+      "y": 13,
+      "w": 68,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "s9999"
+      },
+      "tags": {
+        "ProcessValue": "Die.RegisteredFromHmi.ID"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_15",
+      "kind": "Rectangle",
+      "name": "Rechteck_14",
+      "x": 1496,
+      "y": 144,
+      "w": 48,
+      "h": 60
+    },
+    {
+      "layer": "Layer_15",
+      "kind": "Rectangle",
+      "name": "Rechteck_22",
+      "x": 1496,
+      "y": 202,
+      "w": 48,
+      "h": 60
+    },
+    {
+      "layer": "Layer_15",
+      "kind": "Rectangle",
+      "name": "Rechteck_23",
+      "x": 1496,
+      "y": 725,
+      "w": 48,
+      "h": 60
+    },
+    {
+      "layer": "Layer_15",
+      "kind": "Rectangle",
+      "name": "Rechteck_24",
+      "x": 1496,
+      "y": 667,
+      "w": 48,
+      "h": 60
+    },
+    {
+      "layer": "Layer_15",
+      "kind": "IOField",
+      "name": "EA-Feld_4",
+      "x": 68,
+      "y": 28,
+      "w": 807,
+      "h": 20,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 98,
+        "pattern": "??????????????????????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "hmiProdDataOfflineRecordTextline"
+      },
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_16",
+      "x": 718,
+      "y": 99,
+      "w": 30,
+      "h": 30,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.filterName",
+                "Value": ""
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_SearchName"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_26",
+      "x": 1250,
+      "y": 99,
+      "w": 30,
+      "h": 30,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_SearchDescription"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.filterDesc",
+                "Value": ""
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "ButtonListDown",
+      "x": 1499,
+      "y": 666,
+      "w": 42,
+      "h": 58,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Press",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.nextPage"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Release",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.nextPage"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "ButtonListBottom",
+      "x": 1499,
+      "y": 724,
+      "w": 42,
+      "h": 60,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Press",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.lastPage"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Release",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.lastPage"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "ButtonListTop",
+      "x": 1499,
+      "y": 144,
+      "w": 42,
+      "h": 60,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Press",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.firstPage"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Release",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.firstPage"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "ButtonListUp",
+      "x": 1499,
+      "y": 202,
+      "w": 42,
+      "h": 60,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Press",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.prevPage"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Release",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Receipes.Display.if.prevPage"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_2",
+      "x": 132,
+      "y": 144,
+      "w": 1355,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "1"
+              }
+            },
+            {
+              "fn": "vbs_Pd_IdSelect",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_0",
+      "x": 132,
+      "y": 176,
+      "w": 1355,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "2"
+              }
+            },
+            {
+              "fn": "vbs_Pd_IdSelect",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_03",
+      "x": 132,
+      "y": 208,
+      "w": 1355,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "3"
+              }
+            },
+            {
+              "fn": "vbs_Pd_IdSelect",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_4",
+      "x": 132,
+      "y": 240,
+      "w": 1355,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "4"
+              }
+            },
+            {
+              "fn": "vbs_Pd_IdSelect",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_5",
+      "x": 132,
+      "y": 272,
+      "w": 1355,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "5"
+              }
+            },
+            {
+              "fn": "vbs_Pd_IdSelect",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_6",
+      "x": 132,
+      "y": 304,
+      "w": 1355,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "6"
+              }
+            },
+            {
+              "fn": "vbs_Pd_IdSelect",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_7",
+      "x": 132,
+      "y": 336,
+      "w": 1355,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "7"
+              }
+            },
+            {
+              "fn": "vbs_Pd_IdSelect",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_8",
+      "x": 132,
+      "y": 368,
+      "w": 1355,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "8"
+              }
+            },
+            {
+              "fn": "vbs_Pd_IdSelect",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_9",
+      "x": 132,
+      "y": 400,
+      "w": 1355,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "9"
+              }
+            },
+            {
+              "fn": "vbs_Pd_IdSelect",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_10",
+      "x": 132,
+      "y": 432,
+      "w": 1355,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "10"
+              }
+            },
+            {
+              "fn": "vbs_Pd_IdSelect",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_11",
+      "x": 132,
+      "y": 464,
+      "w": 1355,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "11"
+              }
+            },
+            {
+              "fn": "vbs_Pd_IdSelect",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_12",
+      "x": 132,
+      "y": 496,
+      "w": 1355,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "12"
+              }
+            },
+            {
+              "fn": "vbs_Pd_IdSelect",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_13",
+      "x": 132,
+      "y": 528,
+      "w": 1355,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "13"
+              }
+            },
+            {
+              "fn": "vbs_Pd_IdSelect",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_14",
+      "x": 132,
+      "y": 560,
+      "w": 1355,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "14"
+              }
+            },
+            {
+              "fn": "vbs_Pd_IdSelect",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_15",
+      "x": 132,
+      "y": 592,
+      "w": 1355,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "15"
+              }
+            },
+            {
+              "fn": "vbs_Pd_IdSelect",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_18",
+      "x": 132,
+      "y": 624,
+      "w": 1355,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "16"
+              }
+            },
+            {
+              "fn": "vbs_Pd_IdSelect",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_19",
+      "x": 132,
+      "y": 656,
+      "w": 1355,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "17"
+              }
+            },
+            {
+              "fn": "vbs_Pd_IdSelect",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_23",
+      "x": 132,
+      "y": 688,
+      "w": 1355,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "18"
+              }
+            },
+            {
+              "fn": "vbs_Pd_IdSelect",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_24",
+      "x": 132,
+      "y": 720,
+      "w": 1355,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "19"
+              }
+            },
+            {
+              "fn": "vbs_Pd_IdSelect",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Schaltfläche_31",
+      "x": 132,
+      "y": 752,
+      "w": 1355,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Pd_CursorPosList",
+                "Value": "20"
+              }
+            },
+            {
+              "fn": "vbs_Pd_IdSelect",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Schaltflächen Bild",
+      "kind": "Button",
+      "name": "Vorlage_Schaltfläche_1020_5",
+      "x": 1584,
+      "y": 768,
+      "w": 280,
+      "h": 80,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "1910_Record_MessageBoxNote",
+                "X coordinate": "533",
+                "Y coordinate": "284",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Schaltflächen Global",
+      "kind": "Button",
+      "name": "Schaltfläche_20",
+      "x": 1576,
+      "y": 84,
+      "w": 288,
+      "h": 359,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "UA_LevelRequired",
+                "Value": "3"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Userlevel",
+                "X coordinate": "652",
+                "Y coordinate": "264",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    }
+  ]
+}

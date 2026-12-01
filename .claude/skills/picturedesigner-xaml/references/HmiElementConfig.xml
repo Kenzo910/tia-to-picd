@@ -1,0 +1,182 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HmiElementConfig xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<!-- 
+ In this file the assignment of the PLC-HMIElement members to the PictureDesigner-Control properties can be defined.
+-->
+	<Controls>
+		<!-- Name of the PictureDesigner-Control -->
+		<Control Name="ValueBlockSimple">
+			<!-- Assignment of PLC-HMIElement -->
+			<Structure>
+				<!-- Property: Name = "PictureDesigner-Control.Property"  Value = PLCHMIElement.Member -->
+				<HmiElement DataType="LibTe_UDT_HMIElement_OutputField">
+					<Property Name="Visibility">Visible</Property>
+					<Property Name="Value">Value</Property>
+					<Property Name="Precision">DecimalPlaces</Property>
+				</HmiElement>
+				<HmiElement DataType="LibTe_UDT_HMIElement_StateWithValue">
+					<Property Name="Visibility">ActValue.Visible</Property>
+					<Property Name="Value">ActValue.Value</Property>
+					<Property Name="Precision">ActValue.DecimalPlaces</Property>
+				</HmiElement>
+			</Structure>
+		</Control>
+		<Control Name="TextBlockControl">
+			<Structure>
+				<HmiElement DataType="LibTe_UDT_HMIElement_OutputfieldString">
+					<Property Name="Visibility">Visible</Property>
+					<Property Name="Text">Value</Property>
+				</HmiElement>
+				<HmiElement DataType="LibTe_UDT_HMIElement_OutputField">
+					<Property Name="Visibility">Visible</Property>
+					<Property Name="Text">Unit</Property>
+				</HmiElement>
+			</Structure>
+		</Control>
+		<Control Name="VerticalLED">
+			<Structure>
+				<HmiElement DataType="LibTe_UDT_HMIElement_Indicator">
+					<Property Name="Visibility">Visible</Property>
+					<Property Name="State">State</Property>
+				</HmiElement>
+				<HmiElement DataType="LibTe_UDT_HMIElement_StateWithValue">
+					<Property Name="Visibility">Visible</Property>
+					<Property Name="State">State</Property>
+				</HmiElement>
+			</Structure>
+		</Control>
+		<Control Name="GaugeSimple">
+			<Structure>
+				<HmiElement DataType="LibTe_UDT_HMIElement_GaugeWithType">
+					<Property Name="Visibility">State.Visible</Property>
+					<Property Name="Precision">State.ActValue.DecimalPlaces</Property>
+					<Property Name="DragPointerValue">DragPointer.Value</Property>
+					<Property Name="Value">State.ActValue.Value</Property>
+					<Property Name="MinValue">Min</Property>
+					<Property Name="MaxValue">Max</Property>
+					<Property Name="Unit">State.ActValue.Unit</Property>
+					<Property Name="UpperWarningThreshold">UpperLimitWarning</Property>
+					<Property Name="UpperErrorThreshold">UpperLimitError</Property>
+					<Property Name="LowerWarningThreshold">LowerLimitWarning</Property>
+					<Property Name="LowerErrorThreshold">LowerLimitError</Property>
+				</HmiElement>
+			</Structure>
+		</Control>
+		<Control Name="BarGraphSimple">
+			<Structure>
+				<HmiElement DataType="LibTe_UDT_HMIElement_GaugeWithType">
+					<Property Name="Visibility">State.Visible</Property>
+					<Property Name="Precision">State.ActValue.DecimalPlaces</Property>
+					<Property Name="DragPointerValue">DragPointer.Value</Property>
+					<Property Name="Value">State.ActValue.Value</Property>
+					<Property Name="MinValue">Min</Property>
+					<Property Name="MaxValue">Max</Property>
+					<Property Name="Unit">State.ActValue.Unit</Property>
+					<Property Name="UpperWarningThreshold">UpperLimitWarning</Property>
+					<Property Name="UpperErrorThreshold">UpperLimitError</Property>
+					<Property Name="LowerWarningThreshold">LowerLimitWarning</Property>
+					<Property Name="LowerErrorThreshold">LowerLimitError</Property>
+				</HmiElement>
+			</Structure>
+		</Control>
+		<Control Name="ValueBoxUserLock">
+			<Structure>
+				<HmiElement DataType="LibTe_UDT_HMIElement_InputField">
+					<Property Name="Visibility">Visible</Property>
+					<Property Name="ToHmi.Value">Value</Property>
+					<Property Name="FromHmi.Value">Value</Property>
+					<Property Name="Precision">DecimalPlaces</Property>
+					<Property Name="MinValue">Min</Property>
+					<Property Name="MaxValue">Max</Property>
+				</HmiElement>
+			</Structure>
+		</Control>
+		<Control Name="CheckBoxUserLock">
+			<Structure>
+				<HmiElement DataType="LibTe_UDT_HMIElement_CheckBox">
+					<Property Name="Visibility">Visible</Property>
+					<Property Name="ToHmi.IsChecked">Selected</Property>
+					<Property Name="FromHmi.IsChecked">Actuated</Property>
+					<Property Name="IsEnabled">Enabled</Property>
+				</HmiElement>
+			</Structure>
+		</Control>
+		<Control Name="RadioButtonUserLock">
+			<Structure>
+				<HmiElement DataType="LibTe_UDT_HMIElement_RadioButton">
+					<Property Name="Visibility">Visible</Property>
+					<Property Name="ToHmi.IsChecked">Selected</Property>
+					<Property Name="FromHmi.IsChecked">Actuated</Property>
+					<Property Name="IsEnabled">Enabled</Property>
+				</HmiElement>
+			</Structure>
+		</Control>
+		<Control Name="TextBoxUserLock">
+			<Structure>
+				<HmiElement DataType="LibTe_UDT_HMIElement_InputFieldString">
+					<Property Name="Visibility">Visible</Property>
+					<Property Name="Text">Value</Property>
+					<Property Name="IsEnabled">Enabled</Property>
+				</HmiElement>
+			</Structure>
+		</Control>
+		<Control Name="ButtonUserLock">
+			<Structure>
+				<HmiElement DataType="LibTe_UDT_HMIElement_Button">
+					<Property Name="Visibility">Visible</Property>
+					<Property Name="IsEnabled">Enabled</Property>
+					<Property Name="Command">SetTagCommand</Property>
+					<Property Name="CommandParameter">Actuated</Property>
+				</HmiElement>
+			</Structure>
+		</Control>
+		<Control Name="ButtonLedUserLock">
+			<Structure>
+				<HmiElement DataType="LibTe_UDT_HMIElement_Button">
+					<Property Name="Visibility">Visible</Property>
+					<Property Name="IsEnabled">Enabled</Property>
+					<Property Name="Command">SetTagCommand</Property>
+					<Property Name="CommandParameter">Actuated</Property>
+					<Property Name="State">Indicator.State</Property>
+				</HmiElement>
+			</Structure>
+		</Control>
+		<Control Name="VerticalValve">
+		   <Structure>
+			<HmiElement DataType="LibTe_UDT_HMIElement_State">
+			 <Property Name="Visibility">Visible</Property>
+			 <Property Name="ValveType">Type</Property>
+			 <Property Name="ValveState">State</Property>
+			 <Property Name="ShowBmk">VisibleText</Property>
+			 <Property Name="Bmk">Text</Property>
+			</HmiElement>
+		   </Structure>
+		</Control>
+		<Control Name="HorizontalValve">
+		   <Structure>
+			<HmiElement DataType="LibTe_UDT_HMIElement_State">
+			 <Property Name="Visibility">Visible</Property>
+			 <Property Name="ValveType">Type</Property>
+			 <Property Name="ValveState">State</Property>
+			 <Property Name="ShowBmk">VisibleText</Property>
+			 <Property Name="Bmk">Text</Property>
+			</HmiElement>
+		   </Structure>
+		</Control>
+		<Control Name="PropValve">
+		   <Structure>
+			<HmiElement DataType="LibTe_UDT_HMIElement_PropValve">
+			 <Property Name="Precision">Precision</Property>
+			 <Property Name="MinValue">Set.MinValue</Property>
+			 <Property Name="MaxValue">Set.MaxValue</Property>
+			 <Property Name="ValueTop">Set.Value</Property>
+			 <Property Name="DragValueTop">Set.DragpointValue</Property>
+			 <Property Name="ValueBottom">Act.Value</Property>
+			 <Property Name="DragValueBottom">Act.DragpointValue</Property>
+			 <Property Name="Unit">Unit</Property>
+			 <Property Name="Bmk">BMK</Property>
+			</HmiElement>
+		   </Structure>
+		</Control>
+	</Controls>
+</HmiElementConfig>

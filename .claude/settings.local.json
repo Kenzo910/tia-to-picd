@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(convert-screen)",
+      "Skill(convert-screen:*)"
+    ]
+  }
+}

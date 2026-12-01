@@ -1,0 +1,1122 @@
+{
+  "source": "2010 Manuel.xml",
+  "screen": {
+    "name": "2010 Manuel",
+    "type": "Screen",
+    "number": 2010,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 5
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 4
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 14
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 4
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 6
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Bit_Vorwahl_2",
+      "x": 104,
+      "y": 112,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Bit_Vorwahl V 0.0.6",
+        "interface": {
+          "BitVariable": "PARAM.Gen.UnlimitedStroke",
+          "DataChange": "HMI_BB_DataChange",
+          "Focus_Aktiv": "FocusAktiv_1"
+        }
+      },
+      "events": [
+        {
+          "on": "Aktivieren",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "FocusAktiv_1"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "FocusAktiv_1"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Klicken",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.fctFromVisu.General.VisuManDataChanged"
+              }
+            },
+            {
+              "fn": "vbs_WorkSpeed",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Bit_Vorwahl_1",
+      "x": 104,
+      "y": 160,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Bit_Vorwahl V 0.0.6",
+        "interface": {
+          "BitVariable": "PARAM.Hyd.SelectPumps[1]",
+          "DataChange": "HMI_BB_DataChange",
+          "Focus_Aktiv": "FocusAktiv_2"
+        }
+      },
+      "events": [
+        {
+          "on": "Aktivieren",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "FocusAktiv_2"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "FocusAktiv_2"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Klicken",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.fctFromVisu.General.VisuManDataChanged"
+              }
+            },
+            {
+              "fn": "vbs_WorkSpeed",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Bit_Vorwahl_3",
+      "x": 104,
+      "y": 208,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Bit_Vorwahl V 0.0.6",
+        "interface": {
+          "BitVariable": "PARAM.Hyd.SelectPumps[2]",
+          "DataChange": "HMI_BB_DataChange",
+          "Focus_Aktiv": "FocusAktiv_3"
+        }
+      },
+      "events": [
+        {
+          "on": "Aktivieren",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "FocusAktiv_3"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "FocusAktiv_3"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Klicken",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.fctFromVisu.General.VisuManDataChanged"
+              }
+            },
+            {
+              "fn": "vbs_WorkSpeed",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Bit_Vorwahl_4",
+      "x": 104,
+      "y": 256,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Bit_Vorwahl V 0.0.6",
+        "interface": {
+          "BitVariable": "PARAM.Hyd.SelectPumps[3]",
+          "DataChange": "HMI_BB_DataChange",
+          "Focus_Aktiv": "FocusAktiv_4"
+        }
+      },
+      "events": [
+        {
+          "on": "Aktivieren",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "FocusAktiv_4"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "FocusAktiv_4"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Klicken",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.fctFromVisu.General.VisuManDataChanged"
+              }
+            },
+            {
+              "fn": "vbs_WorkSpeed",
+              "type": "VBScript"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_1",
+      "x": 528,
+      "y": 112,
+      "w": 336,
+      "h": 32,
+      "text": {
+        "de": "Stößelgeschwindigkeit Einrichten Ab",
+        "en": "Slide speed setup down",
+        "es": "Ajuste de velocidad de bajada del Corredera"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_1",
+      "x": 944,
+      "y": 112,
+      "w": 56,
+      "h": 32,
+      "text": {
+        "de": "mm/s",
+        "en": "mm/s",
+        "es": "mm/s"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA_ST_1",
+      "x": 864,
+      "y": 112,
+      "w": 80,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "PARAM.Slide.velManDown"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "20"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.fctFromVisu.General.VisuManDataChanged"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_4",
+      "x": 528,
+      "y": 152,
+      "w": 336,
+      "h": 32,
+      "text": {
+        "de": "Stößelgeschwindigkeit Einrichten Auf",
+        "en": "Slide speed setup up",
+        "es": "Ajuste de velocidad de subida del Corredera"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_4",
+      "x": 944,
+      "y": 152,
+      "w": 56,
+      "h": 32,
+      "text": {
+        "de": "mm/s",
+        "en": "mm/s",
+        "es": "mm/s"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA_ST_3",
+      "x": 864,
+      "y": 152,
+      "w": 80,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "PARAM.Slide.velManUp"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "30"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.fctFromVisu.General.VisuManDataChanged"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_3",
+      "x": 136,
+      "y": 112,
+      "w": 360,
+      "h": 32,
+      "text": {
+        "de": "Gesamthub (Tippen)",
+        "en": "Unlimited stroke (inching mode)",
+        "es": "Carrera total (modo pulsar)"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_1",
+      "x": 136,
+      "y": 160,
+      "w": 360,
+      "h": 32,
+      "text": {
+        "de": "Hauptpumpe 1",
+        "en": "Main pump 1",
+        "es": "Motor principal 1"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_2",
+      "x": 136,
+      "y": 208,
+      "w": 360,
+      "h": 32,
+      "text": {
+        "de": "Hauptpumpe 2",
+        "en": "Main pump 2",
+        "es": "Motor principal 2"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "OBJECT_1",
+      "x": 96,
+      "y": 72,
+      "w": 408,
+      "h": 32,
+      "text": {
+        "de": "Vorwahlen Allgemein:",
+        "en": "Preselections general:",
+        "es": "Preselecciones en general"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "OBJECT_1_1100",
+      "x": 856,
+      "y": 72,
+      "w": 88,
+      "h": 32,
+      "text": {
+        "de": "Geschw.:",
+        "en": "Speed:",
+        "es": "Veloc."
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "OBJECT_3_1",
+      "x": 536,
+      "y": 72,
+      "w": 320,
+      "h": 32,
+      "text": {
+        "de": "Bezeichnung:",
+        "en": "Designation:",
+        "es": "Denominación"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "OBJECT_4_2",
+      "x": 944,
+      "y": 72,
+      "w": 72,
+      "h": 32,
+      "text": {
+        "de": "Einheit:",
+        "en": "Unit:",
+        "es": "Unidad"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_4",
+      "x": 136,
+      "y": 256,
+      "w": 360,
+      "h": 32,
+      "text": {
+        "de": "Hauptpumpe 3",
+        "en": "Main pump 3",
+        "es": "Motor principal 3"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Line",
+      "name": "Linie_3",
+      "x": 96,
+      "y": 99,
+      "w": 360,
+      "h": 0
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Line",
+      "name": "Linie_1",
+      "x": 536,
+      "y": 100,
+      "w": 320,
+      "h": 0
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Line",
+      "name": "Linie_6",
+      "x": 864,
+      "y": 100,
+      "w": 80,
+      "h": 0
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Line",
+      "name": "Linie_8",
+      "x": 952,
+      "y": 100,
+      "w": 56,
+      "h": 0
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_5",
+      "x": 944,
+      "y": 208,
+      "w": 56,
+      "h": 32,
+      "text": {
+        "de": "mm/s",
+        "en": "mm/s",
+        "es": "mm/s"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "IOField",
+      "name": "EA_ST_5",
+      "x": 864,
+      "y": 208,
+      "w": 80,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "PARAM.BCu.velManUp"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "50"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.fctFromVisu.General.VisuManDataChanged"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_6",
+      "x": 944,
+      "y": 248,
+      "w": 56,
+      "h": 32,
+      "text": {
+        "de": "mm/s",
+        "en": "mm/s",
+        "es": "mm/s"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "IOField",
+      "name": "EA_ST_6",
+      "x": 864,
+      "y": 248,
+      "w": 80,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "PARAM.BCu.velManDown"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "60"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.fctFromVisu.General.VisuManDataChanged"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_5",
+      "x": 528,
+      "y": 216,
+      "w": 336,
+      "h": 32,
+      "text": {
+        "de": "Tischkissengeschwindigkeit Ausfahren",
+        "en": "Bed cushion speed move out",
+        "es": "Velocidad de avance del cojín"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_6",
+      "x": 528,
+      "y": 248,
+      "w": 336,
+      "h": 32,
+      "text": {
+        "de": "Tischkissengeschwindigkeit Einfahren",
+        "en": "Bed cushion speed move in",
+        "es": "Velocidad de retorno del cojín"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    }
+  ]
+}

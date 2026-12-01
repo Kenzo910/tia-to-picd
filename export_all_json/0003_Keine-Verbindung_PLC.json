@@ -1,0 +1,588 @@
+{
+  "source": "0003_Keine-Verbindung_PLC.xml",
+  "screen": {
+    "name": "0003_Keine-Verbindung_PLC",
+    "type": "Screen",
+    "number": 3,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 1
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 3
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 10
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 3
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_29",
+      "index": 29,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMIButtom3DMitText_1",
+      "x": 656,
+      "y": 416,
+      "w": 122,
+      "h": 35,
+      "text": {
+        "de": "Wiederholen",
+        "en": "Repeat",
+        "es": "Repetición"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@HMIButtom3DMitText V 0.0.3",
+        "interface": {
+          "TextNichtGedrückt": "Wiederholen",
+          "TextGedrückt": "Wiederholen"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "ActivateScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Screen name": "30000_Startbild",
+                "Object number": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMIButtom3DMitText_2",
+      "x": 856,
+      "y": 416,
+      "w": 122,
+      "h": 35,
+      "text": {
+        "de": "Weiter ohne PLC",
+        "en": "Con w/o PLC",
+        "es": "Continuar sin PLC"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@HMIButtom3DMitText V 0.0.3",
+        "interface": {
+          "TextNichtGedrückt": "Weiter ohne PLC",
+          "TextGedrückt": "Weiter ohne PLC"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "ActivateScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Screen name": "5001_Information",
+                "Object number": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMIButtom3DMitText_3",
+      "x": 1056,
+      "y": 416,
+      "w": 122,
+      "h": 35,
+      "text": {
+        "de": "Beenden",
+        "en": "End",
+        "es": "Terminar"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@HMIButtom3DMitText V 0.0.3",
+        "interface": {
+          "TextNichtGedrückt": "Beenden",
+          "TextGedrückt": "Beenden"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "StopRuntime",
+              "type": "SystemFunction",
+              "params": {
+                "Mode": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 600,
+      "y": 242,
+      "w": 600,
+      "h": 252
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 600,
+      "y": 242,
+      "w": 600,
+      "h": 30,
+      "text": {
+        "de": "Fehler beim Start!",
+        "en": "Fault at start!",
+        "es": "Error durante el arranque!"
+      },
+      "font": {
+        "size": 16,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_3",
+      "x": 0,
+      "y": 854,
+      "w": 1920,
+      "h": 66
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_4",
+      "x": 616,
+      "y": 416,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_5",
+      "x": 816,
+      "y": 416,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_6",
+      "x": 1016,
+      "y": 416,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Button",
+      "name": "Schaltfläche_1",
+      "x": 608,
+      "y": 408,
+      "w": 176,
+      "h": 48,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Texto",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Texto"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ActivateScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Screen name": "30000_Startbild",
+                "Object number": "0"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Button",
+      "name": "Schaltfläche_2",
+      "x": 808,
+      "y": 408,
+      "w": 176,
+      "h": 48,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Texto",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Texto"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ActivateScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Screen name": "5001_Information",
+                "Object number": "0"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Button",
+      "name": "Schaltfläche_3",
+      "x": 1008,
+      "y": 408,
+      "w": 176,
+      "h": 48,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Texto",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Texto"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "StopRuntime",
+              "type": "SystemFunction",
+              "params": {
+                "Mode": "0"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicView",
+      "name": "picSchulerLogo",
+      "x": 1661,
+      "y": 868,
+      "w": 250,
+      "h": 40
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_3",
+      "x": 600,
+      "y": 296,
+      "w": 600,
+      "h": 40,
+      "text": {
+        "de": "Keine Verbindung zur SPS!",
+        "en": "No conn. to PLC!",
+        "es": "Sin conexión con PLC!"
+      },
+      "font": {
+        "size": 24,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_1",
+      "x": 728,
+      "y": 299,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_0",
+      "x": 1088,
+      "y": 249,
+      "w": 105,
+      "h": 16
+    }
+  ]
+}

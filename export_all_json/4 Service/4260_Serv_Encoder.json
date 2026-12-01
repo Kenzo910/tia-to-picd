@@ -1,0 +1,796 @@
+{
+  "source": "4260_Serv_Encoder.xml",
+  "screen": {
+    "name": "4260_Serv_Encoder",
+    "type": "Screen",
+    "number": 4260,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 0
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 2
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 20
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_9",
+      "x": 88,
+      "y": 272,
+      "w": 409,
+      "h": 40,
+      "text": {
+        "de": "Ausgewählte Achse Weggeber justieren",
+        "en": "Adj. selected axis linear encoder",
+        "es": "Calibrar el encoder de ejes seleccionado"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 928,
+      "y": 120,
+      "w": 568,
+      "h": 280
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_2",
+      "x": 88,
+      "y": 80,
+      "w": 277,
+      "h": 32,
+      "text": {
+        "de": "Zu justierende Achse:",
+        "en": "Axis to be adjusted:",
+        "es": "Eje a ajustar:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_1",
+      "x": 88,
+      "y": 224,
+      "w": 208,
+      "h": 32,
+      "text": {
+        "de": "Justagewert:",
+        "en": "Adj val:",
+        "es": "Valor de ajuste:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA_ST_6",
+      "x": 392,
+      "y": 224,
+      "w": 80,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 8,
+        "pattern": "999999.9"
+      },
+      "tags": {
+        "ProcessValue": "hmi.fctFromVisu.encoder.AdjustValue"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "110"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_3",
+      "x": 480,
+      "y": 224,
+      "w": 56,
+      "h": 32,
+      "text": {
+        "de": "mm",
+        "en": "mm",
+        "es": "mm"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_4",
+      "x": 80,
+      "y": 336,
+      "w": 280,
+      "h": 32,
+      "text": {
+        "de": "Istwert Stößel rechts:",
+        "en": "Act val of slide right:",
+        "es": "corredera 1:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_5",
+      "x": 384,
+      "y": 336,
+      "w": 96,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 12,
+        "pattern": "999999999.99"
+      },
+      "tags": {
+        "ProcessValue": "Slide.Act.encPositions[0]"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_7",
+      "x": 480,
+      "y": 336,
+      "w": 56,
+      "h": 32,
+      "text": {
+        "de": "mm",
+        "en": "mm",
+        "es": "mm"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 952,
+      "y": 144,
+      "w": 529,
+      "h": 228,
+      "text": {
+        "de": "Vorgehensweise zur Geberjustage:1. - Passwortlevel \"Instandhalter\" anwählen2. - Keine Wegachse verfahren3. - Zu justierende Achse auswählen4. - Justagewert eingeben5. - Schaltfläche \"Ausgewählte Achse Weggeber justieren\"       betätigen",
+        "en": "Procedure for encoder adj.:1. - Select password level \"Maintenance engineer\"2. - Do not move any travel axes3. - Select axis to be adjusted4. - Enter adj. val.5. - Press the \"Adj. selected axis linear encoder\" button.",
+        "es": "Procedimiento para el ajuste del encoder:1 - Seleccione el nivel de contraseña \"Mantenimiento\".2. no mueva el eje de la trayectoria3. seleccionar el eje a ajustar4. introduzca el valor de calibración5. Botón \"Calibrar el encoder de ejes seleccionado\".    actuar"
+      },
+      "font": {
+        "size": 21,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_6",
+      "x": 80,
+      "y": 440,
+      "w": 280,
+      "h": 32,
+      "text": {
+        "de": "Istwert Einbauraumverstellung:",
+        "en": "Act val draw cushion:",
+        "es": "Limitador de carrera:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_2",
+      "x": 387,
+      "y": 440,
+      "w": 93,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 9,
+        "pattern": "9999999.9"
+      },
+      "tags": {
+        "ProcessValue": "Dsa.Act.position"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_9",
+      "x": 480,
+      "y": 440,
+      "w": 56,
+      "h": 32,
+      "text": {
+        "de": "mm",
+        "en": "mm",
+        "es": "mm"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_5",
+      "x": 80,
+      "y": 376,
+      "w": 280,
+      "h": 32,
+      "text": {
+        "de": "Istwert Stößel links:",
+        "en": "Act val of slide left:",
+        "es": "corredera 2:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1",
+      "x": 384,
+      "y": 376,
+      "w": 96,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 12,
+        "pattern": "999999999.99"
+      },
+      "tags": {
+        "ProcessValue": "Slide.Act.encPositions[1]"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_8",
+      "x": 480,
+      "y": 376,
+      "w": 56,
+      "h": 32,
+      "text": {
+        "de": "mm",
+        "en": "mm",
+        "es": "mm"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_10",
+      "x": 80,
+      "y": 504,
+      "w": 280,
+      "h": 32,
+      "text": {
+        "de": "Istwert Fahrtisch 1:",
+        "en": "Act val moving bolster 1:",
+        "es": "Mesa móvil 1:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_3",
+      "x": 387,
+      "y": 504,
+      "w": 93,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 9,
+        "pattern": "9999999.9"
+      },
+      "tags": {
+        "ProcessValue": "MB.Act[1].position"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_11",
+      "x": 480,
+      "y": 504,
+      "w": 56,
+      "h": 32,
+      "text": {
+        "de": "mm",
+        "en": "mm",
+        "es": "mm"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_12",
+      "x": 80,
+      "y": 544,
+      "w": 280,
+      "h": 32,
+      "text": {
+        "de": "Istwert Fahrtisch 2:",
+        "en": "Act val moving bolster 2:",
+        "es": "Mesa móvil 2:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_4",
+      "x": 387,
+      "y": 544,
+      "w": 93,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 9,
+        "pattern": "9999999.9"
+      },
+      "tags": {
+        "ProcessValue": "MB.Act[2].position"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_13",
+      "x": 480,
+      "y": 544,
+      "w": 56,
+      "h": 32,
+      "text": {
+        "de": "mm",
+        "en": "mm",
+        "es": "mm"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_10",
+      "x": 88,
+      "y": 264,
+      "w": 408,
+      "h": 56,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Press",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.fctFromVisu.encoder.ButtonAdjust"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Release",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.fctFromVisu.encoder.ButtonAdjust"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_31",
+      "kind": "Button",
+      "name": "Schaltfläche_1",
+      "x": 56,
+      "y": 48,
+      "w": 1808,
+      "h": 808,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "UA_LevelRequired",
+                "Value": "5"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Userlevel",
+                "X coordinate": "652",
+                "Y coordinate": "264",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    }
+  ]
+}

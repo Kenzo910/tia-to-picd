@@ -1,0 +1,4613 @@
+{
+  "source": "4190_Serv_PNIODiag.xml",
+  "screen": {
+    "name": "4190_Serv_PNIODiag",
+    "type": "Screen",
+    "number": 4190,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 0
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 80
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 5
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 5
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 9
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 4
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_1",
+      "x": 192,
+      "y": 64,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[1]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "1"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_2",
+      "x": 288,
+      "y": 64,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[2]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "2"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_3",
+      "x": 384,
+      "y": 64,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[3]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "3"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_4",
+      "x": 480,
+      "y": 64,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[4]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "4"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_5",
+      "x": 576,
+      "y": 64,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[5]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "5"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_6",
+      "x": 672,
+      "y": 64,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[6]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "6"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_7",
+      "x": 768,
+      "y": 64,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[7]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "7"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_8",
+      "x": 864,
+      "y": 64,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[8]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "8"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_10",
+      "x": 192,
+      "y": 160,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[9]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "9"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_11",
+      "x": 288,
+      "y": 160,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[10]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "10"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_12",
+      "x": 384,
+      "y": 160,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[11]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "11"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_13",
+      "x": 480,
+      "y": 160,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[12]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "12"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_14",
+      "x": 576,
+      "y": 160,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[13]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "13"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_15",
+      "x": 672,
+      "y": 160,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[14]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "14"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_16",
+      "x": 768,
+      "y": 160,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[15]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "15"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_17",
+      "x": 864,
+      "y": 160,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[16]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "16"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "OBJECT_1173",
+      "x": 1276,
+      "y": 64,
+      "w": 304,
+      "h": 32,
+      "text": {
+        "de": "Beschreibung",
+        "en": "Description",
+        "es": "Descripción de la"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 80,
+      "y": 184,
+      "w": 88,
+      "h": 48,
+      "text": {
+        "de": "CPU",
+        "en": "CPU",
+        "es": "CPU"
+      },
+      "font": {
+        "size": 36,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_3",
+      "x": 64,
+      "y": 64,
+      "w": 120,
+      "h": 184
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_CPU_1",
+      "x": 80,
+      "y": 80,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device_CPU V 0.0.7",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[0]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "0"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_4",
+      "x": 1280,
+      "y": 304,
+      "w": 88,
+      "h": 88
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_6",
+      "x": 1280,
+      "y": 408,
+      "w": 88,
+      "h": 88
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_8",
+      "x": 1280,
+      "y": 512,
+      "w": 88,
+      "h": 88
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_10",
+      "x": 1280,
+      "y": 616,
+      "w": 88,
+      "h": 88
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_12",
+      "x": 1280,
+      "y": 720,
+      "w": 88,
+      "h": 88
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_14",
+      "x": 1272,
+      "y": 296,
+      "w": 536,
+      "h": 105
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_15",
+      "x": 1272,
+      "y": 400,
+      "w": 536,
+      "h": 105
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_16",
+      "x": 1272,
+      "y": 504,
+      "w": 536,
+      "h": 105
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_17",
+      "x": 1272,
+      "y": 608,
+      "w": 536,
+      "h": 105
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_18",
+      "x": 1272,
+      "y": 712,
+      "w": 536,
+      "h": 105
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_9",
+      "x": 192,
+      "y": 256,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[17]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "17"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_18",
+      "x": 288,
+      "y": 256,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[18]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "18"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_19",
+      "x": 384,
+      "y": 256,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[19]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "19"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_20",
+      "x": 480,
+      "y": 256,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[20]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "20"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_21",
+      "x": 576,
+      "y": 256,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[21]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "21"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_22",
+      "x": 672,
+      "y": 256,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[22]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "22"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_23",
+      "x": 768,
+      "y": 256,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[23]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "23"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_24",
+      "x": 864,
+      "y": 256,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[24]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "24"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_25",
+      "x": 192,
+      "y": 352,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[25]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "25"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_26",
+      "x": 288,
+      "y": 352,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[26]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "26"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_27",
+      "x": 384,
+      "y": 352,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[27]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "27"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_28",
+      "x": 480,
+      "y": 352,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[28]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "28"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_29",
+      "x": 576,
+      "y": 352,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[29]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "29"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_30",
+      "x": 672,
+      "y": 352,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[30]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "30"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_31",
+      "x": 768,
+      "y": 352,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[31]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "31"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_32",
+      "x": 864,
+      "y": 352,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[32]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "32"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_33",
+      "x": 192,
+      "y": 448,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[33]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "33"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_34",
+      "x": 288,
+      "y": 448,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[34]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "34"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_35",
+      "x": 384,
+      "y": 448,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[35]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "35"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_36",
+      "x": 480,
+      "y": 448,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[36]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "36"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_37",
+      "x": 576,
+      "y": 448,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[37]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "37"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_38",
+      "x": 672,
+      "y": 448,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[38]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "38"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_39",
+      "x": 768,
+      "y": 448,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[39]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "39"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_40",
+      "x": 864,
+      "y": 448,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[40]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "40"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_41",
+      "x": 192,
+      "y": 544,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[41]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "41"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_42",
+      "x": 288,
+      "y": 544,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[42]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "42"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_43",
+      "x": 384,
+      "y": 544,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[43]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "43"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_44",
+      "x": 480,
+      "y": 544,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[44]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "44"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_45",
+      "x": 576,
+      "y": 544,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[45]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "45"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_46",
+      "x": 672,
+      "y": 544,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[46]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "46"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_47",
+      "x": 768,
+      "y": 544,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[47]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "47"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_48",
+      "x": 864,
+      "y": 544,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[48]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "48"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_49",
+      "x": 192,
+      "y": 640,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[49]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "49"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_50",
+      "x": 288,
+      "y": 640,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[50]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "50"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_51",
+      "x": 384,
+      "y": 640,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[51]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "51"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_52",
+      "x": 480,
+      "y": 640,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[52]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "52"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_53",
+      "x": 576,
+      "y": 640,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[53]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "53"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_54",
+      "x": 672,
+      "y": 640,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[54]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "54"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_55",
+      "x": 768,
+      "y": 640,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[55]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "55"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_56",
+      "x": 864,
+      "y": 640,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[56]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "56"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_57",
+      "x": 192,
+      "y": 736,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[57]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "57"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_58",
+      "x": 288,
+      "y": 736,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[58]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "58"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_59",
+      "x": 384,
+      "y": 736,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[59]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "59"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_60",
+      "x": 480,
+      "y": 736,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[60]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "60"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_61",
+      "x": 576,
+      "y": 736,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[61]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "61"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_62",
+      "x": 672,
+      "y": 736,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[62]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "62"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_63",
+      "x": 768,
+      "y": 736,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[63]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "63"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMI_Device_64",
+      "x": 864,
+      "y": 736,
+      "w": 88,
+      "h": 88,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Busdiagnose@$@HMI_Device V 0.0.8",
+        "interface": {
+          "Device": "Gen.hmiSysDiag.PN.devices[64]"
+        }
+      },
+      "events": [
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceSelect",
+                "Value": "64"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Bus_Diagnostic",
+                "X coordinate": "264",
+                "Y coordinate": "208",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_4",
+      "x": 1276,
+      "y": 94,
+      "w": 408,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Lib_HMI_Buttom3DMitGrafik_2",
+      "x": 968,
+      "y": 64,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Reset Bus",
+        "en": "Reset Bus",
+        "es": "Reset Bus"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DMitGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Reset Bus",
+          "TextGedrückt": "Reset Bus",
+          "TagPLC": "hmi.Operate.Comman.deviceReset"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.Comman.deviceReset.Status.LED",
+                "Value": "5"
+              }
+            },
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceReset"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.Comman.deviceReset.Status.LED",
+                "Value": "1"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.hmiSysDiag.PN.deviceReset"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Rectangle",
+      "name": "Rechteck_5",
+      "x": 1288,
+      "y": 312,
+      "w": 72,
+      "h": 72
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Rectangle",
+      "name": "Rechteck_7",
+      "x": 1288,
+      "y": 416,
+      "w": 72,
+      "h": 72
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Rectangle",
+      "name": "Rechteck_9",
+      "x": 1288,
+      "y": 520,
+      "w": 72,
+      "h": 72
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Rectangle",
+      "name": "Rechteck_11",
+      "x": 1288,
+      "y": 624,
+      "w": 72,
+      "h": 72
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Rectangle",
+      "name": "Rechteck_13",
+      "x": 1288,
+      "y": 728,
+      "w": 72,
+      "h": 72
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_2",
+      "x": 1280,
+      "y": 328,
+      "w": 88,
+      "h": 38,
+      "text": {
+        "de": "ID",
+        "en": "ID",
+        "es": "ID"
+      },
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_3",
+      "x": 1280,
+      "y": 432,
+      "w": 88,
+      "h": 38,
+      "text": {
+        "de": "ID",
+        "en": "ID",
+        "es": "ID"
+      },
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_4",
+      "x": 1280,
+      "y": 536,
+      "w": 88,
+      "h": 38,
+      "text": {
+        "de": "ID",
+        "en": "ID",
+        "es": "ID"
+      },
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_5",
+      "x": 1280,
+      "y": 640,
+      "w": 88,
+      "h": 38,
+      "text": {
+        "de": "ID",
+        "en": "ID",
+        "es": "ID"
+      },
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_6",
+      "x": 1280,
+      "y": 744,
+      "w": 88,
+      "h": 38,
+      "text": {
+        "de": "ID",
+        "en": "ID",
+        "es": "ID"
+      },
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_7",
+      "x": 1276,
+      "y": 104,
+      "w": 304,
+      "h": 32,
+      "text": {
+        "de": "Anzahl projektierter Stationen",
+        "en": "Number of configured stations",
+        "es": "Número de estaciones configuradas"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA",
+      "x": 1276,
+      "y": 144,
+      "w": 304,
+      "h": 32,
+      "text": {
+        "de": "Anzahl erreichbarer Stationen",
+        "en": "Number of accessible stations",
+        "es": "Número de estaciones accesibles"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_1",
+      "x": 1276,
+      "y": 184,
+      "w": 304,
+      "h": 32,
+      "text": {
+        "de": "Anzahl Stationen mit Störungen",
+        "en": "Number of stations with faults",
+        "es": "Número de estaciones con fallos"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_2",
+      "x": 1384,
+      "y": 304,
+      "w": 422,
+      "h": 88,
+      "text": {
+        "de": "Station und Module OK",
+        "en": "Station and modules OK",
+        "es": "Estación y módulos OK"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_3",
+      "x": 1384,
+      "y": 408,
+      "w": 422,
+      "h": 88,
+      "text": {
+        "de": "Station ist erreichbar, es liegt abereine Störung eines Moduls vor",
+        "en": "Station is reachable, but there is a fault with a module",
+        "es": "Se puede llegar a la estación, pero está situadaun mal funcionamiento de un módulo antes de que"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_4",
+      "x": 1384,
+      "y": 512,
+      "w": 422,
+      "h": 88,
+      "text": {
+        "de": "Station ist nicht erreichbar",
+        "en": "Station not reachable",
+        "es": "No se puede llegar a la estación"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_5",
+      "x": 1384,
+      "y": 616,
+      "w": 422,
+      "h": 88,
+      "text": {
+        "de": "Station war gestört",
+        "en": "Station was faulty",
+        "es": "La estación fue perturbada"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_6",
+      "x": 1384,
+      "y": 720,
+      "w": 422,
+      "h": 88,
+      "text": {
+        "de": "Station war nicht erreichbar",
+        "en": "Station was not reachable",
+        "es": "La estación no estaba localizable"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_7",
+      "x": 1276,
+      "y": 224,
+      "w": 304,
+      "h": 32,
+      "text": {
+        "de": "Anzahl nicht erreichbarer Stationen",
+        "en": "Number of inaccessible stations",
+        "es": "Número de estaciones inaccesibles"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "IOField",
+      "name": "A_ST_Geschw_5",
+      "x": 1588,
+      "y": 104,
+      "w": 96,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.SysDiag.pn.configuredCount"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "IOField",
+      "name": "A_ST_Geschw_1",
+      "x": 1588,
+      "y": 144,
+      "w": 96,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.SysDiag.pn.reachableCount"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "IOField",
+      "name": "A_ST_Geschw_2",
+      "x": 1588,
+      "y": 184,
+      "w": 96,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.SysDiag.pn.errorCount"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "IOField",
+      "name": "A_ST_Geschw_3",
+      "x": 1588,
+      "y": 224,
+      "w": 96,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.SysDiag.pn.missingCount"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    }
+  ]
+}

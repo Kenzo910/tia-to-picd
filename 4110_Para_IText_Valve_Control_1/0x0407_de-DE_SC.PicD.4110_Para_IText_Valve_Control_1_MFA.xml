@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schuler.Core.TextService cultureLCID="0x0407" cultureName="de-DE">
+  <Category name="SC.PicD.4110_Para_IText_Valve_Control_1_MFA">
+    <Text key="PageTitle" value="Ventilkontrolle" />
+    <Text key="NavHome" value="MD Grundbild" />
+    <Text key="FooterMgmt" value="Parameterverwaltung" />
+    <Text key="WarnFailsafe" value="Ventil hängt an einem Failsafeausgang" />
+    <Text key="WarnPmOff" value="Ventilspannung wird von einem PM abgeschaltet" />
+    <Text key="Save" value="Speichern" />
+    <Text key="SaveHint" value="Bitte nicht vergessen!" />
+    <Text key="Load" value="Laden" />
+  </Category>
+</Schuler.Core.TextService>

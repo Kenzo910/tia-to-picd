@@ -1,0 +1,1816 @@
+{
+  "source": "4100 Para IText DieCheck.xml",
+  "screen": {
+    "name": "4100 Para IText DieCheck",
+    "type": "Screen",
+    "number": 4100,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 15
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 5
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 34
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 3
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_7",
+      "x": 1568,
+      "y": 153,
+      "w": 276,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_8",
+      "x": 1568,
+      "y": 128,
+      "w": 276,
+      "h": 25,
+      "text": {
+        "de": "Parameterverwaltung",
+        "en": "Parameter admin",
+        "es": "Gestión de parámetros"
+      },
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Lib_HMI_Buttom3DMitGrafik_1",
+      "x": 1576,
+      "y": 160,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Laden",
+        "en": "Load",
+        "es": "Acumular"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DMitGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Laden",
+          "TextGedrückt": "Laden",
+          "TagPLC": "hmi_Operate_Settings_ButtonLoad"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "vbs_SettingsLoadRecord",
+              "type": "VBScript"
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Lib_HMI_Buttom3DMitGrafik_2",
+      "x": 1712,
+      "y": 160,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Speichern",
+        "en": "Save",
+        "es": "Guardar"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DMitGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Speichern",
+          "TextGedrückt": "Speichern",
+          "TagPLC": "hmi_Operate_Settings_ButtonSave"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "vbs_SettingsSaveRecord",
+              "type": "VBScript"
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_9",
+      "x": 272,
+      "y": 32,
+      "w": 200,
+      "h": 34,
+      "text": {
+        "de": "MD Grundbild",
+        "en": "MD home",
+        "es": "MD"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_1",
+      "x": 640,
+      "y": 128,
+      "w": 420,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 40,
+        "pattern": "????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "MD_DieCheckTxt_1"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "110"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_3",
+      "x": 640,
+      "y": 168,
+      "w": 420,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 40,
+        "pattern": "????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "MD_DieCheckTxt_2"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "120"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_5",
+      "x": 640,
+      "y": 208,
+      "w": 420,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 40,
+        "pattern": "????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "MD_DieCheckTxt_3"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "130"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_7",
+      "x": 640,
+      "y": 248,
+      "w": 420,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 40,
+        "pattern": "????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "MD_DieCheckTxt_4"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "140"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_9",
+      "x": 640,
+      "y": 288,
+      "w": 420,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 40,
+        "pattern": "????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "MD_DieCheckTxt_5"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "150"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_11",
+      "x": 640,
+      "y": 328,
+      "w": 420,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 40,
+        "pattern": "????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "MD_DieCheckTxt_6"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "160"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_13",
+      "x": 640,
+      "y": 368,
+      "w": 420,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 40,
+        "pattern": "????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "MD_DieCheckTxt_7"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "170"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_15",
+      "x": 640,
+      "y": 408,
+      "w": 420,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 40,
+        "pattern": "????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "MD_DieCheckTxt_8"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "180"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_2",
+      "x": 112,
+      "y": 128,
+      "w": 480,
+      "h": 32,
+      "text": {
+        "de": "Bezeichnung Werkzeugsicherung 1:",
+        "en": "Designation die monitoring 1:",
+        "es": "Designación Supervisión de herramientas 1:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_1",
+      "x": 112,
+      "y": 168,
+      "w": 480,
+      "h": 32,
+      "text": {
+        "de": "Bezeichnung Werkzeugsicherung 2:",
+        "en": "Designation die monitoring 2:",
+        "es": "Designación Supervisión de herramientas 2:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_3",
+      "x": 112,
+      "y": 208,
+      "w": 480,
+      "h": 32,
+      "text": {
+        "de": "Bezeichnung Werkzeugsicherung 3:",
+        "en": "Designation die monitoring 3:",
+        "es": "Designación Supervisión de herramientas 3:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_4",
+      "x": 112,
+      "y": 248,
+      "w": 480,
+      "h": 32,
+      "text": {
+        "de": "Bezeichnung Werkzeugsicherung 4:",
+        "en": "Designation die monitoring 4:",
+        "es": "Designación Supervisión de herramientas 4:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_5",
+      "x": 112,
+      "y": 288,
+      "w": 480,
+      "h": 32,
+      "text": {
+        "de": "Bezeichnung Werkzeugsicherung 5:",
+        "en": "Designation die monitoring 5:",
+        "es": "Designación Supervisión de herramientas 5:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_6",
+      "x": 112,
+      "y": 328,
+      "w": 480,
+      "h": 32,
+      "text": {
+        "de": "Bezeichnung Werkzeugsicherung 6:",
+        "en": "Designation die monitoring 6:",
+        "es": "Designación Supervisión de herramientas 6:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_7",
+      "x": 112,
+      "y": 368,
+      "w": 480,
+      "h": 32,
+      "text": {
+        "de": "Bezeichnung Werkzeugsicherung 7:",
+        "en": "Designation die monitoring 7:",
+        "es": "Designación Supervisión de herramientas 7:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_8",
+      "x": 112,
+      "y": 408,
+      "w": 480,
+      "h": 32,
+      "text": {
+        "de": "Bezeichnung Werkzeugsicherung 8:",
+        "en": "Designation die monitoring 8:",
+        "es": "Designación Supervisión de herramientas 8:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_14",
+      "x": 112,
+      "y": 80,
+      "w": 620,
+      "h": 40,
+      "text": {
+        "de": "Texte für Beschriftung Werkezugsicherung",
+        "en": "Texts for labeling die monitoring func.",
+        "es": "Textos para el etiquetado Función de supervisión de la instalación"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_1",
+      "x": 112,
+      "y": 112,
+      "w": 1240,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_2",
+      "x": 640,
+      "y": 496,
+      "w": 420,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 40,
+        "pattern": "????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "MD_DieCheckTxt_9"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "210"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_4",
+      "x": 640,
+      "y": 536,
+      "w": 420,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 40,
+        "pattern": "????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "MD_DieCheckTxt_10"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "220"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_6",
+      "x": 640,
+      "y": 576,
+      "w": 420,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 40,
+        "pattern": "????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "MD_DieCheckTxt_11"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "230"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_8",
+      "x": 640,
+      "y": 616,
+      "w": 420,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 40,
+        "pattern": "????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "MD_DieCheckTxt_12"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "240"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_10",
+      "x": 640,
+      "y": 656,
+      "w": 420,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 40,
+        "pattern": "????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "MD_DieCheckTxt_13"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "250"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_12",
+      "x": 640,
+      "y": 696,
+      "w": 420,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 40,
+        "pattern": "????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "MD_DieCheckTxt_14"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "260"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_14",
+      "x": 640,
+      "y": 736,
+      "w": 420,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 40,
+        "pattern": "????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "MD_DieCheckTxt_15"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "270"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_16",
+      "x": 640,
+      "y": 776,
+      "w": 420,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 40,
+        "pattern": "????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "MD_DieCheckTxt_16"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "280"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_9",
+      "x": 112,
+      "y": 496,
+      "w": 480,
+      "h": 32,
+      "text": {
+        "de": "Bezeichnung Werkzeugsicherung 9:",
+        "en": "Designation die monitoring 9:",
+        "es": "Designación Supervisión de herramientas 9:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_10",
+      "x": 112,
+      "y": 536,
+      "w": 480,
+      "h": 32,
+      "text": {
+        "de": "Bezeichnung Werkzeugsicherung 10:",
+        "en": "Designation die monitoring 10:",
+        "es": "Designación Supervisión de herramientas 10:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_11",
+      "x": 112,
+      "y": 576,
+      "w": 480,
+      "h": 32,
+      "text": {
+        "de": "Bezeichnung Werkzeugsicherung 11:",
+        "en": "Designation die monitoring 11:",
+        "es": "Designación Supervisión de herramientas 11:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_12",
+      "x": 112,
+      "y": 616,
+      "w": 480,
+      "h": 32,
+      "text": {
+        "de": "Bezeichnung Werkzeugsicherung 12:",
+        "en": "Designation die monitoring 12:",
+        "es": "Designación Supervisión de herramientas 12:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_13",
+      "x": 112,
+      "y": 656,
+      "w": 480,
+      "h": 32,
+      "text": {
+        "de": "Bezeichnung Werkzeugsicherung 13:",
+        "en": "Designation die monitoring 13:",
+        "es": "Designación Supervisión de herramientas 13:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_14",
+      "x": 112,
+      "y": 696,
+      "w": 480,
+      "h": 32,
+      "text": {
+        "de": "Bezeichnung Werkzeugsicherung 14:",
+        "en": "Designation die monitoring 14:",
+        "es": "Designación Supervisión de herramientas 14:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_15",
+      "x": 112,
+      "y": 736,
+      "w": 480,
+      "h": 32,
+      "text": {
+        "de": "Bezeichnung Werkzeugsicherung 15:",
+        "en": "Designation die monitoring 15:",
+        "es": "Designación Supervisión de herramientas 15:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_16",
+      "x": 112,
+      "y": 776,
+      "w": 480,
+      "h": 32,
+      "text": {
+        "de": "Bezeichnung Werkzeugsicherung 16:",
+        "en": "Designation die monitoring 16:",
+        "es": "Designación Supervisión de herramientas 16:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_15",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 1568,
+      "y": 232,
+      "w": 272,
+      "h": 136
+    },
+    {
+      "layer": "Layer_15",
+      "kind": "TextField",
+      "name": "Textfeld_24",
+      "x": 1568,
+      "y": 240,
+      "w": 272,
+      "h": 54,
+      "text": {
+        "de": "Speichern",
+        "en": "Save",
+        "es": "Guardar"
+      },
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_15",
+      "kind": "TextField",
+      "name": "Textfeld_25",
+      "x": 1568,
+      "y": 304,
+      "w": 272,
+      "h": 54,
+      "text": {
+        "de": "Bitte nicht vergessen!",
+        "en": "Please don't forget!",
+        "es": "Por favor, no lo olvides!"
+      },
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_10",
+      "x": 276,
+      "y": 35,
+      "w": 190,
+      "h": 28,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "4030"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_31",
+      "kind": "Button",
+      "name": "Schaltfläche_1",
+      "x": 56,
+      "y": 48,
+      "w": 1808,
+      "h": 808,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "UA_LevelRequired",
+                "Value": "5"
+              }
+            },
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "Name of the screen": "PLC_Userlevel",
+                "X coordinate": "652",
+                "Y coordinate": "264",
+                "Display mode": "-1",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schuler.Core.TextService cultureLCID="0x0407" cultureName="de-DE">
+  <Category name="SC.PicD.4150_Para_ImportExport_MFA">
+    <Text key="Status" value="Status" />
+    <Text key="Busy" value="... bin beschäftigt ..." />
+    <Text key="DatasetsLoaded" value="Datensätze geladen" />
+    <Text key="DatasetsFiltered" value="Datensätze gefiltert :" />
+    <Text key="Side" value="Seite :" />
+    <Text key="Frm" value="von" />
+    <Text key="StorageLocation" value="Ablageort der Datei" />
+    <Text key="ManageAll" value="Verwalten aller Datensätze" />
+    <Text key="ManageOne" value="Verwalten des Datensatzes" />
+    <Text key="Id" value="ID:" />
+    <Text key="Name" value="Name:" />
+    <Text key="Comment" value="Kommentar:" />
+    <Text key="Date" value="Datum:" />
+    <Text key="Export" value="Export" />
+    <Text key="Import" value="Import" />
+    <Text key="StorageHDD" value="Festplatte" />
+    <Text key="StorageUSB" value="USB-Stick" />
+  </Category>
+</Schuler.Core.TextService>

@@ -1,0 +1,179 @@
+{
+  "source": "1906_Record_MessageBoxTakeOver.xml",
+  "screen": {
+    "name": "1906_Record_MessageBoxTakeOver",
+    "type": "ScreenPopup",
+    "number": null,
+    "width": 300,
+    "height": 200,
+    "activeLayer": 0
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 6
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 0,
+      "y": 0,
+      "w": 300,
+      "h": 200
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_10",
+      "x": 0,
+      "y": 0,
+      "w": 300,
+      "h": 25,
+      "text": {
+        "de": "Onlinedaten Übernehmen",
+        "en": "Assume online data",
+        "es": "Aceptar datos online"
+      },
+      "font": {
+        "size": 18,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 0,
+      "y": 35,
+      "w": 300,
+      "h": 50,
+      "text": {
+        "de": "Onlinedaten wurden geändert undnoch nicht übernommen.",
+        "en": "Online data has been changed and not yet assumed.",
+        "es": "Datos online modificados yaún no aceptados"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMIButtom3DMitText_1",
+      "x": 163,
+      "y": 155,
+      "w": 122,
+      "h": 35,
+      "text": {
+        "de": "Nein",
+        "en": "No",
+        "es": "No"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@HMIButtom3DMitText V 0.0.4",
+        "interface": {
+          "TextNichtGedrückt": "Nein",
+          "TextGedrückt": "Nein"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMIButtom3DMitText_2",
+      "x": 15,
+      "y": 155,
+      "w": 122,
+      "h": 35,
+      "text": {
+        "de": "Ja",
+        "en": "Ye",
+        "es": "Sí"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@HMIButtom3DMitText V 0.0.4",
+        "interface": {
+          "TextNichtGedrückt": "Ja",
+          "TextGedrückt": "Ja"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_2",
+      "x": 0,
+      "y": 95,
+      "w": 300,
+      "h": 50,
+      "text": {
+        "de": "Wollen Sie die Onlinedatenjetzt übernehmen?",
+        "en": "Do you want to apply the online data now?",
+        "es": "¿Desea aceptar los datosonline ahora"
+      },
+      "font": {
+        "size": 18,
+        "style": "Regular"
+      }
+    }
+  ]
+}

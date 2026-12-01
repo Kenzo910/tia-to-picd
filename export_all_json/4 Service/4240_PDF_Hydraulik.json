@@ -1,0 +1,987 @@
+{
+  "source": "4240_PDF_Hydraulik.xml",
+  "screen": {
+    "name": "4240_PDF_Hydraulik",
+    "type": "Screen",
+    "number": 4240,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 0
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 2
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 13
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 13
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 1770,
+      "y": 0,
+      "w": 150,
+      "h": 920
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_30009_1",
+      "x": 1775,
+      "y": 619,
+      "w": 140,
+      "h": 35,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 3,
+        "pattern": "999"
+      },
+      "tags": {
+        "ProcessValue": "PDF_Page_Selection"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 1775,
+      "y": 51,
+      "w": 140,
+      "h": 35,
+      "text": {
+        "de": "Exit",
+        "en": "Exit",
+        "es": "Exit"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_2",
+      "x": 1775,
+      "y": 99,
+      "w": 140,
+      "h": 35,
+      "text": {
+        "de": "Original",
+        "en": "Original",
+        "es": "Original"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_3",
+      "x": 1775,
+      "y": 147,
+      "w": 140,
+      "h": 35,
+      "text": {
+        "de": "Fit to Width",
+        "en": "Fit to width",
+        "es": "Fit to Width"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_4",
+      "x": 1775,
+      "y": 195,
+      "w": 140,
+      "h": 35,
+      "text": {
+        "de": "Fit to Height",
+        "en": "Fit to height",
+        "es": "Fit to Height"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_5",
+      "x": 1775,
+      "y": 243,
+      "w": 140,
+      "h": 35,
+      "text": {
+        "de": "Next Page",
+        "en": "Next Page",
+        "es": "Next Page"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_6",
+      "x": 1775,
+      "y": 291,
+      "w": 140,
+      "h": 35,
+      "text": {
+        "de": "Prev Page",
+        "en": "Prev Page",
+        "es": "Prev Page"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_7",
+      "x": 1775,
+      "y": 339,
+      "w": 140,
+      "h": 35,
+      "text": {
+        "de": "First Page",
+        "en": "First page",
+        "es": "First Page"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_8",
+      "x": 1775,
+      "y": 387,
+      "w": 140,
+      "h": 35,
+      "text": {
+        "de": "Last Page",
+        "en": "Last Page",
+        "es": "Last Page"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_9",
+      "x": 1775,
+      "y": 580,
+      "w": 140,
+      "h": 35,
+      "text": {
+        "de": "Go to Page:",
+        "en": "Go to page:",
+        "es": "Go to Page:"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_10",
+      "x": 1775,
+      "y": 451,
+      "w": 140,
+      "h": 35,
+      "text": {
+        "de": "Zoom In",
+        "en": "Zoom In",
+        "es": "Zoom In"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_11",
+      "x": 1775,
+      "y": 499,
+      "w": 140,
+      "h": 35,
+      "text": {
+        "de": "Zoom Out",
+        "en": "Zoom Out",
+        "es": "Zoom Out"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_12",
+      "x": 1775,
+      "y": 731,
+      "w": 140,
+      "h": 35,
+      "text": {
+        "de": "scroll left",
+        "en": "scroll left",
+        "es": "scroll left"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_13",
+      "x": 1775,
+      "y": 787,
+      "w": 140,
+      "h": 35,
+      "text": {
+        "de": "scroll right",
+        "en": "scroll right",
+        "es": "scroll right"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_4",
+      "x": 1775,
+      "y": 51,
+      "w": 140,
+      "h": 35,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumberInfo"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_5",
+      "x": 1775,
+      "y": 339,
+      "w": 140,
+      "h": 35,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "PDFGotoFirstPage",
+              "type": "SystemFunction",
+              "params": {
+                "Screen object": "PDFAnzeige_Motor"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_6",
+      "x": 1775,
+      "y": 99,
+      "w": 140,
+      "h": 35,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "PDFZoomOriginal",
+              "type": "SystemFunction",
+              "params": {
+                "Screen object": "PDFAnzeige_Motor"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_7",
+      "x": 1775,
+      "y": 147,
+      "w": 140,
+      "h": 35,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "PDFFitToWidth",
+              "type": "SystemFunction",
+              "params": {
+                "Screen object": "PDFAnzeige_Motor"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_8",
+      "x": 1775,
+      "y": 195,
+      "w": 140,
+      "h": 35,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "PDFFitToHeight",
+              "type": "SystemFunction",
+              "params": {
+                "Screen object": "PDFAnzeige_Motor"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_9",
+      "x": 1775,
+      "y": 243,
+      "w": 140,
+      "h": 35,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "PDFGotoNextPage",
+              "type": "SystemFunction",
+              "params": {
+                "Screen object": "PDFAnzeige_Motor"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_10",
+      "x": 1775,
+      "y": 291,
+      "w": 140,
+      "h": 35,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "PDFGotoPreviousPage",
+              "type": "SystemFunction",
+              "params": {
+                "Screen object": "PDFAnzeige_Motor"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_11",
+      "x": 1775,
+      "y": 387,
+      "w": 140,
+      "h": 35,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "PDFGotoLastPage",
+              "type": "SystemFunction",
+              "params": {
+                "Screen object": "PDFAnzeige_Motor"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_12",
+      "x": 1775,
+      "y": 580,
+      "w": 140,
+      "h": 35,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "PDFGotoPage",
+              "type": "SystemFunction",
+              "params": {
+                "Screen object": "PDFAnzeige_Motor",
+                "Page": "PDF_Page_Selection"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_13",
+      "x": 1775,
+      "y": 451,
+      "w": 140,
+      "h": 35,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "PDFZoomIn",
+              "type": "SystemFunction",
+              "params": {
+                "Screen object": "PDFAnzeige_Motor"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_14",
+      "x": 1775,
+      "y": 507,
+      "w": 140,
+      "h": 35,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "PDFZoomOut",
+              "type": "SystemFunction",
+              "params": {
+                "Screen object": "PDFAnzeige_Motor"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_15",
+      "x": 1775,
+      "y": 731,
+      "w": 140,
+      "h": 35,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "PDFScrollLeft",
+              "type": "SystemFunction",
+              "params": {
+                "Screen object": "PDFAnzeige_Motor"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_16",
+      "x": 1775,
+      "y": 787,
+      "w": 140,
+      "h": 35,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "PDFScrollRight",
+              "type": "SystemFunction",
+              "params": {
+                "Screen object": "PDFAnzeige_Motor"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    }
+  ]
+}

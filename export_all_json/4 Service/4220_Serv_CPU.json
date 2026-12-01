@@ -1,0 +1,1217 @@
+{
+  "source": "4220_Serv_CPU.xml",
+  "screen": {
+    "name": "4220_Serv_CPU",
+    "type": "Screen",
+    "number": 4220,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 1
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 31
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 10
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 14
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_1",
+      "x": 1296,
+      "y": 40,
+      "w": 96,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 1,
+        "pattern": "1"
+      },
+      "tags": {
+        "ProcessValue": "HMI_PLC_Stop"
+      },
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_2",
+      "x": 1296,
+      "y": 88,
+      "w": 96,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 1,
+        "pattern": "1"
+      },
+      "tags": {
+        "ProcessValue": "HMI_PLCStop"
+      },
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 132,
+      "y": 64,
+      "w": 344,
+      "h": 32,
+      "text": {
+        "de": "Zyklischer OB 1",
+        "en": "Cyc. OB 1",
+        "es": "Ciclo OB 1"
+      },
+      "font": {
+        "size": 21,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_2",
+      "x": 132,
+      "y": 104,
+      "w": 344,
+      "h": 32,
+      "text": {
+        "de": "Zeit zwischen 2 Aufrufen:",
+        "en": "Time between 2 calls:",
+        "es": "Tiempo entre 2 llamadas:"
+      },
+      "font": {
+        "size": 21,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_3",
+      "x": 132,
+      "y": 144,
+      "w": 344,
+      "h": 32,
+      "text": {
+        "de": "Laufzeit aktuell:",
+        "en": "Current runtime:",
+        "es": "Condición:"
+      },
+      "font": {
+        "size": 21,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_4",
+      "x": 132,
+      "y": 184,
+      "w": 344,
+      "h": 32,
+      "text": {
+        "de": "Laufzeit min.:",
+        "en": "Min runtime:",
+        "es": "Condición mínimo:"
+      },
+      "font": {
+        "size": 21,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_5",
+      "x": 132,
+      "y": 224,
+      "w": 344,
+      "h": 32,
+      "text": {
+        "de": "Laufzeit max.:",
+        "en": "Max runtime:",
+        "es": "Condición mayor:"
+      },
+      "font": {
+        "size": 21,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_1",
+      "x": 128,
+      "y": 93,
+      "w": 336,
+      "h": 2
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "OBJECT_1172",
+      "x": 476,
+      "y": 64,
+      "w": 96,
+      "h": 32,
+      "text": {
+        "de": "Ist",
+        "en": "Actual",
+        "es": "Valor real"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "OBJECT_1174",
+      "x": 580,
+      "y": 64,
+      "w": 96,
+      "h": 32,
+      "text": {
+        "de": "Einheit",
+        "en": "Unit",
+        "es": "Unidad"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_2",
+      "x": 476,
+      "y": 94,
+      "w": 96,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_3",
+      "x": 580,
+      "y": 94,
+      "w": 96,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_6",
+      "x": 132,
+      "y": 280,
+      "w": 344,
+      "h": 32,
+      "text": {
+        "de": "Zeitalarm Failsafe-OB 123",
+        "en": "Time alrm Failsafe-OB 123",
+        "es": "Alarma horaria Failsafe-OB 123"
+      },
+      "font": {
+        "size": 21,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_8",
+      "x": 132,
+      "y": 320,
+      "w": 344,
+      "h": 32,
+      "text": {
+        "de": "Laufzeit aktuell:",
+        "en": "Current runtime:",
+        "es": "Condición:"
+      },
+      "font": {
+        "size": 21,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_9",
+      "x": 132,
+      "y": 360,
+      "w": 344,
+      "h": 32,
+      "text": {
+        "de": "Laufzeit min.:",
+        "en": "Min runtime:",
+        "es": "Condición mínimo:"
+      },
+      "font": {
+        "size": 21,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_10",
+      "x": 132,
+      "y": 400,
+      "w": 344,
+      "h": 32,
+      "text": {
+        "de": "Laufzeit max.:",
+        "en": "Max runtime:",
+        "es": "Condición mayor:"
+      },
+      "font": {
+        "size": 21,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_4",
+      "x": 128,
+      "y": 309,
+      "w": 336,
+      "h": 2
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "OBJECT_1",
+      "x": 476,
+      "y": 280,
+      "w": 96,
+      "h": 32,
+      "text": {
+        "de": "Ist",
+        "en": "Actual",
+        "es": "Valor real"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "OBJECT_2",
+      "x": 580,
+      "y": 280,
+      "w": 96,
+      "h": 32,
+      "text": {
+        "de": "Einheit",
+        "en": "Unit",
+        "es": "Unidad"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_5",
+      "x": 476,
+      "y": 310,
+      "w": 96,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_6",
+      "x": 580,
+      "y": 310,
+      "w": 96,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_7",
+      "x": 132,
+      "y": 456,
+      "w": 240,
+      "h": 32,
+      "text": {
+        "de": "Taktsyn. OB 61 (Regler)",
+        "en": "Cyc syn OB 61 (cont.)",
+        "es": "Sincronización de reloj OB 61 (controlador)"
+      },
+      "font": {
+        "size": 21,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_11",
+      "x": 132,
+      "y": 496,
+      "w": 240,
+      "h": 32,
+      "text": {
+        "de": "Laufzeit aktuell:",
+        "en": "Current runtime:",
+        "es": "Condición:"
+      },
+      "font": {
+        "size": 21,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_12",
+      "x": 132,
+      "y": 536,
+      "w": 240,
+      "h": 32,
+      "text": {
+        "de": "Laufzeit min.:",
+        "en": "Min runtime:",
+        "es": "Condición mínimo:"
+      },
+      "font": {
+        "size": 21,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_13",
+      "x": 132,
+      "y": 576,
+      "w": 240,
+      "h": 32,
+      "text": {
+        "de": "Laufzeit max.:",
+        "en": "Max runtime:",
+        "es": "Condición mayor:"
+      },
+      "font": {
+        "size": 21,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_7",
+      "x": 128,
+      "y": 485,
+      "w": 232,
+      "h": 2
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Bar",
+      "name": "Balken_1",
+      "x": 736,
+      "y": 128,
+      "w": 448,
+      "h": 48,
+      "format": {
+        "precision": 0
+      },
+      "min": 0,
+      "max": 1500,
+      "tags": {
+        "ProcessValue": "Gen.SysDiag.cpu.cycle.OB1_Actual"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Bar",
+      "name": "Balken_2",
+      "x": 584,
+      "y": 480,
+      "w": 448,
+      "h": 48,
+      "format": {
+        "precision": 0
+      },
+      "min": 0,
+      "max": 1500,
+      "tags": {
+        "ProcessValue": "Gen.SysDiag.cpu.cycle.OB61_Actual"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_4220_1",
+      "x": 1248,
+      "y": 40,
+      "w": 600,
+      "h": 600
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_2",
+      "x": 1302,
+      "y": 210,
+      "w": 157,
+      "h": 214
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Bar",
+      "name": "Balken_3",
+      "x": 744,
+      "y": 304,
+      "w": 448,
+      "h": 48,
+      "format": {
+        "precision": 0
+      },
+      "min": 0,
+      "max": 1500,
+      "tags": {
+        "ProcessValue": "Gen.SysDiag.cpu.cycle.OB123_Actual"
+      },
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "OBJECT_3",
+      "x": 364,
+      "y": 456,
+      "w": 96,
+      "h": 32,
+      "text": {
+        "de": "Ist",
+        "en": "Actual",
+        "es": "Valor real"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "OBJECT_4",
+      "x": 468,
+      "y": 456,
+      "w": 96,
+      "h": 32,
+      "text": {
+        "de": "Einheit",
+        "en": "Unit",
+        "es": "Unidad"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_8",
+      "x": 364,
+      "y": 486,
+      "w": 96,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_9",
+      "x": 468,
+      "y": 486,
+      "w": 96,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_5",
+      "x": 468,
+      "y": 496,
+      "w": 96,
+      "h": 32,
+      "text": {
+        "de": "µsec",
+        "en": "µsec",
+        "es": "µsec"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "A_ST_Geschw_4",
+      "x": 364,
+      "y": 496,
+      "w": 96,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.SysDiag.cpu.cycle.OB61_Actual"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_9",
+      "x": 468,
+      "y": 536,
+      "w": 96,
+      "h": 32,
+      "text": {
+        "de": "µsec",
+        "en": "µsec",
+        "es": "µsec"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "A_ST_Geschw_9",
+      "x": 364,
+      "y": 536,
+      "w": 96,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.SysDiag.cpu.cycle.OB61_Min"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_10",
+      "x": 468,
+      "y": 576,
+      "w": 96,
+      "h": 32,
+      "text": {
+        "de": "µsec",
+        "en": "µsec",
+        "es": "µsec"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "A_ST_Geschw_10",
+      "x": 364,
+      "y": 576,
+      "w": 96,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.SysDiag.cpu.cycle.OB61_Max"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_14",
+      "x": 1318,
+      "y": 245,
+      "w": 125,
+      "h": 21,
+      "text": {
+        "de": "STOP",
+        "en": "STOP",
+        "es": "PARAR"
+      },
+      "font": {
+        "size": 10,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_10",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 91,
+      "y": 438,
+      "w": 1033,
+      "h": 237
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_4",
+      "x": 580,
+      "y": 104,
+      "w": 96,
+      "h": 32,
+      "text": {
+        "de": "µsec",
+        "en": "µsec",
+        "es": "µsec"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "IOField",
+      "name": "A_ST_Geschw_5",
+      "x": 476,
+      "y": 104,
+      "w": 96,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.SysDiag.cpu.cycle.OB1_Cycle"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_1",
+      "x": 580,
+      "y": 144,
+      "w": 96,
+      "h": 32,
+      "text": {
+        "de": "µsec",
+        "en": "µsec",
+        "es": "µsec"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "IOField",
+      "name": "A_ST_Geschw_1",
+      "x": 476,
+      "y": 144,
+      "w": 96,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.SysDiag.cpu.cycle.OB1_Actual"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_2",
+      "x": 580,
+      "y": 184,
+      "w": 96,
+      "h": 32,
+      "text": {
+        "de": "µsec",
+        "en": "µsec",
+        "es": "µsec"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "IOField",
+      "name": "A_ST_Geschw_2",
+      "x": 476,
+      "y": 184,
+      "w": 96,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.SysDiag.cpu.cycle.OB1_Min"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_3",
+      "x": 580,
+      "y": 224,
+      "w": 96,
+      "h": 32,
+      "text": {
+        "de": "µsec",
+        "en": "µsec",
+        "es": "µsec"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "IOField",
+      "name": "A_ST_Geschw_3",
+      "x": 476,
+      "y": 224,
+      "w": 96,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.SysDiag.cpu.cycle.OB1_Max"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_6",
+      "x": 580,
+      "y": 320,
+      "w": 96,
+      "h": 32,
+      "text": {
+        "de": "µsec",
+        "en": "µsec",
+        "es": "µsec"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "IOField",
+      "name": "A_ST_Geschw_6",
+      "x": 476,
+      "y": 320,
+      "w": 96,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.SysDiag.cpu.cycle.OB123_Actual"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_7",
+      "x": 580,
+      "y": 360,
+      "w": 96,
+      "h": 32,
+      "text": {
+        "de": "µsec",
+        "en": "µsec",
+        "es": "µsec"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "IOField",
+      "name": "A_ST_Geschw_7",
+      "x": 476,
+      "y": 360,
+      "w": 96,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.SysDiag.cpu.cycle.OB123_Min"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "TextField",
+      "name": "TextEinheit_MM_8",
+      "x": 580,
+      "y": 400,
+      "w": 96,
+      "h": 32,
+      "text": {
+        "de": "µsec",
+        "en": "µsec",
+        "es": "µsec"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "IOField",
+      "name": "A_ST_Geschw_8",
+      "x": 476,
+      "y": 400,
+      "w": 96,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.SysDiag.cpu.cycle.OB123_Max"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    }
+  ]
+}

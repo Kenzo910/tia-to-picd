@@ -1,0 +1,2465 @@
+{
+  "source": "3090_Diag_Partcounter.xml",
+  "screen": {
+    "name": "3090_Diag_Partcounter",
+    "type": "Screen",
+    "number": 3090,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 5
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 54
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 12
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 4
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 6
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_1",
+      "x": 104,
+      "y": 216,
+      "w": 313,
+      "h": 105,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 7,
+        "pattern": "9999999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.PartCounter._[1].PartsMade"
+      },
+      "font": {
+        "size": 72,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_2",
+      "x": 416,
+      "y": 216,
+      "w": 313,
+      "h": 105,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 7,
+        "pattern": "9999999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.PartCounter._[1].GoodPartsMade"
+      },
+      "font": {
+        "size": 72,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_3",
+      "x": 728,
+      "y": 216,
+      "w": 185,
+      "h": 105,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 7,
+        "pattern": "9999999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.PartCounter._[1].BadPartsMade"
+      },
+      "font": {
+        "size": 36,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_4",
+      "x": 912,
+      "y": 216,
+      "w": 185,
+      "h": 105,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 7,
+        "pattern": "9999999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.PartCounter._[1].PartsToMake"
+      },
+      "font": {
+        "size": 36,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 1248,
+      "y": 216,
+      "w": 105,
+      "h": 105
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_2",
+      "x": 1352,
+      "y": 216,
+      "w": 176,
+      "h": 105
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_1",
+      "x": 1464,
+      "y": 244,
+      "w": 48,
+      "h": 48
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_2",
+      "x": 1360,
+      "y": 244,
+      "w": 48,
+      "h": 48
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_3",
+      "x": 104,
+      "y": 320,
+      "w": 313,
+      "h": 73
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_4",
+      "x": 416,
+      "y": 320,
+      "w": 201,
+      "h": 73
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_5",
+      "x": 728,
+      "y": 320,
+      "w": 153,
+      "h": 73
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_6",
+      "x": 912,
+      "y": 320,
+      "w": 337,
+      "h": 73
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_6",
+      "x": 104,
+      "y": 424,
+      "w": 313,
+      "h": 105,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 7,
+        "pattern": "9999999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.PartCounter._[2].PartsMade"
+      },
+      "font": {
+        "size": 72,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_7",
+      "x": 416,
+      "y": 424,
+      "w": 313,
+      "h": 105,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 7,
+        "pattern": "9999999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.PartCounter._[2].GoodPartsMade"
+      },
+      "font": {
+        "size": 72,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_8",
+      "x": 728,
+      "y": 424,
+      "w": 185,
+      "h": 105,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 7,
+        "pattern": "9999999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.PartCounter._[2].BadPartsMade"
+      },
+      "font": {
+        "size": 36,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_9",
+      "x": 912,
+      "y": 424,
+      "w": 185,
+      "h": 105,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 7,
+        "pattern": "9999999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.PartCounter._[2].PartsToMake"
+      },
+      "font": {
+        "size": 36,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_7",
+      "x": 1248,
+      "y": 424,
+      "w": 105,
+      "h": 105
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_8",
+      "x": 1352,
+      "y": 424,
+      "w": 176,
+      "h": 105
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_3",
+      "x": 1464,
+      "y": 452,
+      "w": 48,
+      "h": 48
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_4",
+      "x": 1360,
+      "y": 452,
+      "w": 48,
+      "h": 48
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_9",
+      "x": 104,
+      "y": 528,
+      "w": 313,
+      "h": 73
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_10",
+      "x": 416,
+      "y": 528,
+      "w": 201,
+      "h": 73
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_11",
+      "x": 728,
+      "y": 528,
+      "w": 153,
+      "h": 73
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_12",
+      "x": 912,
+      "y": 528,
+      "w": 337,
+      "h": 73
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_11",
+      "x": 104,
+      "y": 632,
+      "w": 313,
+      "h": 105,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 7,
+        "pattern": "9999999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.PartCounter._[3].PartsMade"
+      },
+      "font": {
+        "size": 72,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_12",
+      "x": 416,
+      "y": 632,
+      "w": 313,
+      "h": 105,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 7,
+        "pattern": "9999999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.PartCounter._[3].GoodPartsMade"
+      },
+      "font": {
+        "size": 72,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_13",
+      "x": 728,
+      "y": 632,
+      "w": 185,
+      "h": 105,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 7,
+        "pattern": "9999999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.PartCounter._[3].BadPartsMade"
+      },
+      "font": {
+        "size": 36,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_14",
+      "x": 912,
+      "y": 632,
+      "w": 185,
+      "h": 105,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 7,
+        "pattern": "9999999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.PartCounter._[3].PartsToMake"
+      },
+      "font": {
+        "size": 36,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_13",
+      "x": 1248,
+      "y": 632,
+      "w": 105,
+      "h": 105
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_14",
+      "x": 1352,
+      "y": 632,
+      "w": 176,
+      "h": 105
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_5",
+      "x": 1464,
+      "y": 660,
+      "w": 48,
+      "h": 48
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_6",
+      "x": 1360,
+      "y": 660,
+      "w": 48,
+      "h": 48
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_15",
+      "x": 104,
+      "y": 736,
+      "w": 201,
+      "h": 73
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_16",
+      "x": 416,
+      "y": 736,
+      "w": 201,
+      "h": 73
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_17",
+      "x": 728,
+      "y": 736,
+      "w": 153,
+      "h": 73
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_18",
+      "x": 912,
+      "y": 736,
+      "w": 337,
+      "h": 73
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_19",
+      "x": 104,
+      "y": 96,
+      "w": 1424,
+      "h": 713
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Lib_HMI_Buttom3DOhneGrafik_1",
+      "x": 140,
+      "y": 336,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Reset",
+        "en": "Reset",
+        "es": "Reset"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DOhneGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Reset",
+          "TextGedrückt": "Reset",
+          "TagPLC": "hmi.Operate.PartCounter.1.ResetPartMade"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[1].fromHmi.resetPartCounter"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.1.ResetPartMade.Status.LED",
+                "Value": "HMI_ButtonColourFaultReset"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[1].fromHmi.resetPartCounter"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.1.ResetPartMade.Status.LED",
+                "Value": "1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Lib_HMI_Buttom3DOhneGrafik_2",
+      "x": 452,
+      "y": 336,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Reset",
+        "en": "Reset",
+        "es": "Reset"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DOhneGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Reset",
+          "TextGedrückt": "Reset",
+          "TagPLC": "hmi.Operate.PartCounter.1.GoodPartsMade"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[1].fromHmi.resetGoodParts"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.1.GoodPartsMade.Status.LED",
+                "Value": "HMI_ButtonColourFaultReset"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[1].fromHmi.resetGoodParts"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.1.GoodPartsMade.Status.LED",
+                "Value": "1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Lib_HMI_Buttom3DOhneGrafik_3",
+      "x": 744,
+      "y": 336,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Reset",
+        "en": "Reset",
+        "es": "Reset"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DOhneGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Reset",
+          "TextGedrückt": "Reset",
+          "TagPLC": "hmi.Operate.PartCounter.1.BadPartsMade"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[1].fromHmi.resetBadParts"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.1.BadPartsMade.Status.LED",
+                "Value": "HMI_ButtonColourFaultReset"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[1].fromHmi.resetBadParts"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.1.BadPartsMade.Status.LED",
+                "Value": "1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Lib_HMI_Buttom3DOhneGrafik_4",
+      "x": 1004,
+      "y": 336,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Reset",
+        "en": "Reset",
+        "es": "Reset"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DOhneGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Reset",
+          "TextGedrückt": "Reset",
+          "TagPLC": "hmi.Operate.PartCounter.1.ResetAll"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[1].fromHmi.resetBadParts"
+              }
+            },
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[1].fromHmi.resetGoodParts"
+              }
+            },
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[1].fromHmi.resetPartCounter"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.1.ResetAll.Status.LED",
+                "Value": "HMI_ButtonColourFaultReset"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[1].fromHmi.resetBadParts"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[1].fromHmi.resetGoodParts"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[1].fromHmi.resetPartCounter"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.1.ResetAll.Status.LED",
+                "Value": "1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Lib_HMI_Buttom3DOhneGrafik_5",
+      "x": 140,
+      "y": 544,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Reset",
+        "en": "Reset",
+        "es": "Reset"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DOhneGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Reset",
+          "TextGedrückt": "Reset",
+          "TagPLC": "hmi.Operate.PartCounter.2.ResetPartMade"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[2].fromHmi.resetPartCounter"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.2.ResetPartMade.Status.LED",
+                "Value": "HMI_ButtonColourFaultReset"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[2].fromHmi.resetPartCounter"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.2.ResetPartMade.Status.LED",
+                "Value": "1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Lib_HMI_Buttom3DOhneGrafik_6",
+      "x": 452,
+      "y": 544,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Reset",
+        "en": "Reset",
+        "es": "Reset"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DOhneGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Reset",
+          "TextGedrückt": "Reset",
+          "TagPLC": "hmi.Operate.PartCounter.2.GoodPartsMade"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[2].fromHmi.resetGoodParts"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.2.GoodPartsMade.Status.LED",
+                "Value": "HMI_ButtonColourFaultReset"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[2].fromHmi.resetGoodParts"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.2.GoodPartsMade.Status.LED",
+                "Value": "1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Lib_HMI_Buttom3DOhneGrafik_7",
+      "x": 744,
+      "y": 544,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Reset",
+        "en": "Reset",
+        "es": "Reset"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DOhneGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Reset",
+          "TextGedrückt": "Reset",
+          "TagPLC": "hmi.Operate.PartCounter.2.BadPartsMade"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[2].fromHmi.resetBadParts"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.2.BadPartsMade.Status.LED",
+                "Value": "HMI_ButtonColourFaultReset"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[2].fromHmi.resetBadParts"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.2.BadPartsMade.Status.LED",
+                "Value": "1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Lib_HMI_Buttom3DOhneGrafik_8",
+      "x": 1004,
+      "y": 544,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Reset",
+        "en": "Reset",
+        "es": "Reset"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DOhneGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Reset",
+          "TextGedrückt": "Reset",
+          "TagPLC": "hmi.Operate.PartCounter.2.ResetAll"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[2].fromHmi.resetBadParts"
+              }
+            },
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[2].fromHmi.resetGoodParts"
+              }
+            },
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[2].fromHmi.resetPartCounter"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.2.ResetAll.Status.LED",
+                "Value": "HMI_ButtonColourFaultReset"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[2].fromHmi.resetBadParts"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[2].fromHmi.resetGoodParts"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[2].fromHmi.resetPartCounter"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.2.ResetAll.Status.LED",
+                "Value": "1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Lib_HMI_Buttom3DOhneGrafik_9",
+      "x": 140,
+      "y": 752,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Reset",
+        "en": "Reset",
+        "es": "Reset"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DOhneGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Reset",
+          "TextGedrückt": "Reset",
+          "TagPLC": "hmi.Operate.PartCounter.3.ResetPartMade"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[3].fromHmi.resetPartCounter"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.3.ResetPartMade.Status.LED",
+                "Value": "HMI_ButtonColourFaultReset"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[3].fromHmi.resetPartCounter"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.3.ResetPartMade.Status.LED",
+                "Value": "1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Lib_HMI_Buttom3DOhneGrafik_10",
+      "x": 452,
+      "y": 752,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Reset",
+        "en": "Reset",
+        "es": "Reset"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DOhneGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Reset",
+          "TextGedrückt": "Reset",
+          "TagPLC": "hmi.Operate.PartCounter.3.GoodPartsMade"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[3].fromHmi.resetGoodParts"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.3.GoodPartsMade.Status.LED",
+                "Value": "HMI_ButtonColourFaultReset"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[3].fromHmi.resetGoodParts"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.3.GoodPartsMade.Status.LED",
+                "Value": "1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Lib_HMI_Buttom3DOhneGrafik_11",
+      "x": 744,
+      "y": 752,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Reset",
+        "en": "Reset",
+        "es": "Reset"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DOhneGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Reset",
+          "TextGedrückt": "Reset",
+          "TagPLC": "hmi.Operate.PartCounter.3.BadPartsMade"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[3].fromHmi.resetBadParts"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.3.BadPartsMade.Status.LED",
+                "Value": "HMI_ButtonColourFaultReset"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[3].fromHmi.resetBadParts"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.3.BadPartsMade.Status.LED",
+                "Value": "1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Lib_HMI_Buttom3DOhneGrafik_12",
+      "x": 1004,
+      "y": 752,
+      "w": 122,
+      "h": 46,
+      "text": {
+        "de": "Reset",
+        "en": "Reset",
+        "es": "Reset"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Lib_HMI_Buttom3DOhneGrafik V 0.0.6",
+        "interface": {
+          "TextNichtGedrückt": "Reset",
+          "TextGedrückt": "Reset",
+          "TagPLC": "hmi.Operate.PartCounter.3.ResetAll"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[3].fromHmi.resetBadParts"
+              }
+            },
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[3].fromHmi.resetGoodParts"
+              }
+            },
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[3].fromHmi.resetPartCounter"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.3.ResetAll.Status.LED",
+                "Value": "HMI_ButtonColourFaultReset"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[3].fromHmi.resetBadParts"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[3].fromHmi.resetGoodParts"
+              }
+            },
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[3].fromHmi.resetPartCounter"
+              }
+            },
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "hmi.Operate.PartCounter.3.ResetAll.Status.LED",
+                "Value": "1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Bit_Vorwahl_mit_Focus_1",
+      "x": 1280,
+      "y": 256,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Bit_Vorwahl_mit_Focus V 0.0.7",
+        "interface": {
+          "BitVariable": "Gen.PartCounter._[1].fromHmi.stopWithError",
+          "Focus": "HMI_Bool_Dummy"
+        }
+      },
+      "events": [
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": [
+            {
+              "fn": "InvertBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[1].fromHmi.stopWithError"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Änderung",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Bit_Vorwahl_mit_Focus_2",
+      "x": 1280,
+      "y": 464,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Bit_Vorwahl_mit_Focus V 0.0.7",
+        "interface": {
+          "BitVariable": "Gen.PartCounter._[2].fromHmi.stopWithError",
+          "Focus": "HMI_Bool_Dummy"
+        }
+      },
+      "events": [
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": [
+            {
+              "fn": "InvertBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[2].fromHmi.stopWithError"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Änderung",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "Bit_Vorwahl_mit_Focus_3",
+      "x": 1280,
+      "y": 672,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@Bit_Vorwahl_mit_Focus V 0.0.7",
+        "interface": {
+          "BitVariable": "Gen.PartCounter._[3].fromHmi.stopWithError",
+          "Focus": "HMI_Bool_Dummy"
+        }
+      },
+      "events": [
+        {
+          "on": "Aktivieren",
+          "calls": []
+        },
+        {
+          "on": "Deaktivieren",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": [
+            {
+              "fn": "InvertBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[3].fromHmi.stopWithError"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Änderung",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_5",
+      "x": 1544,
+      "y": 184,
+      "w": 313,
+      "h": 105,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 7,
+        "pattern": "99999.9"
+      },
+      "tags": {
+        "ProcessValue": "Auto_Cycle_strokesPerMinute"
+      },
+      "font": {
+        "size": 72,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_10",
+      "x": 1544,
+      "y": 392,
+      "w": 313,
+      "h": 105,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "9999.9"
+      },
+      "tags": {
+        "ProcessValue": "Auto_Cycle_pressRuntime"
+      },
+      "font": {
+        "size": 72,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_6",
+      "x": 104,
+      "y": 96,
+      "w": 313,
+      "h": 89,
+      "text": {
+        "de": "Teile produziert[Stück]",
+        "en": "Parts produced[units]",
+        "es": "Piezas producidas[Pieza]"
+      },
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 416,
+      "y": 96,
+      "w": 313,
+      "h": 89,
+      "text": {
+        "de": "Gutteile[Stück]",
+        "en": "Good parts[units]",
+        "es": "Buenas piezas[Pieza]"
+      },
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_2",
+      "x": 728,
+      "y": 96,
+      "w": 152,
+      "h": 89,
+      "text": {
+        "de": "Schlechtteile[Stück]",
+        "en": "Bad parts[units]",
+        "es": "Partes malas[Pieza]"
+      },
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_3",
+      "x": 912,
+      "y": 96,
+      "w": 153,
+      "h": 89,
+      "text": {
+        "de": "noch zu produzieren[Stück]",
+        "en": "Still to prod. [units]",
+        "es": "buenas piezas[Pieza]"
+      },
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_4",
+      "x": 1096,
+      "y": 96,
+      "w": 153,
+      "h": 89,
+      "text": {
+        "de": "SollwertGutteile",
+        "en": "Set val.Good parts",
+        "es": "Consignabuenas piezas"
+      },
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA_ST_4",
+      "x": 104,
+      "y": 184,
+      "w": 1424,
+      "h": 33,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "NamePartCounter_1"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "30"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 25,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_5",
+      "x": 1248,
+      "y": 96,
+      "w": 105,
+      "h": 89,
+      "text": {
+        "de": "Abschalt-ung",
+        "en": "Shutdown",
+        "es": "Cierre"
+      },
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_7",
+      "x": 1352,
+      "y": 96,
+      "w": 176,
+      "h": 89,
+      "text": {
+        "de": "Korrektur",
+        "en": "Correction",
+        "es": "Corrección"
+      },
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA_ST_1",
+      "x": 104,
+      "y": 392,
+      "w": 1424,
+      "h": 33,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "NamePartCounter_2"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "30"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 25,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA_ST_2",
+      "x": 104,
+      "y": 600,
+      "w": 1424,
+      "h": 33,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "NamePartCounter_3"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "30"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 25,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_10",
+      "x": 1544,
+      "y": 96,
+      "w": 313,
+      "h": 89,
+      "text": {
+        "de": "Teile pro Minute[Stück]",
+        "en": "Parts per minute[units]",
+        "es": "Partes por minuto[Pieza]"
+      },
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_11",
+      "x": 1544,
+      "y": 304,
+      "w": 313,
+      "h": 89,
+      "text": {
+        "de": "Hubzeit",
+        "en": "Stroketime",
+        "es": "Tiempo para golpede prensa"
+      },
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "IOField",
+      "name": "EA-Feld_16",
+      "x": 1096,
+      "y": 216,
+      "w": 153,
+      "h": 105,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.PartCounter._[1].fromHmi.targetCount"
+      },
+      "font": {
+        "size": 23,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "IOField",
+      "name": "EA-Feld_17",
+      "x": 1096,
+      "y": 424,
+      "w": 153,
+      "h": 105,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.PartCounter._[2].fromHmi.targetCount"
+      },
+      "font": {
+        "size": 23,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "IOField",
+      "name": "EA-Feld_18",
+      "x": 1096,
+      "y": 632,
+      "w": 153,
+      "h": 105,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.PartCounter._[3].fromHmi.targetCount"
+      },
+      "font": {
+        "size": 23,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Textfeld_8",
+      "x": 921,
+      "y": 807,
+      "w": 611,
+      "h": 51,
+      "text": {
+        "de": "Stückzähler ist ausgeschaltet bei Eingabe Stückzahl = 0",
+        "en": "Piece count switched off when entering piece count = 0",
+        "es": "El contador de piezas se apaga cuando la cantidad de entrada = 0"
+      },
+      "font": {
+        "size": 21,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_1",
+      "x": 1448,
+      "y": 232,
+      "w": 80,
+      "h": 72,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Press",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[1].fromHmi.incGoodParts"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Release",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[1].fromHmi.incGoodParts"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_2",
+      "x": 1352,
+      "y": 232,
+      "w": 80,
+      "h": 72,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Press",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[1].fromHmi.decGoodParts"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Release",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[1].fromHmi.decGoodParts"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_3",
+      "x": 1448,
+      "y": 440,
+      "w": 80,
+      "h": 72,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Press",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[2].fromHmi.incGoodParts"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Release",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[2].fromHmi.incGoodParts"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_4",
+      "x": 1352,
+      "y": 440,
+      "w": 80,
+      "h": 72,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Press",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[2].fromHmi.decGoodParts"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Release",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[2].fromHmi.decGoodParts"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_5",
+      "x": 1352,
+      "y": 648,
+      "w": 80,
+      "h": 72,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Press",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[3].fromHmi.decGoodParts"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Release",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[3].fromHmi.decGoodParts"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_6",
+      "x": 1448,
+      "y": 648,
+      "w": 80,
+      "h": 72,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Press",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[3].fromHmi.incGoodParts"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Release",
+          "calls": [
+            {
+              "fn": "ResetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Gen.PartCounter._[3].fromHmi.incGoodParts"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    }
+  ]
+}

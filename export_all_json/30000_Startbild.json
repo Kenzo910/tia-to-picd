@@ -1,0 +1,315 @@
+{
+  "source": "30000_Startbild.xml",
+  "screen": {
+    "name": "30000_Startbild",
+    "type": "Screen",
+    "number": 30000,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 0
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 11
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 2
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 1
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_7",
+      "x": 512,
+      "y": 713,
+      "w": 895,
+      "h": 26,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "HMI_StartString"
+      },
+      "font": {
+        "size": 12,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicView",
+      "name": "Vorlage_Grafikanzeige_1",
+      "x": 0,
+      "y": 854,
+      "w": 1920,
+      "h": 66
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_1",
+      "x": 72,
+      "y": 56,
+      "w": 96,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 1,
+        "pattern": "1"
+      },
+      "tags": {
+        "ProcessValue": "HMI_admin_General_HeartBeat"
+      },
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_2",
+      "x": 192,
+      "y": 56,
+      "w": 96,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "HMI_admin_General_Watchdog"
+      },
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_3",
+      "x": 312,
+      "y": 56,
+      "w": 96,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "HMI_Anlauf_Balken"
+      },
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_4",
+      "x": 432,
+      "y": 56,
+      "w": 96,
+      "h": 32,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "HMI_WatchdogBack"
+      },
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_3",
+      "x": 72,
+      "y": 32,
+      "w": 96,
+      "h": 24,
+      "text": {
+        "de": "Heartbeat",
+        "en": "Heartbeat",
+        "es": "Heartbeat"
+      },
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_5",
+      "x": 192,
+      "y": 32,
+      "w": 96,
+      "h": 24,
+      "text": {
+        "de": "Watchdog",
+        "en": "Watchdog",
+        "es": "Watchdog"
+      },
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_6",
+      "x": 312,
+      "y": 32,
+      "w": 96,
+      "h": 24,
+      "text": {
+        "de": "Balken",
+        "en": "Beam",
+        "es": "Col"
+      },
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_7",
+      "x": 416,
+      "y": 32,
+      "w": 128,
+      "h": 24,
+      "text": {
+        "de": "Heartbeat Back",
+        "en": "Heartbeat Back",
+        "es": "Heartbeat Back"
+      },
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige",
+      "x": 648,
+      "y": 264,
+      "w": 645,
+      "h": 162
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "GraphicView",
+      "name": "picSchulerLogo",
+      "x": 1661,
+      "y": 868,
+      "w": 250,
+      "h": 40
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Bar",
+      "name": "Balken_1",
+      "x": 728,
+      "y": 701,
+      "w": 417,
+      "h": 15,
+      "format": {
+        "precision": 0
+      },
+      "min": 0,
+      "max": 600,
+      "tags": {
+        "ProcessValue": "HMI_Anlauf_Balken",
+        "MaximumValue": "HMI_Anlauf_BalkenMax"
+      },
+      "font": {
+        "size": 11,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "IOField",
+      "name": "EA-Feld_8",
+      "x": 1136,
+      "y": 700,
+      "w": 48,
+      "h": 16,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 6,
+        "pattern": "999999"
+      },
+      "tags": {
+        "ProcessValue": "HMI_Anlauf_Balken"
+      },
+      "font": {
+        "size": 12,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "Rectangle",
+      "name": "Rechteck_3",
+      "x": 32,
+      "y": 16,
+      "w": 632,
+      "h": 136
+    },
+    {
+      "layer": "Layer_6",
+      "kind": "Rectangle",
+      "name": "Rechteck_2",
+      "x": 1872,
+      "y": 8,
+      "w": 40,
+      "h": 24
+    }
+  ]
+}

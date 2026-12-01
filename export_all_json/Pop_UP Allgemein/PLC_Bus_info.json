@@ -1,0 +1,647 @@
+{
+  "source": "PLC_Bus_info.xml",
+  "screen": {
+    "name": "PLC_Bus_info",
+    "type": "ScreenPopup",
+    "number": null,
+    "width": 960,
+    "height": 550,
+    "activeLayer": 0
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 13
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 5
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 5
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 2
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 9
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 4
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 1
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 0,
+      "y": 0,
+      "w": 960,
+      "h": 548
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_4",
+      "x": 24,
+      "y": 189,
+      "w": 88,
+      "h": 88
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_6",
+      "x": 24,
+      "y": 293,
+      "w": 88,
+      "h": 88
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_8",
+      "x": 24,
+      "y": 397,
+      "w": 88,
+      "h": 88
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_10",
+      "x": 496,
+      "y": 189,
+      "w": 88,
+      "h": 88
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_12",
+      "x": 496,
+      "y": 293,
+      "w": 88,
+      "h": 88
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_14",
+      "x": 16,
+      "y": 181,
+      "w": 424,
+      "h": 105
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_15",
+      "x": 16,
+      "y": 285,
+      "w": 424,
+      "h": 105
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_16",
+      "x": 16,
+      "y": 389,
+      "w": 424,
+      "h": 105
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_17",
+      "x": 488,
+      "y": 181,
+      "w": 424,
+      "h": 105
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_18",
+      "x": 488,
+      "y": 285,
+      "w": 424,
+      "h": 105
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "OBJECT_1173",
+      "x": 24,
+      "y": 40,
+      "w": 304,
+      "h": 32,
+      "text": {
+        "de": "Beschreibung",
+        "en": "Description",
+        "es": "Descripción"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_4",
+      "x": 24,
+      "y": 70,
+      "w": 908,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Rectangle",
+      "name": "Rechteck_5",
+      "x": 32,
+      "y": 197,
+      "w": 72,
+      "h": 72
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Rectangle",
+      "name": "Rechteck_7",
+      "x": 32,
+      "y": 301,
+      "w": 72,
+      "h": 72
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Rectangle",
+      "name": "Rechteck_9",
+      "x": 32,
+      "y": 405,
+      "w": 72,
+      "h": 72
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Rectangle",
+      "name": "Rechteck_11",
+      "x": 504,
+      "y": 197,
+      "w": 72,
+      "h": 72
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Rectangle",
+      "name": "Rechteck_13",
+      "x": 504,
+      "y": 301,
+      "w": 72,
+      "h": 72
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_2",
+      "x": 24,
+      "y": 213,
+      "w": 88,
+      "h": 38,
+      "text": {
+        "de": "ID",
+        "en": "ID",
+        "es": "ID"
+      },
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_3",
+      "x": 24,
+      "y": 317,
+      "w": 88,
+      "h": 38,
+      "text": {
+        "de": "ID",
+        "en": "ID",
+        "es": "ID"
+      },
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_4",
+      "x": 24,
+      "y": 421,
+      "w": 88,
+      "h": 38,
+      "text": {
+        "de": "ID",
+        "en": "ID",
+        "es": "ID"
+      },
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_5",
+      "x": 496,
+      "y": 213,
+      "w": 88,
+      "h": 38,
+      "text": {
+        "de": "ID",
+        "en": "ID",
+        "es": "ID"
+      },
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_6",
+      "x": 496,
+      "y": 317,
+      "w": 88,
+      "h": 38,
+      "text": {
+        "de": "ID",
+        "en": "ID",
+        "es": "ID"
+      },
+      "font": {
+        "size": 25,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "TextField",
+      "name": "Textfeld_10",
+      "x": 0,
+      "y": 0,
+      "w": 350,
+      "h": 30,
+      "text": {
+        "de": "Info Seite Busdiagnose",
+        "en": "Info page bus diag",
+        "es": "Página info diagnóstico bus"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_3",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 348,
+      "y": 0,
+      "w": 612,
+      "h": 30,
+      "text": {
+        "de": "X",
+        "en": "X",
+        "es": "X"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_2",
+      "x": 128,
+      "y": 189,
+      "w": 294,
+      "h": 88,
+      "text": {
+        "de": "Station und Module OK",
+        "en": "Station and modules OK",
+        "es": "Estación y módulo OK"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_3",
+      "x": 128,
+      "y": 293,
+      "w": 294,
+      "h": 88,
+      "text": {
+        "de": "Station ist erreichbar, es liegt abereine Störung eines Moduls vor",
+        "en": "Station is reachable, but there is a fault with a module",
+        "es": "La estación está disponible, peropresentauna avería de un móduloLa estación está disponible, pero presenta"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_4",
+      "x": 128,
+      "y": 397,
+      "w": 294,
+      "h": 88,
+      "text": {
+        "de": "Station ist nicht erreichbar",
+        "en": "Station not reachable",
+        "es": "La estación no está disponible"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_5",
+      "x": 600,
+      "y": 189,
+      "w": 294,
+      "h": 88,
+      "text": {
+        "de": "Station war gestört",
+        "en": "Station was faulty",
+        "es": "Estación con falla"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_6",
+      "x": 600,
+      "y": 293,
+      "w": 294,
+      "h": 88,
+      "text": {
+        "de": "Station war nicht erreichbar",
+        "en": "Station was not reachable",
+        "es": "La estación no estaba disponible"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Text_Vorw_FederWZ_7",
+      "x": 24,
+      "y": 80,
+      "w": 304,
+      "h": 32,
+      "text": {
+        "de": "Anzahl projektierter Stationen",
+        "en": "Number of configured stations",
+        "es": "Número de estaciones proyectadas"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA",
+      "x": 24,
+      "y": 120,
+      "w": 304,
+      "h": 32,
+      "text": {
+        "de": "Anzahl erreichbarer Stationen",
+        "en": "Number of accessible stations",
+        "es": "Número de estaciones disponibles"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_1",
+      "x": 496,
+      "y": 80,
+      "w": 304,
+      "h": 32,
+      "text": {
+        "de": "Anzahl Stationen mit Störungen",
+        "en": "Number of stations with faults",
+        "es": "Número de estaciones con averías"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Text_Vorw_ST_BA_7",
+      "x": 496,
+      "y": 120,
+      "w": 304,
+      "h": 32,
+      "text": {
+        "de": "Anzahl nicht erreichbarer Stationen",
+        "en": "Number of inaccessible stations",
+        "es": "Número de estaciones no disponibles"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "IOField",
+      "name": "A_ST_Geschw_5",
+      "x": 336,
+      "y": 80,
+      "w": 96,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.SysDiag.pn.configuredCount"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "IOField",
+      "name": "A_ST_Geschw_1",
+      "x": 336,
+      "y": 120,
+      "w": 96,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.SysDiag.pn.reachableCount"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "IOField",
+      "name": "A_ST_Geschw_2",
+      "x": 808,
+      "y": 80,
+      "w": 96,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.SysDiag.pn.errorCount"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_20",
+      "kind": "IOField",
+      "name": "A_ST_Geschw_3",
+      "x": 808,
+      "y": 120,
+      "w": 96,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 4,
+        "pattern": "9999"
+      },
+      "tags": {
+        "ProcessValue": "Gen.SysDiag.pn.missingCount"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_1",
+      "x": 0,
+      "y": 0,
+      "w": 956,
+      "h": 544,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    }
+  ]
+}

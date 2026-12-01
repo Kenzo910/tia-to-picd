@@ -1,0 +1,3192 @@
+{
+  "source": "2200 IBF 3 Operate Cams.xml",
+  "screen": {
+    "name": "2200 IBF 3 Operate Cams",
+    "type": "Screen",
+    "number": 2200,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 5
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 28
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 27
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 26
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 13
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_1",
+      "x": 864,
+      "y": 104,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.R_1"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_2",
+      "x": 864,
+      "y": 144,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.R_2"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_3",
+      "x": 864,
+      "y": 184,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.R_3"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_4",
+      "x": 864,
+      "y": 224,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.R_4"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_5",
+      "x": 864,
+      "y": 264,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.R_5"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_6",
+      "x": 72,
+      "y": 104,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.L_1"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_7",
+      "x": 72,
+      "y": 144,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.L_2"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_8",
+      "x": 72,
+      "y": 184,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.L_3"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_9",
+      "x": 72,
+      "y": 224,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.L_4"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_10",
+      "x": 72,
+      "y": 264,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.L_5"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_11",
+      "x": 864,
+      "y": 304,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.R_6"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_12",
+      "x": 72,
+      "y": 304,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.L_6"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_13",
+      "x": 864,
+      "y": 344,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.R_7"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_14",
+      "x": 864,
+      "y": 384,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.R_8"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_15",
+      "x": 864,
+      "y": 424,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.R_9"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_16",
+      "x": 72,
+      "y": 344,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.L_7"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_17",
+      "x": 72,
+      "y": 384,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.L_8"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_18",
+      "x": 72,
+      "y": 424,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.L_9"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_19",
+      "x": 864,
+      "y": 464,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.R_10"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_20",
+      "x": 72,
+      "y": 464,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.L_10"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_21",
+      "x": 864,
+      "y": 504,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.R_11"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_22",
+      "x": 72,
+      "y": 504,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.L_11"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_23",
+      "x": 864,
+      "y": 544,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.R_12"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "LM_32x32_24",
+      "x": 72,
+      "y": 544,
+      "w": 32,
+      "h": 32,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Leuchtmelder@$@LM_32x32 V 0.0.3",
+        "interface": {
+          "LM": "hmi.Operate.IBF.L_12"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_8",
+      "x": 72,
+      "y": 64,
+      "w": 824,
+      "h": 32,
+      "text": {
+        "de": "Funktionsauswahl",
+        "en": "Function selection",
+        "es": "Selección de función"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_9",
+      "x": 72,
+      "y": 664,
+      "w": 824,
+      "h": 32,
+      "text": {
+        "de": "Ausgewählte Funktion",
+        "en": "Selected function",
+        "es": "Función seleccionada"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "MultiMinus_1",
+      "x": 328,
+      "y": 752,
+      "w": 90,
+      "h": 93,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons HW@$@MultiMinus V 0.0.2",
+        "interface": {
+          "Interface": "hmi.Operate.IBF.M_Minus"
+        }
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "MultiPlus_1",
+      "x": 552,
+      "y": 752,
+      "w": 90,
+      "h": 93,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons HW@$@MultiPlus V 0.0.2",
+        "interface": {
+          "Interface": "hmi.Operate.IBF.M_Plus"
+        }
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_1",
+      "x": 116,
+      "y": 104,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_L_1"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "110"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_2",
+      "x": 492,
+      "y": 104,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_R_1"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "210"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_3",
+      "x": 116,
+      "y": 144,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_L_2"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "120"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_4",
+      "x": 492,
+      "y": 144,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_R_2"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "220"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_5",
+      "x": 116,
+      "y": 184,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_L_3"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "130"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_6",
+      "x": 492,
+      "y": 184,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_R_3"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "230"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_7",
+      "x": 116,
+      "y": 224,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_L_4"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "140"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_8",
+      "x": 492,
+      "y": 224,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_R_4"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "240"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_9",
+      "x": 116,
+      "y": 264,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_L_5"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "150"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_10",
+      "x": 492,
+      "y": 264,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_R_5"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "250"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_13",
+      "x": 116,
+      "y": 304,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_L_6"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "150"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_14",
+      "x": 492,
+      "y": 304,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_R_6"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "250"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_15",
+      "x": 116,
+      "y": 344,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_L_7"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "130"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_16",
+      "x": 492,
+      "y": 344,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_R_7"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "230"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_17",
+      "x": 116,
+      "y": 384,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_L_8"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "140"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_18",
+      "x": 492,
+      "y": 384,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_R_8"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "240"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_19",
+      "x": 116,
+      "y": 424,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_L_9"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "150"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_20",
+      "x": 492,
+      "y": 424,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_R_9"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "250"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_21",
+      "x": 116,
+      "y": 464,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_L_10"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "150"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_22",
+      "x": 492,
+      "y": 464,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_R_10"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "250"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_23",
+      "x": 116,
+      "y": 504,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_L_11"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "150"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_24",
+      "x": 492,
+      "y": 504,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_R_11"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "250"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_25",
+      "x": 116,
+      "y": 544,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_L_12"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "150"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_26",
+      "x": 492,
+      "y": 544,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "IBF_3_Text_R_12"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "250"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_11",
+      "x": 116,
+      "y": 704,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "HMI_IBF_Minus"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "150"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "IOField",
+      "name": "EA-Feld_1040_12",
+      "x": 492,
+      "y": 704,
+      "w": 360,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 80,
+        "pattern": "????????????????????????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "HMI_IBF_Plus"
+      },
+      "events": [
+        {
+          "on": "Activate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "250"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Deactivate",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "Focus_Feld",
+                "Value": "0"
+              }
+            }
+          ]
+        },
+        {
+          "on": "OnFinishInput",
+          "calls": [
+            {
+              "fn": "SetBit",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "HMI_Anz_Texte"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_2",
+      "x": 1168,
+      "y": 162,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "Personenschutz",
+        "en": "Personal protection",
+        "es": "Seguridad personal"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "SPlc.Gen.enPersSafGen",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "allgemeiner",
+          "Text_Zeile_2": "Personenschutz",
+          "WithLink": "HMI_True",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "2100"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 72,
+      "y": 104,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_2",
+      "x": 72,
+      "y": 144,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_3",
+      "x": 72,
+      "y": 184,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_4",
+      "x": 72,
+      "y": 224,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_5",
+      "x": 72,
+      "y": 264,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_6",
+      "x": 864,
+      "y": 104,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_7",
+      "x": 864,
+      "y": 144,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_8",
+      "x": 864,
+      "y": 184,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_9",
+      "x": 864,
+      "y": 224,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_10",
+      "x": 864,
+      "y": 264,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_11",
+      "x": 72,
+      "y": 304,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_12",
+      "x": 864,
+      "y": 304,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_14",
+      "x": 72,
+      "y": 344,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_15",
+      "x": 72,
+      "y": 384,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_16",
+      "x": 72,
+      "y": 424,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_17",
+      "x": 864,
+      "y": 344,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_18",
+      "x": 864,
+      "y": 384,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_19",
+      "x": 864,
+      "y": 424,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_20",
+      "x": 72,
+      "y": 464,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_21",
+      "x": 864,
+      "y": 464,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_22",
+      "x": 72,
+      "y": 504,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_23",
+      "x": 864,
+      "y": 504,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_24",
+      "x": 72,
+      "y": 544,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "Rectangle",
+      "name": "Rechteck_25",
+      "x": 864,
+      "y": 544,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_5",
+      "x": 1168,
+      "y": 98,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "Ein",
+        "en": "Switch on",
+        "es": "conectada"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Gen.En.CtrlPowerOn",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Steuerspannung",
+          "Text_Zeile_2": "Ein",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_28",
+      "x": 1168,
+      "y": 226,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "geschlossen",
+        "en": "closed",
+        "es": "cerrado trasero"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "SPlc.Prot.safAreaRearOk",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Schutzbereich",
+          "Text_Zeile_2": "geschlossen",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "2100"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_13",
+      "x": 72,
+      "y": 104,
+      "w": 824,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "IBF_TouchPadSelect",
+                "Value": "1"
+              }
+            },
+            {
+              "fn": "vbs_IBF_TexteMF",
+              "type": "VBScript",
+              "params": {
+                "IBF_Nummer": "IBF_Number",
+                "IBF_Touchpadselect": "IBF_TouchPadSelect"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_14",
+      "x": 72,
+      "y": 144,
+      "w": 824,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "IBF_TouchPadSelect",
+                "Value": "2"
+              }
+            },
+            {
+              "fn": "vbs_IBF_TexteMF",
+              "type": "VBScript",
+              "params": {
+                "IBF_Nummer": "IBF_Number",
+                "IBF_Touchpadselect": "IBF_TouchPadSelect"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_15",
+      "x": 72,
+      "y": 184,
+      "w": 824,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "IBF_TouchPadSelect",
+                "Value": "3"
+              }
+            },
+            {
+              "fn": "vbs_IBF_TexteMF",
+              "type": "VBScript",
+              "params": {
+                "IBF_Nummer": "IBF_Number",
+                "IBF_Touchpadselect": "IBF_TouchPadSelect"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_16",
+      "x": 72,
+      "y": 224,
+      "w": 824,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "IBF_TouchPadSelect",
+                "Value": "4"
+              }
+            },
+            {
+              "fn": "vbs_IBF_TexteMF",
+              "type": "VBScript",
+              "params": {
+                "IBF_Nummer": "IBF_Number",
+                "IBF_Touchpadselect": "IBF_TouchPadSelect"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_17",
+      "x": 72,
+      "y": 264,
+      "w": 824,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "IBF_TouchPadSelect",
+                "Value": "5"
+              }
+            },
+            {
+              "fn": "vbs_IBF_TexteMF",
+              "type": "VBScript",
+              "params": {
+                "IBF_Nummer": "IBF_Number",
+                "IBF_Touchpadselect": "IBF_TouchPadSelect"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_18",
+      "x": 72,
+      "y": 304,
+      "w": 824,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "IBF_TouchPadSelect",
+                "Value": "6"
+              }
+            },
+            {
+              "fn": "vbs_IBF_TexteMF",
+              "type": "VBScript",
+              "params": {
+                "IBF_Nummer": "IBF_Number",
+                "IBF_Touchpadselect": "IBF_TouchPadSelect"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_19",
+      "x": 72,
+      "y": 344,
+      "w": 824,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "IBF_TouchPadSelect",
+                "Value": "7"
+              }
+            },
+            {
+              "fn": "vbs_IBF_TexteMF",
+              "type": "VBScript",
+              "params": {
+                "IBF_Nummer": "IBF_Number",
+                "IBF_Touchpadselect": "IBF_TouchPadSelect"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_20",
+      "x": 72,
+      "y": 384,
+      "w": 824,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "IBF_TouchPadSelect",
+                "Value": "8"
+              }
+            },
+            {
+              "fn": "vbs_IBF_TexteMF",
+              "type": "VBScript",
+              "params": {
+                "IBF_Nummer": "IBF_Number",
+                "IBF_Touchpadselect": "IBF_TouchPadSelect"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_21",
+      "x": 72,
+      "y": 424,
+      "w": 824,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "IBF_TouchPadSelect",
+                "Value": "9"
+              }
+            },
+            {
+              "fn": "vbs_IBF_TexteMF",
+              "type": "VBScript",
+              "params": {
+                "IBF_Nummer": "IBF_Number",
+                "IBF_Touchpadselect": "IBF_TouchPadSelect"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_22",
+      "x": 72,
+      "y": 464,
+      "w": 824,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "IBF_TouchPadSelect",
+                "Value": "10"
+              }
+            },
+            {
+              "fn": "vbs_IBF_TexteMF",
+              "type": "VBScript",
+              "params": {
+                "IBF_Nummer": "IBF_Number",
+                "IBF_Touchpadselect": "IBF_TouchPadSelect"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_23",
+      "x": 72,
+      "y": 504,
+      "w": 824,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "IBF_TouchPadSelect",
+                "Value": "11"
+              }
+            },
+            {
+              "fn": "vbs_IBF_TexteMF",
+              "type": "VBScript",
+              "params": {
+                "IBF_Nummer": "IBF_Number",
+                "IBF_Touchpadselect": "IBF_TouchPadSelect"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_24",
+      "x": 72,
+      "y": 544,
+      "w": 824,
+      "h": 32,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "IBF_TouchPadSelect",
+                "Value": "12"
+              }
+            },
+            {
+              "fn": "vbs_IBF_TexteMF",
+              "type": "VBScript",
+              "params": {
+                "IBF_Nummer": "IBF_Number",
+                "IBF_Touchpadselect": "IBF_TouchPadSelect"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_1",
+      "x": 72,
+      "y": 704,
+      "w": 824,
+      "h": 144,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "IBF_TouchPadSelect",
+                "Value": "0"
+              }
+            },
+            {
+              "fn": "vbs_IBF_TexteMF",
+              "type": "VBScript",
+              "params": {
+                "IBF_Nummer": "IBF_Number",
+                "IBF_Touchpadselect": "IBF_TouchPadSelect"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1097 @@
+{
+  "source": "2429 Synoptik Aux Axes.xml",
+  "screen": {
+    "name": "2429 Synoptik Aux Axes",
+    "type": "Screen",
+    "number": 2429,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 5
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 5
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 10
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 22
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_20",
+      "x": 777,
+      "y": 97,
+      "w": 752,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_24",
+      "x": 777,
+      "y": 369,
+      "w": 752,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_3",
+      "x": 777,
+      "y": 201,
+      "w": 271,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_5",
+      "x": 777,
+      "y": 313,
+      "w": 753,
+      "h": 0
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Line",
+      "name": "Linie_9",
+      "x": 777,
+      "y": 521,
+      "w": 752,
+      "h": 0
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_21",
+      "x": 191,
+      "y": 79,
+      "w": 0,
+      "h": 734
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_1",
+      "x": 775,
+      "y": 79,
+      "w": 0,
+      "h": 734
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_2",
+      "x": 1047,
+      "y": 98,
+      "w": 0,
+      "h": 103
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_4",
+      "x": 1047,
+      "y": 202,
+      "w": 0,
+      "h": 103
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_6",
+      "x": 1047,
+      "y": 201,
+      "w": 0,
+      "h": 112
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_120",
+      "x": 1313,
+      "y": 98,
+      "w": 0,
+      "h": 215
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_7",
+      "x": 1529,
+      "y": 98,
+      "w": 0,
+      "h": 215
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_8",
+      "x": 1047,
+      "y": 369,
+      "w": 0,
+      "h": 152
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_10",
+      "x": 1313,
+      "y": 370,
+      "w": 0,
+      "h": 152
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "Line",
+      "name": "Linie_11",
+      "x": 1529,
+      "y": 370,
+      "w": 0,
+      "h": 152
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_Endpunkt_4",
+      "x": 160,
+      "y": 792,
+      "w": 293,
+      "h": 39,
+      "text": {
+        "de": "Betriebsbereit",
+        "en": "Ready for operation",
+        "es": "Listo para operacion"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig_Endpunkt V 0.0.7",
+        "interface": {
+          "Zustand_NIO_IO": "DieFct.readyForOp",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "WKZ-Funktion",
+          "Text_Zeile_2": "Betriebsbereit",
+          "WithLink": "HMI_True",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": [
+            {
+              "fn": "ActivatePreviousScreen",
+              "type": "SystemFunction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_23",
+      "x": 160,
+      "y": 56,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "WKZ-Funktion",
+        "en": "Die function",
+        "es": "Leva de autom."
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "DieFct.noError",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "kein Fehler",
+          "Text_Zeile_2": "WKZ-Funktion",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_1",
+      "x": 160,
+      "y": 104,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "WKZ-Code ok",
+        "en": "Die code ok",
+        "es": "in Ordnung"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "DieFct.Syn.DieCodeOk",
+          "2_Zeilen": "HMI_False",
+          "Text_Zeile_1": "WKZ-Code ok",
+          "Text_Zeile_2": "in Ordnung",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_2",
+      "x": 160,
+      "y": 152,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "Multikupplung angedockt",
+        "en": "Multi coupling docked",
+        "es": "in Ordnung"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "DieFct.Syn.MultiCoupl.IsDocked",
+          "2_Zeilen": "HMI_False",
+          "Text_Zeile_1": "Multikupplung angedockt",
+          "Text_Zeile_2": "in Ordnung",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_Endpunkt_1",
+      "x": 744,
+      "y": 792,
+      "w": 294,
+      "h": 39,
+      "text": {
+        "de": "Betriebsbereit",
+        "en": "Ready for operation",
+        "es": "Listo para operacion"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig_Endpunkt V 0.0.7",
+        "interface": {
+          "Zustand_NIO_IO": "ScrapFlaps.readyForOp",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Schrottklappen",
+          "Text_Zeile_2": "Betriebsbereit",
+          "WithLink": "HMI_True",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": [
+            {
+              "fn": "ActivatePreviousScreen",
+              "type": "SystemFunction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_3",
+      "x": 744,
+      "y": 104,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "vorgewählt",
+        "en": "selected",
+        "es": "Seleccionada"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "ScrapFlaps.DD.selFront",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Schrottklappe vorne",
+          "Text_Zeile_2": "vorgewählt",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_4",
+      "x": 744,
+      "y": 376,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "vorgewählt",
+        "en": "selected",
+        "es": "Seleccionada"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "ScrapFlaps.DD.selMiddle",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Kanalabdeckung mitte",
+          "Text_Zeile_2": "vorgewählt",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_5",
+      "x": 744,
+      "y": 152,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "geöffnet",
+        "en": "opened",
+        "es": "abierto"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "ScrapFlaps.Cams.Front.IsOpened",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Schrottklappe vorne",
+          "Text_Zeile_2": "geöffnet",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_6",
+      "x": 1016,
+      "y": 104,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "nicht vorgewählt",
+        "en": "not selected",
+        "es": "no seleccionada"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "ScrapFlaps.DD.selFront",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Schrottklappe vorne",
+          "Text_Zeile_2": "nicht vorgewählt",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_True"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_7",
+      "x": 1016,
+      "y": 152,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "geschlossen",
+        "en": "closed",
+        "es": "cerrado"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "ScrapFlaps.Cams.Front.IsClosed",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Schrottklappe vorne",
+          "Text_Zeile_2": "geschlossen",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_8",
+      "x": 744,
+      "y": 424,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "geöffnet",
+        "en": "opened",
+        "es": "abierto"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "ScrapFlaps.Cams.MidCover.IsOpened",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Kanalabdeckung mitte",
+          "Text_Zeile_2": "geöffnet",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_9",
+      "x": 1016,
+      "y": 376,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "nicht vorgewählt",
+        "en": "not selected",
+        "es": "no seleccionada"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "ScrapFlaps.DD.selMiddle",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Kanalabdeckung mitte",
+          "Text_Zeile_2": "nicht vorgewählt",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_True"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_10",
+      "x": 1016,
+      "y": 424,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "geschlossen",
+        "en": "closed",
+        "es": "cerrado"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "ScrapFlaps.Cams.MidCover.IsClosed",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Kanalabdeckung mitte",
+          "Text_Zeile_2": "geschlossen",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_11",
+      "x": 744,
+      "y": 216,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "vorgewählt",
+        "en": "selected",
+        "es": "Seleccionada"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "ScrapFlaps.DD.selRear",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Schrottklappe hinten",
+          "Text_Zeile_2": "vorgewählt",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_12",
+      "x": 744,
+      "y": 264,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "geöffnet",
+        "en": "opened",
+        "es": "abierto"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "ScrapFlaps.Cams.Rear.IsOpened",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Schrottklappe hinten",
+          "Text_Zeile_2": "geöffnet",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_13",
+      "x": 1016,
+      "y": 216,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "nicht vorgewählt",
+        "en": "not selected",
+        "es": "no seleccionada"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "ScrapFlaps.DD.selRear",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Schrottklappe hinten",
+          "Text_Zeile_2": "nicht vorgewählt",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_True"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_14",
+      "x": 1016,
+      "y": 264,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "geschlossen",
+        "en": "closed",
+        "es": "cerrado"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "ScrapFlaps.Cams.Rear.IsClosed",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Schrottklappe hinten",
+          "Text_Zeile_2": "geschlossen",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_22",
+      "x": 1280,
+      "y": 152,
+      "w": 374,
+      "h": 39,
+      "text": {
+        "de": "läuft",
+        "en": "running",
+        "es": "encendido"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Gen.CycleRunning",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Zyklus",
+          "Text_Zeile_2": "läuft",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_15",
+      "x": 1496,
+      "y": 200,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "Automatik",
+        "en": "not Auto",
+        "es": "Automatico"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "SPlc.Om.AutoCont",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Nicht Betriebsart",
+          "Text_Zeile_2": "Automatik",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_True"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": [
+            {
+              "fn": "SetTag",
+              "type": "SystemFunction",
+              "params": {
+                "Tag": "PicNumber",
+                "Value": "2400"
+              }
+            },
+            {
+              "fn": "vbs_Menue",
+              "type": "VBScript",
+              "params": {
+                "Bild": "PicNumber"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_16",
+      "x": 1280,
+      "y": 424,
+      "w": 374,
+      "h": 39,
+      "text": {
+        "de": "läuft",
+        "en": "running",
+        "es": "encendido"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Gen.CycleRunning",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Zyklus",
+          "Text_Zeile_2": "läuft",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_24",
+      "x": 1496,
+      "y": 472,
+      "w": 374,
+      "h": 39,
+      "text": {
+        "de": "Tippen",
+        "en": "Inching",
+        "es": "Pulsar"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "Gen.OpMode.Inching",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Betriebart",
+          "Text_Zeile_2": "Tippen",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "FaceplateInstance",
+      "name": "Glob_Sinoptik_2_Zeilig_17",
+      "x": 160,
+      "y": 200,
+      "w": 354,
+      "h": 39,
+      "text": {
+        "de": "läuft",
+        "en": "running",
+        "es": "encendido"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bildobjekte@$@Synoptik@$@Glob_Sinoptik_2_Zeilig V 0.0.12",
+        "interface": {
+          "Zustand_NIO_IO": "DieFct.Syn.MultiCoupl.IsDocked",
+          "2_Zeilen": "HMI_True",
+          "Text_Zeile_1": "Schrottförderband",
+          "Text_Zeile_2": "läuft",
+          "WithLink": "HMI_False",
+          "Invertiert": "HMI_False"
+        }
+      },
+      "events": [
+        {
+          "on": "KlickenLink",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    }
+  ]
+}

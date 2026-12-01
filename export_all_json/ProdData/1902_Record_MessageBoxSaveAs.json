@@ -1,0 +1,289 @@
+{
+  "source": "1902_Record_MessageBoxSaveAs.xml",
+  "screen": {
+    "name": "1902_Record_MessageBoxSaveAs",
+    "type": "ScreenPopup",
+    "number": null,
+    "width": 650,
+    "height": 270,
+    "activeLayer": 0
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 10
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 1
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 0,
+      "y": 0,
+      "w": 650,
+      "h": 270
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_10",
+      "x": 0,
+      "y": 0,
+      "w": 650,
+      "h": 25,
+      "text": {
+        "de": "Datensatz Speichern",
+        "en": "Save data set",
+        "es": "Guardar registro de datos"
+      },
+      "font": {
+        "size": 18,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMIButtom3DMitText_1",
+      "x": 163,
+      "y": 225,
+      "w": 122,
+      "h": 35,
+      "text": {
+        "de": "Abbrechen",
+        "en": "Cancel",
+        "es": "Cancelar"
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@HMIButtom3DMitText V 0.0.4",
+        "interface": {
+          "TextNichtGedrückt": "Abbrechen",
+          "TextGedrückt": "Abbrechen"
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMIButtom3DMitText_2",
+      "x": 15,
+      "y": 225,
+      "w": 122,
+      "h": 35,
+      "text": {
+        "de": "O.K.",
+        "en": "OK",
+        "es": "O.K."
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@HMIButtom3DMitText V 0.0.4",
+        "interface": {
+          "TextNichtGedrückt": "O.K.",
+          "TextGedrückt": "O.K."
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "1"
+              }
+            },
+            {
+              "fn": "vbs_Pd_FctStoreAs",
+              "type": "VBScript"
+            }
+          ]
+        },
+        {
+          "on": "Loslassen",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_2",
+      "x": 10,
+      "y": 148,
+      "w": 220,
+      "h": 30,
+      "text": {
+        "de": "Kommentar:",
+        "en": "Comment:",
+        "es": "Comentario:"
+      },
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_3",
+      "x": 10,
+      "y": 78,
+      "w": 220,
+      "h": 30,
+      "text": {
+        "de": "Name:",
+        "en": "Name:",
+        "es": "Nombre:"
+      },
+      "font": {
+        "size": 16,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_1",
+      "x": 10,
+      "y": 178,
+      "w": 639,
+      "h": 40,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 60,
+        "pattern": "????????????????????????????????????????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Pd_NewDescription"
+      },
+      "font": {
+        "size": 22,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "IOField",
+      "name": "EA-Feld_2",
+      "x": 10,
+      "y": 108,
+      "w": 300,
+      "h": 40,
+      "mode": "InOutput",
+      "format": {
+        "fieldLength": 25,
+        "pattern": "?????????????????????????"
+      },
+      "tags": {
+        "ProcessValue": "Pd_NewName"
+      },
+      "font": {
+        "size": 22,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 8,
+      "y": 32,
+      "w": 404,
+      "h": 40,
+      "text": {
+        "de": "Unter welcher Nummer wollen Sie den Datensatz mit der ID xxx speichern?",
+        "en": "Under which number do you want to save the record ID xxx?",
+        "es": "¿A qué número quiere llamar? guardar el registro de datos con el ID xxx?"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "TextField",
+      "name": "Textfeld_4",
+      "x": 444,
+      "y": 34,
+      "w": 44,
+      "h": 30,
+      "text": {
+        "de": "ID:",
+        "en": "ID:",
+        "es": "ID:"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "IOField",
+      "name": "EA-Feld_3",
+      "x": 472,
+      "y": 32,
+      "w": 64,
+      "h": 32,
+      "mode": "Output",
+      "format": {
+        "fieldLength": 5,
+        "pattern": "99999"
+      },
+      "tags": {
+        "ProcessValue": "Pd_IdSelectList"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    }
+  ]
+}

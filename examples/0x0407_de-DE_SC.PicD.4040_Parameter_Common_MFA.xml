@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schuler.Core.TextService cultureLCID="0x0407" cultureName="de-DE">
+  <Category name="SC.PicD.4040_Parameter_Common_MFA">
+    <Text key="Title" value="Parameterverwaltung" />
+    <Text key="SecManometer" value="Manometeranzeige" />
+    <Text key="SecForceDisp" value="Grenzen Kraftanz." />
+    <Text key="SecOilTemp" value="Grenzen Öltemp., -stand" />
+    <Text key="SecForceInput" value="Grenzen Krafteing." />
+    <Text key="SecCounters" value="Klartextbezeichnung Stückzähler:" />
+    <Text key="RowMax" value="Anzeigewert Max:" />
+    <Text key="RowMin" value="Anzeigewert Min:" />
+    <Text key="RowMaximal" value="Maximal:" />
+    <Text key="UnitBar" value="bar" />
+    <Text key="UnitKN" value="kN" />
+    <Text key="UnitC" value="°C" />
+    <Text key="ChSteuerdruck" value="Steuer-druck" />
+    <Text key="ChPumpendruck" value="Pumpen-druck" />
+    <Text key="ChSlOil" value="Stößeldr.Öl" />
+    <Text key="ChSlGas" value="Stößeldr.Gas" />
+    <Text key="ChTkSpeicher" value="TischkissenSpeicher" />
+    <Text key="ChTkHebezyl" value="TischkissenHebezyl." />
+    <Text key="ChTkPlunger" value="TischkissenPlunger" />
+    <Text key="ChStKiss" value="St.-Kiss." />
+    <Text key="ChStoessel" value="Stößel" />
+    <Text key="ChStoesselZyl" value="Stößel Zyl." />
+    <Text key="ChTkGesamt" value="Tisch-kissengesamt" />
+    <Text key="ChZkZyl" value="ZK Zyl." />
+    <Text key="ChStoesselKissen" value="Stößel-kissen" />
+    <Text key="ChOilTemp" value="Öltemperatur" />
+    <Text key="ChZylInnen" value="Zyl. Innen" />
+    <Text key="ChZylAussen" value="Zyl. Außen" />
+    <Text key="Counter1" value="Stückzähler 1:" />
+    <Text key="Counter2" value="Stückzähler 2:" />
+    <Text key="Counter3" value="Stückzähler 3:" />
+    <Text key="MfaLoad" value="Laden" />
+    <Text key="MfaSave" value="Speichern" />
+    <Text key="MfaMDBase" value="MD Grundbild" />
+  </Category>
+</Schuler.Core.TextService>

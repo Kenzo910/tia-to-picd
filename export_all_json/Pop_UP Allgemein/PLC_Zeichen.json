@@ -1,0 +1,248 @@
+{
+  "source": "PLC_Zeichen.xml",
+  "screen": {
+    "name": "PLC_Zeichen",
+    "type": "ScreenPopup",
+    "number": null,
+    "width": 541,
+    "height": 258,
+    "activeLayer": 1
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 2
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 3
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 3
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 2
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 0,
+      "y": 0,
+      "w": 541,
+      "h": 258
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "FaceplateInstance",
+      "name": "HMIButtom3DMitText_2",
+      "x": 193,
+      "y": 163,
+      "w": 122,
+      "h": 35,
+      "text": {
+        "de": "O.K.",
+        "en": "OK",
+        "es": "O.K."
+      },
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@Buttons@$@HMIButtom3DMitText V 0.0.3",
+        "interface": {
+          "TextNichtGedrückt": "O.K.",
+          "TextGedrückt": "O.K."
+        }
+      },
+      "events": [
+        {
+          "on": "Drücken",
+          "calls": []
+        },
+        {
+          "on": "Loslassen",
+          "calls": []
+        },
+        {
+          "on": "Klicken",
+          "calls": []
+        }
+      ]
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 0,
+      "y": 0,
+      "w": 541,
+      "h": 30,
+      "text": {
+        "de": "Ungültige Eingabe",
+        "en": "Invalid input",
+        "es": "Entrada no válida"
+      },
+      "font": {
+        "size": 16,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_2",
+      "x": 41,
+      "y": 83,
+      "w": 496,
+      "h": 32,
+      "text": {
+        "de": "Eingabe von ungültigen Zeichen",
+        "en": "Input of inv. char.",
+        "es": "Introducción de caracteres incorrectos"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_1",
+      "kind": "TextField",
+      "name": "Textfeld_3",
+      "x": 41,
+      "y": 115,
+      "w": 496,
+      "h": 32,
+      "text": {
+        "de": "Erlaubte Zeichen 0-9, a-Z, \"_\", \"-\" und Leerzeichen",
+        "en": "Allowed char. 0-9, a-Z, \"_\", \"-\" and spaces",
+        "es": "Caracteres permitidos 0-9, a-Z, \"_\", \"-\" y espacios"
+      },
+      "font": {
+        "size": 19,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_0",
+      "x": 398,
+      "y": 7,
+      "w": 105,
+      "h": 16
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_1",
+      "x": 511,
+      "y": 2,
+      "w": 25,
+      "h": 25
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_2",
+      "x": 8,
+      "y": 96,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_1",
+      "x": 349,
+      "y": 0,
+      "w": 192,
+      "h": 30,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "2"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_30",
+      "kind": "Button",
+      "name": "Schaltfläche_2",
+      "x": 8,
+      "y": 0,
+      "w": 532,
+      "h": 248,
+      "mode": "Invisible",
+      "text": {
+        "textoff_de": "Text",
+        "textoff_en": "Text",
+        "textoff_es": "Text",
+        "texton_de": "Text",
+        "texton_en": "Text",
+        "texton_es": "Text"
+      },
+      "events": [
+        {
+          "on": "Click",
+          "calls": [
+            {
+              "fn": "ShowPopupScreen",
+              "type": "SystemFunction",
+              "params": {
+                "X coordinate": "0",
+                "Y coordinate": "0",
+                "Display mode": "0",
+                "Animation": "-1",
+                "Animation speed": "2"
+              }
+            }
+          ]
+        }
+      ],
+      "font": {
+        "size": 17,
+        "style": "Bold"
+      }
+    }
+  ]
+}

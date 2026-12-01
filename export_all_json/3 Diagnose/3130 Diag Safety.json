@@ -1,0 +1,1086 @@
+{
+  "source": "3130 Diag Safety.xml",
+  "screen": {
+    "name": "3130 Diag Safety",
+    "type": "Screen",
+    "number": 3130,
+    "width": 1920,
+    "height": 920,
+    "activeLayer": 5
+  },
+  "layers": [
+    {
+      "name": "Layer_0",
+      "index": 0,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 11
+    },
+    {
+      "name": "Layer_1",
+      "index": 1,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_2",
+      "index": 2,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_3",
+      "index": 3,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_4",
+      "index": 4,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 14
+    },
+    {
+      "name": "Layer_5",
+      "index": 5,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 45
+    },
+    {
+      "name": "Layer_6",
+      "index": 6,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_7",
+      "index": 7,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_8",
+      "index": 8,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_9",
+      "index": 9,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_10",
+      "index": 10,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_11",
+      "index": 11,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_12",
+      "index": 12,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_13",
+      "index": 13,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_14",
+      "index": 14,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_15",
+      "index": 15,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_16",
+      "index": 16,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_17",
+      "index": 17,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_18",
+      "index": 18,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_19",
+      "index": 19,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_20",
+      "index": 20,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_21",
+      "index": 21,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_22",
+      "index": 22,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_23",
+      "index": 23,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_24",
+      "index": 24,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_25",
+      "index": 25,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_26",
+      "index": 26,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_27",
+      "index": 27,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_28",
+      "index": 28,
+      "visible": true,
+      "visibleES": true,
+      "itemCount": 0
+    },
+    {
+      "name": "FadeOut",
+      "index": 29,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 1
+    },
+    {
+      "name": "Layer_30",
+      "index": 30,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    },
+    {
+      "name": "Layer_31",
+      "index": 31,
+      "visible": true,
+      "visibleES": false,
+      "itemCount": 0
+    }
+  ],
+  "items": [
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_78",
+      "x": 1432,
+      "y": 128,
+      "w": 336,
+      "h": 463
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige",
+      "x": 1448,
+      "y": 190,
+      "w": 19,
+      "h": 19
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_79",
+      "x": 1448,
+      "y": 536,
+      "w": 60,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_80",
+      "x": 1448,
+      "y": 509,
+      "w": 60,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_22",
+      "x": 1448,
+      "y": 220,
+      "w": 19,
+      "h": 19
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_81",
+      "x": 1448,
+      "y": 564,
+      "w": 60,
+      "h": 10
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "Rectangle",
+      "name": "Rechteck_82",
+      "x": 1434,
+      "y": 130,
+      "w": 332,
+      "h": 24
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_1",
+      "x": 1440,
+      "y": 312,
+      "w": 60,
+      "h": 23
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_2",
+      "x": 1440,
+      "y": 344,
+      "w": 60,
+      "h": 23
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_3",
+      "x": 1440,
+      "y": 432,
+      "w": 60,
+      "h": 23
+    },
+    {
+      "layer": "Layer_0",
+      "kind": "GraphicView",
+      "name": "Grafikanzeige_4",
+      "x": 1440,
+      "y": 400,
+      "w": 60,
+      "h": 23
+    },
+    {
+      "layer": "Layer_2",
+      "kind": "TextField",
+      "name": "Textfeld_7",
+      "x": 1436,
+      "y": 129,
+      "w": 57,
+      "h": 22,
+      "text": {
+        "de": "Legende",
+        "en": "Legend",
+        "es": "Leyenda"
+      },
+      "font": {
+        "size": 15,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_27",
+      "x": 1440,
+      "y": 160,
+      "w": 179,
+      "h": 27,
+      "text": {
+        "de": "Not Halt:",
+        "en": "Emergency stop",
+        "es": "Parada de emergencia"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_28",
+      "x": 1519,
+      "y": 185,
+      "w": 237,
+      "h": 26,
+      "text": {
+        "de": "Nicht betätigt",
+        "en": "All right",
+        "es": "No operado"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_30",
+      "x": 1440,
+      "y": 475,
+      "w": 242,
+      "h": 27,
+      "text": {
+        "de": "Schutzbereiche / Schutzgitter:",
+        "en": "Safety areas",
+        "es": "Dispositivos de protección"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_31",
+      "x": 1519,
+      "y": 500,
+      "w": 245,
+      "h": 30,
+      "text": {
+        "de": "In Ordnung / Geschlossen",
+        "en": "All right / closed",
+        "es": "OK / cerrado"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_32",
+      "x": 1519,
+      "y": 527,
+      "w": 236,
+      "h": 27,
+      "text": {
+        "de": "Nicht in Ordnung / Offen",
+        "en": "Not OK / open",
+        "es": "No está bien / abierto"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_33",
+      "x": 1519,
+      "y": 215,
+      "w": 235,
+      "h": 26,
+      "text": {
+        "de": "Betätigt",
+        "en": "Actuated",
+        "es": "Accionado"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_35",
+      "x": 1519,
+      "y": 555,
+      "w": 236,
+      "h": 31,
+      "text": {
+        "de": "Geschlossen  / nicht quittiert",
+        "en": "Closed / not acknowledged",
+        "es": "Cerrado / no reconocido"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_1",
+      "x": 1440,
+      "y": 256,
+      "w": 149,
+      "h": 27,
+      "text": {
+        "de": "Zweihandpulte:",
+        "en": "Emergency stop",
+        "es": "Panel a dos manos"
+      },
+      "font": {
+        "size": 19,
+        "style": "Bold"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_2",
+      "x": 1439,
+      "y": 281,
+      "w": 229,
+      "h": 26,
+      "text": {
+        "de": "In Ordnung:",
+        "en": "All right",
+        "es": "bien"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_3",
+      "x": 1519,
+      "y": 311,
+      "w": 235,
+      "h": 26,
+      "text": {
+        "de": "Gesteckt und vorgewählt",
+        "en": "Plugged and selected",
+        "es": "Enchufado y seleccionado"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_4",
+      "x": 1519,
+      "y": 343,
+      "w": 235,
+      "h": 26,
+      "text": {
+        "de": "Abgesteckt und abgewählt",
+        "en": "Plug off and deselected",
+        "es": "Deconectado y deseleccionado"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_5",
+      "x": 1439,
+      "y": 369,
+      "w": 229,
+      "h": 26,
+      "text": {
+        "de": "Nicht in Ordnung:",
+        "en": "All right",
+        "es": "No en orden:"
+      },
+      "font": {
+        "size": 15,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_6",
+      "x": 1519,
+      "y": 399,
+      "w": 235,
+      "h": 26,
+      "text": {
+        "de": "Gesteckt aber nicht vorgewählt",
+        "en": "Plugged in and not preselected",
+        "es": "Enchufado y no preseleccionado"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_4",
+      "kind": "TextField",
+      "name": "Textfeld_8",
+      "x": 1519,
+      "y": 431,
+      "w": 235,
+      "h": 26,
+      "text": {
+        "de": "Abgesteckt und vorgewählt",
+        "en": "Plug off and selected",
+        "es": "Desconectado y seleccionado"
+      },
+      "font": {
+        "size": 17,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Textfeld_11",
+      "x": 668,
+      "y": 591,
+      "w": 158,
+      "h": 32,
+      "text": {
+        "de": "Vorne",
+        "en": "Front",
+        "es": "Delante"
+      },
+      "font": {
+        "size": 23,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_8",
+      "x": 492,
+      "y": 316,
+      "w": 60,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "Zweihandpulte",
+      "tags": {
+        "ProcessValue": "hmi.State.TwoHandConsole.RearLeft"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_9",
+      "x": 492,
+      "y": 542,
+      "w": 60,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "Zweihandpulte",
+      "tags": {
+        "ProcessValue": "hmi.State.TwoHandConsole.FrontLeft"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_6",
+      "x": 960,
+      "y": 316,
+      "w": 60,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "Zweihandpulte",
+      "tags": {
+        "ProcessValue": "hmi.State.TwoHandConsole.RearRight"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_7",
+      "x": 961,
+      "y": 540,
+      "w": 60,
+      "h": 23,
+      "mode": "Output",
+      "pictureList": "Zweihandpulte",
+      "tags": {
+        "ProcessValue": "hmi.State.TwoHandConsole.FrontRight"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_6",
+      "x": 931,
+      "y": 569,
+      "w": 37,
+      "h": 67
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_7",
+      "x": 936,
+      "y": 572,
+      "w": 26,
+      "h": 16
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Circle",
+      "name": "Kreis_1",
+      "x": 548,
+      "y": 282,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_1",
+      "x": 555,
+      "y": 289,
+      "w": 19,
+      "h": 19,
+      "mode": "Output",
+      "pictureList": "NotAus_Bool",
+      "tags": {
+        "ProcessValue": "hmi.State.EmergStop.rearLeft"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Circle",
+      "name": "Kreis_2",
+      "x": 542,
+      "y": 569,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_2",
+      "x": 549,
+      "y": 576,
+      "w": 19,
+      "h": 19,
+      "mode": "Output",
+      "pictureList": "NotAus_Bool",
+      "tags": {
+        "ProcessValue": "hmi.State.EmergStop.frontLeft"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Circle",
+      "name": "Kreis_5",
+      "x": 936,
+      "y": 592,
+      "w": 4,
+      "h": 4
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Circle",
+      "name": "Kreis_6",
+      "x": 944,
+      "y": 592,
+      "w": 4,
+      "h": 4
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Circle",
+      "name": "Kreis_7",
+      "x": 952,
+      "y": 592,
+      "w": 4,
+      "h": 4
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Circle",
+      "name": "Kreis_8",
+      "x": 960,
+      "y": 592,
+      "w": 4,
+      "h": 4
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Circle",
+      "name": "Kreis_11",
+      "x": 936,
+      "y": 600,
+      "w": 4,
+      "h": 4
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Circle",
+      "name": "Kreis_12",
+      "x": 944,
+      "y": 600,
+      "w": 4,
+      "h": 4
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Circle",
+      "name": "Kreis_13",
+      "x": 952,
+      "y": 600,
+      "w": 4,
+      "h": 4
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Circle",
+      "name": "Kreis_14",
+      "x": 960,
+      "y": 600,
+      "w": 4,
+      "h": 4
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Circle",
+      "name": "Kreis_35",
+      "x": 934,
+      "y": 605,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Circle",
+      "name": "Kreis_3",
+      "x": 928,
+      "y": 282,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_5",
+      "x": 935,
+      "y": 289,
+      "w": 19,
+      "h": 19,
+      "mode": "Output",
+      "pictureList": "NotAus_Bool",
+      "tags": {
+        "ProcessValue": "hmi.State.EmergStop.rearRight"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "GraphicIOField",
+      "name": "Grafisches EA-Feld_3",
+      "x": 941,
+      "y": 611,
+      "w": 19,
+      "h": 19,
+      "mode": "Output",
+      "pictureList": "NotAus_Bool",
+      "tags": {
+        "ProcessValue": "hmi.State.EmergStop.mainPanel"
+      }
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Line",
+      "name": "Linie_1",
+      "x": 747,
+      "y": 633,
+      "w": 0,
+      "h": 70
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_5",
+      "x": 555,
+      "y": 315,
+      "w": 401,
+      "h": 250
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_1",
+      "x": 556,
+      "y": 516,
+      "w": 48,
+      "h": 48
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_2",
+      "x": 907,
+      "y": 516,
+      "w": 48,
+      "h": 48
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_3",
+      "x": 556,
+      "y": 316,
+      "w": 48,
+      "h": 48
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_4",
+      "x": 907,
+      "y": 316,
+      "w": 48,
+      "h": 48
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_8",
+      "x": 561,
+      "y": 369,
+      "w": 18,
+      "h": 144
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_9",
+      "x": 933,
+      "y": 369,
+      "w": 18,
+      "h": 144
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_10",
+      "x": 580,
+      "y": 568,
+      "w": 18,
+      "h": 165
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_11",
+      "x": 910,
+      "y": 568,
+      "w": 18,
+      "h": 165
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_12",
+      "x": 595,
+      "y": 89,
+      "w": 18,
+      "h": 165
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_13",
+      "x": 896,
+      "y": 89,
+      "w": 18,
+      "h": 165
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_14",
+      "x": 585,
+      "y": 254,
+      "w": 14,
+      "h": 59
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_15",
+      "x": 912,
+      "y": 254,
+      "w": 14,
+      "h": 59
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_16",
+      "x": 611,
+      "y": 542,
+      "w": 287,
+      "h": 12
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_17",
+      "x": 611,
+      "y": 325,
+      "w": 287,
+      "h": 12
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_18",
+      "x": 655,
+      "y": 269,
+      "w": 200,
+      "h": 12
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_19",
+      "x": 555,
+      "y": 735,
+      "w": 401,
+      "h": 100
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_20",
+      "x": 556,
+      "y": 736,
+      "w": 48,
+      "h": 48
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_21",
+      "x": 907,
+      "y": 736,
+      "w": 48,
+      "h": 48
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "Rectangle",
+      "name": "Rechteck_22",
+      "x": 611,
+      "y": 744,
+      "w": 287,
+      "h": 12
+    },
+    {
+      "layer": "Layer_5",
+      "kind": "TextField",
+      "name": "Textfeld_9",
+      "x": 668,
+      "y": 791,
+      "w": 158,
+      "h": 32,
+      "text": {
+        "de": "N-1",
+        "en": "N-1",
+        "es": "N-1"
+      },
+      "font": {
+        "size": 23,
+        "style": "Regular"
+      }
+    },
+    {
+      "layer": "FadeOut",
+      "kind": "FaceplateInstance",
+      "name": "FadeOutFullHD_1",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 854,
+      "faceplate": {
+        "type": "HMI Allgemein@$@Bedienung@$@FadeOut@$@FadeOutFullHD V 0.0.3",
+        "interface": {
+          "LockScreen": "HMI_LockScreen"
+        }
+      }
+    }
+  ]
+}

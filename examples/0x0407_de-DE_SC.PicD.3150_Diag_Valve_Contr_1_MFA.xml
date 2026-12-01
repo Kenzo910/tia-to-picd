@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schuler.Core.TextService cultureLCID="0x0407" cultureName="de-DE">
+  <Category name="SC.PicD.3150_Diag_Valve_Contr_1_MFA">
+    <Text key="Title" value="Ventilkontrolle" />
+    <Text key="FailsafeNote" value="Gelb hinterlegte Signale sind Failsafesignale / gelb umrandete werden von einer sicheren Versorgungsspannung gespeist." />
+    <Text key="MfaOnline" value="Online" />
+    <Text key="MfaOffline" value="Offline" />
+    <Text key="MfaHelp" value="Hilfe" />
+  </Category>
+</Schuler.Core.TextService>

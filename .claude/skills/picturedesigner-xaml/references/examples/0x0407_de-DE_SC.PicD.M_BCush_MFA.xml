@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Schuler.Core.TextService cultureLCID="0x0407" cultureName="de-DE">
+  <Category name="SC.PicD.M_BCush_MFA">
+    <!-- Bildtitel und Abschnittsueberschriften -->
+    <Text key="Title" value="Funktionen &gt; Zieheinrichtung" />
+    <Text key="FunctionSelection" value="Funktionsanwahl" />
+    <Text key="SubFunctionHeading" value="Zieheinrichtung fahren" />
+    <Text key="MfaAsSoftkeysActive" value="MFA als Softkeys aktiv" />
+    <Text key="ExpertFunction" value="Expertenfunktion!" />
+
+    <!-- Hauptmodi (oben links) -->
+    <Text key="MainModeStandard" value="Zieheinrichtung fahren" />
+    <Text key="MainModeTeach" value="Teachmodus" />
+    <Text key="MainModeSync" value="Synchronisation" />
+    <Text key="MainModeDieChange" value="Werkzeugwechsel" />
+
+    <!-- Status-Indikatoren -->
+    <Text key="CushionSynched" value="Zieheinrichtung synchronisiert" />
+    <Text key="TeachDone" value="Teach abgeschlossen" />
+    <Text key="InTDC" value="In OT-Position" />
+    <Text key="InPickup" value="In Pickup-Position" />
+    <Text key="InBDC" value="In UT-Position" />
+    <Text key="InDieChangePosition" value="In Werkzeugwechsel-Position" />
+    <Text key="DieDataOk" value="Werkzeugdaten OK" />
+
+    <!-- Instrumenten-Labels (rechts) -->
+    <Text key="CushionPosition" value="Position Zieheinrichtung" />
+    <Text key="TaughtDrawDepth" value="Eingelernte Ziehtiefe" />
+    <Text key="TDC_Position" value="OT-Position" />
+    <Text key="BDC_Position" value="UT-Position" />
+
+    <!-- Weitere Ausgabefelder (zur Wiederverwendung in Detail-Panels) -->
+    <Text key="OfflineDrawDepth" value="Ziehtiefe (Offline)" />
+    <Text key="SlideAdjustByTeach" value="Stoesselverstellung beim Teachhub" />
+    <Text key="PickupPosition" value="Pickup-Position" />
+    <Text key="DCP_Position" value="Werkzeugwechsel-Position" />
+    <Text key="PreAccDist" value="Vorbeschleunigungsweg" />
+    <Text key="ForceBuildUpDist" value="Druckaufbauweg" />
+    <Text key="CushCurveIDOnline" value="Kurven-ID MC Online" />
+    <Text key="CushCurveIDNext" value="Kurven-ID MC Folge" />
+
+    <!-- MFA-Sub-Funktionen (Funktionsanwahl-Spalten) -->
+    <Text key="MfaMoveToPickup" value="Pickup anfahren" />
+    <Text key="MfaMoveToTDC" value="OT anfahren" />
+    <Text key="MfaMoveToBDC" value="UT anfahren" />
+    <Text key="MfaMoveToDCP" value="Werkzeugwechsel anfahren" />
+    <Text key="MfaTeachContact" value="Teach Kontaktposition" />
+    <Text key="MfaLiftLower" value="Heben / Senken" />
+    <Text key="MfaSyncAxis" value="Achsen synchronisieren" />
+    <Text key="MfaEmergencyDown" value="Notabsenken" />
+  </Category>
+</Schuler.Core.TextService>
